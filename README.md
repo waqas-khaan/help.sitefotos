@@ -1,0 +1,24 @@
+# Sitefotos Urdglish Visual Knowledge Base
+
+Interactive documentation web app built with React, Vite, `react-markdown`, `remark-gfm`, and Mermaid (`^11.4.1`) from the 5 Sitefotos Urdglish markdown modules and annotated screenshots.
+
+## Coverage
+
+- **5 Modules** (`getting-started.md`, `onboarding-guides.md`, `general.md`, `mobile-app.md`, `new-releases-and-updates.md`)
+- **86 Step-by-Step Urdglish Guides**
+- **86 Interactive Mermaid Flowcharts** (`flowchart TD` / `flowchart LR`)
+- **278 UI Screenshots** (`/images/...`)
+
+## Quick Start
+
+```bash
+npm install
+npm run dev       # Builds src/data/kbData.json and starts http://localhost:5173
+```
+
+## Production Build
+
+```bash
+npm run build     # Outputs static bundle + copied images/ into dist/
+npm run preview   # Serves dist/ locally on http://localhost:4173
+```
