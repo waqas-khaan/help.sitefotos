@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "build:data": "node scripts/build-docs-data.mjs",
-    "predev": "node scripts/build-docs-data.mjs",
     "dev": "vite --port 5173",
-    "prebuild": "node scripts/build-docs-data.mjs",
     "build": "vite build",
     "preview": "vite preview --port 4173"
+  },
+  "engines": {
+    "node": ">=20.0.0"
   },
   "dependencies": {
     "lucide-react": "^0.469.0",

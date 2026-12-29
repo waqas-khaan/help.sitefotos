@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = process.cwd();
-const OUT_FILE = path.join(ROOT, 'src', 'data', 'kbData.json');
+const DEFAULT_ROOT = process.cwd();
 
 const MODULES_CONFIG = [
   {
@@ -249,7 +249,8 @@ function parseArticleSection(rawBlock, moduleCfg) {
   };
 }
 
-function build() {
+export function buildDocsData(rootDir = DEFAULT_ROOT) {
+  const outFile = path.join(rootDir, 'src', 'data', 'kbData.json');
   const modules = [];
   const articles = [];
   const allDiagrams = [];
@@ -258,7 +259,7 @@ function build() {
   const titleToArticleId = {};
 
   for (const cfg of MODULES_CONFIG) {
-    const fullPath = path.join(ROOT, cfg.file);
+    const fullPath = path.join(rootDir, cfg.file);
     if (!fs.existsSync(fullPath)) {
       throw new Error(`Missing module file: ${fullPath}`);
     }
@@ -300,7 +301,7 @@ function build() {
     });
   }
 
-  const outDir = path.dirname(OUT_FILE);
+  const outDir = path.dirname(outFile);
   fs.mkdirSync(outDir, { recursive: true });
 
   const payload = {
@@ -319,10 +320,16 @@ function build() {
     titleToArticleId,
   };
 
-  fs.writeFileSync(OUT_FILE, JSON.stringify(payload), 'utf8');
+  fs.writeFileSync(outFile, JSON.stringify(payload), 'utf8');
   console.log(
     `[kbData] Generated ${payload.stats.articleCount} articles across ${payload.stats.moduleCount} modules (${payload.stats.screenshotCount} screenshots, ${payload.stats.diagramCount} Mermaid diagrams)`
   );
+  return payload;
 }
 
-build();
+const isDirectRun =
+  process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isDirectRun) {
+  buildDocsData();
+}
