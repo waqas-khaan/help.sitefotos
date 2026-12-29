@@ -4076,7 +4076,7 @@ flowchart TD
 ## 42. QuickBooks and Sitefotos Sync
 
 **Source:** [QuickBooks and Sitefotos Sync](https://help.sitefotos.com/articles/quickbooks-and-sitefotos-sync)  
-**Category:** Onboarding Guides | **Last Updated:** December 12, 2026
+**Category:** Onboarding Guides | **Last Updated:** December 28, 2026 *(Original guide date: December 11, 2026)*
 
 ### 1. Quick Summary (Asaan Lafzon Mein)
 Sitefotos ko **QuickBooks Online (QBO)** se connect karne par aap ki **services**, **clients**, aur **contractors** QuickBooks records ke saath sync rehte hain, aur aap ke **invoices** aur **bills** sahi customer/vendor, line descriptions, invoice numbering, aur payment terms ke saath seedha QuickBooks mein export hote hain.
@@ -4115,9 +4115,10 @@ Sitefotos ko **QuickBooks Online (QBO)** se connect karne par aap ki **services*
 ![QuickBooks Services Integration wizard showing Sync From QuickBooks, New and Updated statuses, and Import Selected button](./images/onboarding-guides/quickbooks-import-wizard.jpg)
 
 ##### Import Ke Baad Teeno Libraries Ka Setup:
-- **Services:** Sitefotos service ko **`Service Type`** ke zariye price karta hai. Imported service jab tak **`Resource Catalog`** mein sahi **`Trade`** aur **`Service Type`** na rakhe, pricing contract us par price nahi uthayega — har item check/edit karein.
-- **Clients:** Record par **`API Integrations > Quickbooks Customer`** auto-link hota hai aur **`Default Payment Terms`** import hoti hain (baad mein QBO mein terms badlein toh import wizard mein update dikhta hai).
-- **Contractors:** Record par **`API Integrations > Quickbooks Vendor`** auto-link hota hai. Agar contractor Sitefotos mobile app bhi use karega toh **`Sitefotos Account`** section mein un ki 32-character Company ID se link karein *(ya account create karein)*.
+- **Services:** Sitefotos service ko **`Service Type`** ke zariye price karta hai *(crew form par item tap karti hai -> item Service Type se jurta hai -> site pricing contract mein us Service Type ka rate lagta hai)*. Imported service jab tak **`Resource Catalog`** mein sahi **`Trade`** aur **`Service Type`** na rakhe, pricing contract us par price nahi uthayega — har imported item check/edit karein *(dekhein [Pricing, Invoicing and Billing, Phase 1](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1))*.
+  - **QuickBooks Item per Service (`No QuickBooks item` tile):** Resource Catalog mein har service ka **ek QuickBooks item** hota hai jo invoices, bills, imports aur exports sab use karte hain. Unlinked services dhoondhne ke liye **`No QuickBooks item`** tile use karein *(dekhein Onboarding Guides `#48` — **Resource Catalog: Choose the QuickBooks Item for Each Service**)*.
+- **Clients:** Record par **`API Integrations > Quickbooks Customer`** auto-link hota hai aur **`Default Payment Terms`** import hoti hain (baad mein QBO mein terms badlein toh import wizard mein update dikhta hai jahan aap apply karna choose kar sakte hain).
+- **Contractors:** Record par **`API Integrations > Quickbooks Vendor`** auto-link hota hai taake bills sahi vendor ko jayein. Agar contractor Sitefotos mobile app bhi use karega toh **`Sitefotos Account`** section mein un ki Contractor ID se link karein ya account create karein *(dekhein [How to Link an Existing Contractor Account](https://help.sitefotos.com/articles/how-to-link-an-existing-contractor-account))*.
 
 #### Step 3: Har Site Ko QuickBooks Customer Se Link Karna
 Kyunke Sitefotos mein sab kuch site ke hisaab se organize hota hai, har site par us ka QuickBooks customer manually link karna hota hai:
@@ -4143,11 +4144,12 @@ Top-right avatar -> **`Settings > Accounting Settings`** open karein. QuickBooks
 
 ![QuickBooks Settings tab showing Invoice Descriptions, Bill Descriptions field chips, and Save QuickBooks Settings](./images/onboarding-guides/quickbooks-settings-tab.jpg)
 
-3. **`Payment Terms`:** QuickBooks se aayi terms review/match aur default terms set karne ke liye *(dekhein Item #41)*.
+3. **`Payment Terms`:** QuickBooks se aayi terms list hoti hain aur default invoice/bill terms set hoti hain *(dekhein [Payment Terms: Set Defaults and Know Which Terms Apply](https://help.sitefotos.com/articles/payment-terms))*.
 
 #### Step 5: Invoices Aur Bills Export Karna
 1. **`Service History`** mein approved services se invoices aur bills create karein.
 2. **`Accounting > Invoices`** (ya **`Bills`**) mein document open kar ke **`Export To QB`** click karein, aur list mein export status column check karein. *(Emailed PDFs Sitefotos preview se match karti hain.)*
+3. **Important Email Rule:** Sitefotos se invoice ko QuickBooks mein **`Export To QB`** karne par **client ko kabhi auto-email nahi jati** — jab aap ready hon toh invoice **QuickBooks ke andar se** send karein.
 
 ---
 
@@ -4181,6 +4183,7 @@ flowchart TD
 - **Export galat customer par chala gaya?** Site record aur Client record dono ke **`API Integrations > Quickbooks Customer`** check karein.
 - **Mere Sitefotos invoice numbers QuickBooks mein use nahi ho rahe?** Pehle QuickBooks mein **custom transaction numbers** ON karein, phir Sitefotos **`QuickBooks Settings`** mein **`Export SiteFotos invoice number`** enable karein.
 - **Exports ruk gaye / fail ho rahe hain?** **`API Integrations`** mein ja kar QuickBooks card par **`Reconnect`** click karein.
+- **Maine invoice sirf export ki thi lekin client ko email mil gayi?** Sitefotos export karte waqt client ko email **nahi** bhejta. Apni **QuickBooks settings** check karein aur tasalli karein ke QuickBooks khud customers ko auto-send par set na ho — agar wahan bhi off ho toh **Support** se contact karein.
 
 ---
 
