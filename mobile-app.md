@@ -17,10 +17,10 @@
 ## 1. Mobile App FAQ
 
 - **Article URL:** https://help.sitefotos.com/articles/mobile-app-faq
-- **Last Updated:** December 19, 2026 (Article note: December 16, 2026)
+- **Last Updated:** December 28, 2026 *(Article note: December 16, 2026)*
 
 ### Quick Summary (Asaan Lafzon Mein)
-Yeh FAQ mobile app ke 4 common sawalon ko clear karta hai: (1) phone ke camera roll mein photos save kyun nahi ho rahin, (2) naye phone ke liye **Company ID** kahan se milega, (3) kya Company ID website par chalta hai, aur (4) **Time Tracking** mein ek employee ko **saare employees** kyun dikhte hain (aur site-specific geofenced tracking ka sahi tareeqa kya hai).
+Yeh FAQ mobile app ke **5 common sawalon** ko clear karta hai: (1) phone ke camera roll mein photos save kyun nahi ho rahin, (2) naye phone ke liye **Company ID** kahan se milega, (3) kya Company ID website par chalta hai, (4) **Time Tracking** mein ek employee ko **saare employees** kyun dikhte hain, aur (5) **Site notes, hours ya map** ek phone par kyun dikhte hain aur doosre par kyun nahi.
 
 *(Note: Is help article mein website par koi image/screenshot nahi hai.)*
 
@@ -39,7 +39,7 @@ Yeh FAQ mobile app ke 4 common sawalon ko clear karta hai: (1) phone ke camera r
 
 3. **Kya koi Company ID use karke website (`sitefotos.com`) par sign in kar sakta hai?**
    - **Nahi.** **Company ID sirf mobile app** par sign in karne ke liye hai.
-   - **`sitefotos.com`** par login karne ke liye har user ko apna **email aur password** chahiye — admin unhein **employee** add karke **`Website Login Permissions`** ke neeche ek **role** deta hai (details *Employees: Setup* mein hain).
+   - **`sitefotos.com`** par login karne ke liye har user ko apna **email aur password** chahiye — admin unhein **employee** add karke **`Website Login Permissions`** ke neeche ek **role** deta hai *(dekhein [Employees: Setup](https://help.sitefotos.com/articles/employees-setup))*.
 
 4. **Time Tracking mein ek employee ko saare employees kyun dikh rahe hain?**
    - Mobile app mein **Time Tracking** kisi site ya **geofence** se limited **nahi** hoti.
@@ -50,9 +50,16 @@ Yeh FAQ mobile app ke 4 common sawalon ko clear karta hai: (1) phone ke camera r
    - **Specific Site Par Kaun Tha — Kaise Track Karein?**
      - Time Tracking ki bajaye **Form** mein **check-in aur check-out** use karein (yeh **site par geofenced** hota hai), aur form mein **`Crew Lead`** field add karein taake crew leaders apne saath kaam karne walon ko check in kar sakein.
 
+5. **Site notes, hours ya map ek phone par dikhte hain lekin doosre par nahi — kyun?**
+   - **Site notes** aur **operating hours** **sirf site owner ki internal team** ko dikhte hain — **contractors** aur **client portal users** ko yeh data receive **nahi** hota!
+   - Agar aap site owner ki team par hi hain aur phir bhi yeh details show nahi ho rahin:
+     1. App se **sign out** karke dobara **sign in** karein.
+     2. Apna **email** aur **Company ID** check karein.
+     3. Agar phir bhi na dikhe toh **Support** ko screenshot bhejein.
+
 ---
 
-### 2. How the System Actually Works (Auth, Time Tracking vs Form Check-In)
+### 2. How the System Actually Works (Auth, Time Tracking vs Form Check-In & Owner Visibility)
 
 ```mermaid
 flowchart TD
@@ -62,6 +69,8 @@ flowchart TD
     CL -->|"Yes"| ALL["Sees ALL Employees (Can Clock Others In/Out)"]
     CL -->|"No"| SELF["Sees ONLY That Employee"]
     GEO["Site-Specific Geofenced Tracking"] -->|"Use Form Instead"| FRM["Form Check-In / Check-Out + Crew Lead Field"]
+    OWN{"Viewer Account Type"} -->|"Site Owner's Team"| SN["Receives Site Notes & Operating Hours"]
+    OWN -->|"Contractors / Client Portal Users"| NO_SN["Does NOT Receive Site Notes & Operating Hours"]
 ```
 
 #### System Architecture & Rules:
@@ -72,6 +81,8 @@ flowchart TD
 3. **Time Tracking (Company-Wide) vs Form Check-In (Site-Geofenced):**
    - **Time Tracking** company-wide clock-in/out system hai (site/geofence se bandha hua nahi), jahan `Crew Leader` flag decide karta hai ke user sirf apna record dekhe ya saare employees.
    - **Form Check-In/Out + `Crew Lead` field** site-geofenced attendance system hai — jab aapko yeh verify karna ho ke **kisi specific site par** kaun-kaun kaam kar raha tha.
+4. **Owner-Only `Site Notes & Operating Hours` Boundary:**
+   - **Site notes** aur **operating hours** strictly **site owner ki company team** tak mehdood rehte hain — outside contractors ya client portal users ko app/portal par sync nahi hote.
 
 ---
 
@@ -79,6 +90,7 @@ flowchart TD
 - Agar kisi field worker ko ghalti se poori company ke employees Time Tracking mein dikh rahe hain aur unhein doosron ko clock in nahi karna, toh unke employee record par **`Crew Leader`** uncheck kar dein.
 - Site-level proof aur attendance ke liye hamesha **Form Check-In / Check-Out** (plus **`Crew Lead`** field) use karein, sirf Time Tracking par depend na karein.
 - Crew member phone change kare toh `sitefotos.com` → top-right initials → `Settings` → `Profile` se apna **Company ID** nikal kar dein.
+- Agar contractor ko site notes ya hours nahi dikh rahe toh yeh expected behavior hai — sirf site owner ki team ko milte hain!
 
 ---
 
