@@ -313,10 +313,10 @@ flowchart TD
 ## 4. Sites FAQ
 
 - **Article URL:** https://help.sitefotos.com/articles/sites-faq
-- **Last Updated:** December 19, 2026 (Article note: December 18, 2026)
+- **Last Updated:** December 28, 2026 (Article note: December 18, 2026)
 
 ### Quick Summary (Asaan Lafzon Mein)
-Yeh FAQ batata hai ke **Site par upload ki gayi files/docs** kaun dekh sakta hai (internal web users vs crew vs clients), **Mobile App mein site map** kaise show hota hai, PDF/PNG maps ka kya rule hai, aur **Map Builder layers** par permission error kyun aata hai.
+Yeh FAQ batata hai ke **Site par upload ki gayi files/docs** kaun dekh sakta hai (internal web users vs crew vs clients), **Mobile App mein site map** kaise show hota hai, PDF/PNG maps ka kya rule hai, **Map Builder layers** par permission error kyun aata hai, aur agar **site ka pin geofence se bahar** ho toh usay address badle baghair kaise fix karein.
 
 *(Note: Is help article mein website par koi image/screenshot nahi hai.)*
 
@@ -326,21 +326,21 @@ Yeh FAQ batata hai ke **Site par upload ki gayi files/docs** kaun dekh sakta hai
 
 1. **Kya meri crew mobile app mein site par upload ki gayi files dekh sakti hai?**
    - **Nahi.** Site ke **Files/Docs** section mein upload ki gayi files aur maps sirf **website** par rehti hain.
-   - Mobile app mein **sirf Sitefotos maps** dikhte hain jo **Map Builder** mein banaye gaye hon.
+   - Mobile app mein **sirf Sitefotos maps** dikhte hain jo **Map Builder** mein banaye gaye hon *(neeche #4 dekhein)*.
 
 2. **Kya mere clients site par upload ki gayi files dekh sakte hain?**
    - **Nahi.** Site par upload ki gayi files aur maps sirf aapke **`sitefotos.com` web account** ke users ko nazar aati hain. Clients unhein nahi dekh sakte.
 
 3. **Kya main site files ko sirf apni internal team tak mehdood (internal only) rakh sakta hoon?**
    - **Haan.** Site par upload ki gayi files waise hi **sirf internal use** ke liye hoti hain.
-   - Agar aap internal team mein bhi yeh control karna chahte hain ke kaunse **managers** sites ko view ya edit kar sakein, toh **main account holder** `Settings > Roles` mein ja kar unhein sahi permissions wala role assign kar sakta hai (details *Employees: Roles & Permissions* mein hain).
+   - Agar aap internal team mein bhi yeh control karna chahte hain ke kaunse **managers** sites ko view ya edit kar sakein, toh **main account holder** `Settings > Roles` mein ja kar unhein sahi permissions wala role assign kar sakta hai *(dekhein [Employees: Roles & Permissions](https://help.sitefotos.com/articles/employees-roles-permissions))*.
 
 4. **Mobile app mein site map kaise show karwayein?**
    - Iske 3 steps hain:
      1. **Map Builder** mein map banayein.
      2. Us map ko us **Site** par assign karein.
      3. Crew jo **Form** use karti hai, us form mein **`Site Info`** field add karein.
-   - Jo bhi shakhs us site par woh form use kar sakta hai, usay woh map dikhega — isliye form ki site aur people assignment zaroor check karein (details *Forms FAQ* mein hain).
+   - Jo bhi shakhs us site par woh form use kar sakta hai, usay woh map dikhega — isliye form ki site aur people assignment zaroor check karein *(dekhein [Forms FAQ](https://help.sitefotos.com/articles/forms-faq))*.
 
 5. **Kya main Maps mein PDF ya PNG map seedha upload kar sakta hoon?**
    - **Nahi.** Maps ko **Map Builder** mein hi banana parta hai.
@@ -351,9 +351,13 @@ Yeh FAQ batata hai ke **Site par upload ki gayi files/docs** kaun dekh sakta hai
    - Apni khud ki layers banane ke liye **Layer Manager** use karein.
    - Kisi layer par shape dalne ke liye pehle **polygon**, **polyline**, ya koi aur shape tool le kar shape **draw** karein — phir system khud aapse poochta hai ke isay kis layer par rakhna hai.
 
+7. **Meri site ka pin uski geofence se bahar hai — isay kaise theek karein?**
+   - **Site kholein** → uski **geofence ko move ya reshape** karein → **`Save`** click karein.
+   - Save karte hi **pin foran nayi boundary ke bilkul center** mein aa jata hai, aur **site ka address change nahi hota**!
+
 ---
 
-### 2. How the System Actually Works (Permissions, Maps & Visibility Architecture)
+### 2. How the System Actually Works (Permissions, Maps, Geofence & Visibility Architecture)
 
 ```mermaid
 flowchart LR
@@ -364,6 +368,7 @@ flowchart LR
     FORM -->|"Visible in Field"| APP["Crew Mobile App"]
     U1 -->|"Optional Conversion Service"| PT["Property Takeoffs Rebuilds as Native Map"]
     PT --> MB
+    GF["Move or Reshape Geofence -> Save"] -->|"Auto-Centers Immediately"| PIN["Pin Moves to Center of New Boundary (Address Unchanged)"]
 ```
 
 #### System Rules Breakdown:
@@ -389,12 +394,16 @@ flowchart LR
    - Custom layers sirf **Layer Manager** se banti hain.
    - **UI Order of Operations:** Pehle shape (`polygon`, `polyline`, etc.) canvas par **draw** hoti hai → phir system prompt karta hai ke **kis layer par assign** karni hai (pehle layer select karke draw karne ki bajaye, draw-then-assign workflow hai).
 
+5. **Geofence-Driven Pin Auto-Centering (Address Preserved):**
+   - Site ka **pin** manually drag karne ki zaroorat nahi — jaise hi aap geofence ko move ya reshape karke **`Save`** karte hain, Sitefotos pin ko automatically **nayi boundary ke center** par recalculate kar deta hai jabke site ka street address wahi rehta hai.
+
 ---
 
 ### 3. Practical Tips (Kaam Ki Baatein)
 - Agar crew keh rahi hai ke unhein mobile app mein site map nahi dikh raha, toh yeh 3 cheezein check karein: (1) map **Map Builder** mein bana hai (Files/Docs mein uploaded PDF/PNG toh nahi?), (2) map us site ko assigned hai, aur (3) crew ke form mein **`Site Info`** field mojood hai aur form us user + site par assigned hai.
 - Sensitive internal site documents bina tension **Files/Docs** mein upload karein — clients aur field crew unhein nahi dekh sakte; internal managers ki access **`Settings > Roles`** se control karein.
 - Map Builder mein layer error aaye toh pre-set layer chhor kar **Layer Manager** se apni layer banayein aur pehle shape draw karein.
+- Agar map pin geofence ke bahar nazar aaye toh address edit mat karein — bas geofence ko theek karke **`Save`** karein, pin khud center mein aa jayega.
 
 ---
 
