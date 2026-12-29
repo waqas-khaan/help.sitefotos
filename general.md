@@ -24,6 +24,7 @@
 18. [Backoffice Page Looks Wrong or Data Seems Missing](#18-backoffice-page-looks-wrong-or-data-seems-missing)
 19. [Form Report Links you Receive by Email](#19-form-report-links-you-receive-by-email)
 20. [Why a Contractor is Missing Work Orders](#20-why-a-contractor-is-missing-work-orders)
+21. [I Can't Add a User Because the Email Is Already in Use](#21-i-cant-add-a-user-because-the-email-is-already-in-use)
 
 ---
 
@@ -1626,3 +1627,76 @@ flowchart TD
 - Jab bhi koi contractor kahe *"mujhe work order nahi dikh raha"*, pehle **Site → Contractors** check karein (work order assign hona kaafi nahi hai), phir **Scheduled Date** check karein.
 - Subcontractor ko sirf specific work orders dikhane hon toh us site par generic forms ko `"all contractors"` sharing se hata dein.
 - Phone par troubleshooting mein app band karke **freshly reopen** karwayein aur Email + Company ID verify karein.
+
+---
+
+## 21. I Can't Add a User Because the Email Is Already in Use
+
+- **Article URL:** https://help.sitefotos.com/categories/general
+- **Last Updated:** December 28, 2026 *(Article note: December 22, 2026)*
+
+### Quick Summary (Asaan Lafzon Mein)
+Jab aap kisi teammate ya employee ko account mein add karte hain (ya unhein/khud ko **`Role`** dete hain), aur contact form par email ke neeche error aaye: **`"Email already exists"`**, halanke woh banda aapke poore account mein kahin maujood hi nahi — toh iska matlab hai ke **woh email kisi doosre Sitefotos account ke login par pehle se registered hai**. Kyunke Sitefotos mein **ek email ek waqt mein sirf ek hi account login par chal sakta hai**, is guide mein is error ki wajah aur **2 hal (fixes)** samjhaye gaye hain.
+
+---
+
+### 1. Why It Happens & Two Ways to Fix It (Urdglish Guide)
+
+#### Yeh Error Kyun Aata Hai?
+- Us bande ne pehle kabhi usi email se apna khud ka **standalone Sitefotos account** banaya tha, **YA**
+- Us bande ka login abhi bhi kisi **purane company account** par bana hua hai (maslan koi purana account jo aapki company pehle use karti thi).
+- Agar aap Sitefotos Support ko us bande ki email bhejein toh woh check karke bata sakte hain ke woh email kis account par hai *(dekhein [How to Contact Support and Track your Requests](https://help.sitefotos.com/articles/contact-support))*.
+
+#### Before You Start
+- Us bande ki **email address** jo aap add karne ki koshish kar rahe hain.
+- Us account ka **naam ya main email** jis mein aap usay add karna chahte hain.
+
+---
+
+#### Option 1: Us Email Ko Free Karwayein (`Best Clean Fix`)
+1. Sitefotos Support ko contact karein aur dein:
+   - Us bande ki **email address**
+   - Jis **account** mein aap usay add karna chahte hain uska naam / main email
+2. Sitefotos purane login par email badal kar koi aur address kar deta hai, ya band ho chuke purane account se woh login remove kar deta hai. *(Email badalne se us login par li gayi purani **photos ka access barkarar rehta hai**!)*
+3. Jab support confirm kar de, toh aap apne account mein us bande ko uski **normal email address** ke saath dubara add kar lein.
+
+---
+
+#### Option 2: Email Alias Se Foran Add Karein (`Immediate Access Without Waiting`)
+Agar teammate ko **aaj hi access chahiye** aur aap wait nahi kar sakte:
+1. Unki email mein **`@`** se pehle **`+` aur ek number** add kar dein — maslan **`name+1@yourcompany.com`**. Sitefotos isay bilkul naya email address samjhta hai, jabke is par aane wali saari emails **usi purane inbox** mein pahunchti hain!
+2. Us **`+1` alias** ke saath us bande ko apne account mein add karein (ya Role assign karein).
+3. Us bande ko bata dein ke aage se **usi alias (`name+1@...`) se sign in** kare — unki original email purane login ke saath hi rehti hai.
+
+> **Result:** Us bande ka login aapke account mein ban jata hai aur aap unhein zaroori Role assign kar sakte hain.
+
+---
+
+### 2. How the System Actually Works (Global Login Uniqueness & Resolution Options)
+
+| Approach | Kab Use Karein | System Effect |
+| :--- | :--- | :--- |
+| **Option 1: Free Up Email via Support** | Jab bande ko apni clean normal email hi rakhni ho aur thoda wait chal sakta ho | Old login par email change ya inactive login delete hota hai; purani **photos ka access preserve** rehta hai |
+| **Option 2: `+number` Email Alias (`name+1@...`)** | Jab **aaj hi turant** account login / role chahiye | Sitefotos unique login string manta hai, aur mail server emails same inbox mein deliver karta hai |
+| **Global Uniqueness Rule** | Sab Sitefotos logins par laagu | **1 email = 1 Sitefotos login globally** — ek hi company ke ilawa cross-account duplicates bhi blocked hote hain |
+
+```mermaid
+flowchart TD
+    ERR["Save User / Assign Role Fails: 'Email already exists' (Not Found in Your Account)"] --> WHY{"Email Bound Elsewhere"}
+    WHY --> W1["Standalone Sitefotos Account Created Earlier"]
+    WHY --> W2["Login Still Active on Older Company Account"]
+    W1 --> FIX{"Choose Fix"}
+    W2 --> FIX
+    FIX -->|"Option 1: Need Normal Email"| SUP["Contact Support (Email + Target Account) -> Support Swaps/Removes Old Login (Photos Preserved) -> Re-Add Normal Email"]
+    FIX -->|"Option 2: Need Access Today"| AL["Use Alias Before @ (e.g. name+1@domain.com) -> Routing Stays in Same Inbox -> Sign In With Alias"]
+```
+
+---
+
+### 3. Troubleshooting & Related Guides
+- **Troubleshooting — "Update ke baad mera Admin role chala gaya aur main khud ko wapas nahi de pa raha":**
+  - Mumkin hai aapki email main company account ke bajaye kisi **standalone account** par lagi ho. Support se poochein ke aapki email kis account par hai. Agar aapko pehle se apna required access mil raha hai toh usay waise hi rehne de sakte hain — warna **Option 1** ya **Option 2** use karein!
+- **Related Guides:**
+  - [Employees: Setup](https://help.sitefotos.com/articles/employees-setup)
+  - [Employees: Roles & Permissions](https://help.sitefotos.com/articles/employees-roles-permissions)
+  - [Signing Into the Sitefotos Website and Resetting Your Password](https://help.sitefotos.com/articles/website-sign-in-password-reset)
