@@ -2849,10 +2849,10 @@ flowchart TD
 ## 30. Snow Command Center 2, Phase 1: Getting Ready
 
 - **Source:** [Snow Command Center 2, Phase 1: Getting Ready](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-1-getting-ready)
-- **Last Updated:** December 2026 *(Help article updated December 19, 2026)*
+- **Last Updated:** December 2026 *(Help article updated December 28, 2026)*
 
 ### Quick Summary (Urdglish)
-Yeh vendor accounts ke liye **Snow Command Center 2 (SCC2)** training ka **Phase 1 of 4** hai! Jab account mein **Snow Command Center 2** enable hota hai, toh left menu ke **`Snow Command Center 2`** se poori company desk khol sakti hai (7 tabs: `Overview`, `Weather`, `Sites`, `Escalations`, `Callouts`, `Communication`, `Reports`). Is guide mein samjhaya gaya hai ke ek storm **8 automated + manual stages** mein kaise chalta hai, season se pehle har site par kaunsi **7 setup cheezein** check karni lazmi hain, **Storm settings (`12h` pre-storm / `24h` post-storm)** billing ke liye kaise kaam karti hain, aur offseason mein **Practice storm** se team ko kaise rehearse karwana hai!
+Yeh vendor accounts ke liye **Snow Command Center 2 (SCC2)** training ka **Phase 1 of 4** hai *(client accounts ke liye alag guides hain: Snow Command Center 2 for Clients, Parts 1 and 2)*. Jab account mein **Snow Command Center 2** enable hota hai, toh left menu ke **`Snow Command Center 2`** se poora account desk khol sakta hai (`Overview`, `Weather`, `Sites`, `Escalations`, `Callouts`, `Communication`, `Reports`). Is guide mein samjhaya gaya hai ke ek storm **8 automated + manual stages** mein kaise chalta hai, Quick Reference se har kaam kahan milta hai, season se pehle har site par kya check karna hai, **`Storm settings`** (`Readiness requests`, `Forecast emails`, `Minimum snow for service`, `12h` pre-storm / `24h` post-storm) kaise kaam karti hain, aur offseason **Practice storm** se rehearsal kaise karein!
 
 ---
 
@@ -2860,40 +2860,59 @@ Yeh vendor accounts ke liye **Snow Command Center 2 (SCC2)** training ka **Phase
 
 | Stage / Timing | System (Desk) Khud Kya Karta Hai | Aap (Dispatcher) Kya Karte Hain | Desk Tab |
 |---|---|---|---|
-| **1. Up to 3 Days Ahead** | Forecast area dikhata hai aur un sites ke contractors ko forecast email karta hai. | Area padhein aur check karein kaunsi sites cover ho rahi hain. | `Weather` (`Coming Weather`) |
-| **2. About 1 Day Before Snow** | Storm khud open karta hai aur **readiness request** bhejta hai. | Storm card kholein *(yaad: **`Send readiness request`** sirf tab dabayein jab storm aapne khud manually start kiya ho)*. | `Weather` (`Running`), `Callouts` |
-| **3. Before Reply-By Time** | Reply-by time se **6 hours pehle** ek reminder bhejta hai. | Unanswered logon ko phone karein, **`Mark answered by phone`** lagayein, aur **`Bounced`** email fix karein. | `Callouts` |
-| **4. While It Snows** | Snowfall update karta hai aur reported services ko har site se match karta hai. | **`Sites that require service now`** dekhein, **`Prioritize sites`** kholein aur **`Service Level Status`** check karein. | `Overview`, `Sites`, Map + `Radar` |
-| **5. When Something Goes Wrong** | `"Not ready"` answer ya client request par **Escalation** khud uthata hai. | **`+ New escalation`** se khud escalation banayein, assign karein, contractor side likhein aur calls log karein. | `Escalations` |
-| **6. At Each Shift Change** | Kuch khud nahi karta. | **`Daily briefing`** run karein aur PDF download ya email draft karein. | `Reports` |
-| **7. After the Snow** | Agar baraf pari: radar par **12 dry hours** baad storm end hota hai aur har site ko snowfall estimate milne par close hota hai. Agar baraf na pari: **24 hours** baad end aur **24 hours** baad close (**72h max**). | **`End storm`** sirf tab dabayein jab card aapse decision maange. | `Weather` (`Running`) |
-| **8. After the Close** | Closeout report exactly jaise bheja gaya waise save rakhta hai. | Report review karein aur **`Send to client contacts`** dabayein. | `Weather` (`Closed`), `Reports` |
+| **1. Up to 3 Days Ahead** | Forecast area dikhata hai aur un sites ke contractors ko forecast email karta hai. | Area padhein aur check karein kaunsi sites cover ho rahi hain. | `Weather` (`Coming Weather`) — Phase 3 |
+| **2. About 1 Day Before Snow** | Storm khud open karta hai aur **readiness request** bhejta hai. | Storm card kholein *(yaad: **`Send readiness request`** sirf tab dabayein jab storm aapne khud manually start kiya ho)*. | `Weather` (`Running`), `Callouts` — Phase 3 |
+| **3. Before Reply-By Time** | Reply-by time se **6 hours pehle** ek reminder bhejta hai. | Unanswered logon ko phone karein, **`Mark answered by phone`** lagayein, aur **`Bounced`** email fix karein. | `Callouts` — Phase 3 |
+| **4. While It Snows** | Snowfall update karta hai aur reported services ko har site se match karta hai. | **`Sites that require service now`** dekhein, **`Prioritize sites`** kholein aur **`Service Level Status`** check karein. | `Overview`, `Sites`, Map + `Radar` — Phase 2 |
+| **5. When Something Goes Wrong** | `"Not ready"` answer ya client request par **Escalation** khud uthata hai. | **`+ New escalation`** se khud escalation banayein, assign karein, contractor side likhein aur calls log karein. | `Escalations` — Phase 4 |
+| **6. At Each Shift Change** | Kuch khud nahi karta. | **`Daily briefing`** run karein aur PDF download ya email draft karein. | `Reports` — Phase 4 |
+| **7. After the Snow** | Agar baraf pari: radar par **12 dry hours** baad storm end hota hai aur har site ko snowfall estimate milne par close hota hai. Agar baraf na pari: **24 hours** baad end aur **24 hours** baad close (**72h max**). | **`End storm`** sirf tab dabayein jab card aapse decision maange. | `Weather` (`Running`) — Phase 3 |
+| **8. After the Close** | Closeout report exactly jaise bheja gaya waise save rakhta hai. | Report review karein aur **`Send to client contacts`** dabayein. | `Weather` (`Closed`), `Reports` — Phase 3 |
 
 ![Snow Command Center 2 Desk showing Overview cards, Active Runs, and Site Details drawer](./images/onboarding-guides/scc2-phase1-desk-overview.png)
+
+#### Quick Reference (Kaun Sa Kaam Kahan Milta Hai)
+| Task | Where to Go | Guide |
+| :--- | :--- | :--- |
+| **Find or filter sites** | **Find a site** on the map aur map ke upar **Filters** | Phase 2 |
+| **Open one site's details** | Site marker click karein, ya **`Sites`** tab par uski row click karein | Phase 2 |
+| **Narrow the desk to one storm** | **`Weather`** tab → **`Running`** → storm card par **`Show on desk`** | Phase 3 |
+| **Write a callout** | Storm ka **Callout page** → **`Write a callout`** | Phase 3 |
+| **Close an escalation** | Escalation page: **`Client confirmed fixed`** ya **`Close with a reason`** | Phase 4 |
+| **Message contractor, client ya employee** | **`Communication`** tab, ya left menu mein **`Conversations`** | Phase 4 |
+| **Set billing hours around a storm** | Map ke upar **`Storm settings`** | Phase 1 *(below)* |
+| **Rehearse a storm** | **`Practice mode`** → **`Start practice storm`** | Phase 1 *(below)* |
 
 ---
 
 ### 2. Step-by-Step Getting Ready Setup (3 Steps)
 
 #### Step 1: Har Snow Site Ka Setup Check Karein (`Sites` Page)
-Desk tabhi smoothly chalti hai jab har site par yeh **7 cheezein** set hon:
+Desk tabhi smoothly chalti hai jab har site par yeh **7 cheezein** set hon *(kami baad mein missing email ya `Unknown` ki shakal mein dikhti hai)*:
 1. **`Snow removal` trade + `Snow service level`:** Site storm mein tabhi join hoti hai jab forecast uske trigger tak pahunche.
 2. **Contractor + Named Contacts:** Forecast aur readiness emails site par **named contacts** ko jati hain *(agar koi contact named na ho toh contractor company ke max **50 active contacts** ko email jati hai; self-performed sites par jahan koi contractor nahi, wahan contractor emails nahi jatin)*.
 3. **Site Managers:** Contractor replies site ke **Managers** ko jati hain.
 4. **Client Contacts (ek client company se):** Client-side escalation emails aur storm reports site ke **Client contacts** ko jate hain.
 5. **Users With `Work Orders Add` Right:** Escalation se Work Order banana ya escalation close with reason sirf wahi user kar sakta hai jiske paas **Work Orders Add** permission ho.
-6. **Working Contact Emails:** Kharab email **`Bounced`** dikhata hai.
-7. **Storm Settings:** Billing attribution (`12h` pre-storm / `24h` post-storm).
+6. **Working Contact Emails:** Kharab email **`Bounced`** dikhata hai *(Phase 3)*.
+7. **Storm Settings:** Pre-storm clock aur post-storm buffer tay karte hain ke billing ke liye kaun si services storm mein count hongi *(Step 2)*.
 
-> **Bulk Shortcut:** Kai sites par ek saath Service Level, Managers ya Clients lagane ke liye **`Sites`** page par checkboxes tick karke **`Bulk Actions`** use karein.
+> **Bulk Shortcut:** Kai sites par ek saath Service Level, Managers ya Clients lagane ke liye **`Sites`** page par unhein select karke **`Bulk Actions`** use karein — warna single site par **Save** dabayein.
 
 ---
 
-#### Step 2: `Storm settings` Review Karein (Account Owner Only)
-Map ke upar **`Storm settings`** par click karein *(sirf **Account Owner** badal sakta hai)*.
-- **`Applies to`**: `All your clients` ya kisi ek specific client ko chunein.
-- **`Pre-storm clock (hours)` (Default: `12.0`):** Storm start (ya site ke storm join hone) se itne ghante **pehle** ki reported services billing mein is storm mein count hongi.
-- **`Post-storm buffer (hours)` (Default: `24.0`):** Storm end hone ke itne ghante **baad** tak ki services is storm mein count hongi.
+#### Step 2: `Storm settings` Review Karein *(Account Owner Only)*
+**Storm settings** poore account par apply hoti hain aur **sirf Account Owner** inhein badal sakta hai. Yeh control karti hain ke forecast par contractors ko kya milega, kitni baraf ke baad site par service required show hogi, aur kaun si services storm par bill hongi.
+
+1. Map ke upar **`Storm settings`** (settings icon) par click karein:
+   - **`Readiness requests to contractors`:** **`Send automatically`** chunein *(forecast storm open hote hi aur nayi sites join hone par auto requests bhejta hai)* ya **`Manual only`** chunein *(jab tak aap `Callouts` tab par `Send readiness request` click na karein kuch nahi jaata)*.
+   - **`Forecast emails to contractors`:** Choose karein **`Send to every contractor in the forecast area`**, **`Only after a readiness request`**, ya **`Do not send`**.
+   - **`Minimum snow for service`:** **`0.1 to 0.5 in`** ke darmiyan set karein aur **`Save`** click karein. Is se kam snowfall par koi site **`Behind`** ya service-required show nahi hoti, aur trace (**`under 0.1 in`**) kabhi count nahi hota. *(Aapke clients ki apni screens change nahi hotin.)*
+2. **`Pre-storm clock and post-storm buffer`** section mein:
+   - **`Applies to`**: `All your clients` ya kisi ek specific client ko chunein.
+   - **`Pre-storm clock (hours)` (Default: `12`):** Storm start (ya site ke storm join hone) se itne ghante **pehle** ki services billing ke liye is storm mein count hongi.
+   - **`Post-storm buffer (hours)` (Default: `24`):** Storm end hone ke itne ghante **baad** tak ki services storm mein count hongi.
+   - Agar kuch change kiya ho toh **`Save`** click karein, phir **`Close`**.
 
 ![Storm settings modal showing Applies to, Pre-storm clock 12.0h, and Post-storm buffer 24.0h](./images/onboarding-guides/scc2-phase1-storm-settings.jpg)
 
@@ -2902,24 +2921,25 @@ Map ke upar **`Storm settings`** par click karein *(sirf **Account Owner** badal
 #### Step 3: Practice Storm Se Rehearsal Karein *(Offseason Only)*
 > **Note:** Practice mode sirf **offseason** mein active hota hai!
 
-1. **`Start practice storm`** click karein — ek brown band dikhega: **`PRACTICE · EMAILS STAY INSIDE SITEFOTOS.`** aur **`PRACTICE`** watermark dikhega.
-2. **3-Step Setup:** **3 se 60 sites** chunein (Shift + click ya **`Select on map`**) → **Who gets contacted** select karein → Start karein.
+1. **`Start practice storm`** click karein — ek brown band dikhega: **`PRACTICE · EMAILS STAY INSIDE SITEFOTOS.`** (jis par `Start practice storm`, `Practice settings`, aur `Back to real work` hote hain) aur panel par **`PRACTICE`** watermark dikhega. Practice storm wahi 7 real tabs use karta hai.
+2. **3-Step Setup:** **3 se 60 sites** chunein (click, Shift+click, ya **`Select on map`**) → **Who gets contacted** select karein → Storm start karein.
 3. **`Practice settings`** mein tools milte hain:
-   - **`Past Practice`** (purane practice runs) aur **`Practice walkthrough`** (8 stages: Pick sites → Review forecast → Send Callout → Check answers → Work escalations → Record conversations → Review services → Finish Practice).
-   - **`Age the storm` (`1h`, `6h`, `12h`):** Storm ko agle stage par aage badhata hai (date change nahi hoti).
-   - **`Real practice messages`:** Default par messages kahin bahar nahi jatin; jab tak aap **`Switch real practice messages on`** click na karein *(daily cap **200 messages**)*.
-   - **`Clear all Practice work`:** Saare practice sessions, callouts, conversations aur escalations permanently delete kar deta hai.
-4. Khatam hone par **`Back to real work`** dabayein.
+   - **`Past Practice`** (purane practice runs aur unki site counts) aur **`Practice walkthrough`** (8 stages: Pick sites → Review the forecast → Send a Callout → Check answers → Work escalations → Record conversations → Review services → Finish Practice).
+   - **`Age the storm` (`1h`, `6h`, ya `12h`):** Storm ko aage badhata hai *(date change nahi hoti; agle weather update par storm ka next stage dikhta hai)*.
+   - **`Real practice messages`:** Default par practice messages kahin bahar nahi jatin jab tak aap **`Switch real practice messages on`** click na karein *(window aaj bheje gaye messages ki count dikhati hai — **200/day max**)*.
+   - **`Clear all Practice work`:** Tamam practice sessions, callouts, conversations, aur escalations permanently delete kar deta hai.
+4. Kaam mukammal hone par **`Back to real work`** dabayein.
 
 ---
 
 ### 3. How the System Actually Works (System Logic)
 
 1. **Named Site Contact -> 50-Contact Contractor Fallback -> Self-Performed Bypass:**
-   - Forecast aur Readiness emails ke liye system sabse pehle **site par named contractor contacts** dekhta hai. Agar site par specific contacts named na hon, toh system contractor company ke **up to 50 active contacts** ko email bhejta hai. Agar site par koi contractor assigned hi na ho (**self-performed**), toh koi contractor email nahi bhejta.
+   - Forecast aur Readiness emails ke liye system sabse pehle **site par named contractor contacts** dekhta hai. Agar site par specific contacts named na hon, toh system contractor company ke **up to 50 active contacts** ko email bhejta hai. Agar site par koi contractor assigned hi na ho (**self-performed**), toh koi contractor email nahi jati.
 
-2. **Billing Attribution Window vs. Storm Start/End Timestamps:**
-   - **`Storm settings`** (`12.0h` Pre-storm clock aur `24.0h` Post-storm buffer) **sirf billing attribution** control karti hain — yeh storm ke asli weather start/end timestamps ko bilkul change **nahi** kartin! Account Owner isko all clients ya per-client set kar sakta hai.
+2. **Dispatch Triggers vs. Billing Attribution Window:**
+   - **`Minimum snow for service`** (`0.1–0.5 in`; trace `< 0.1 in` ignored) vendor desk par decide karta hai ke site kab **`Behind`** ya service-required dikhegi (client screen unchanged rehti hai).
+   - **`Pre-storm clock`** (`12h` default) aur **`Post-storm buffer`** (`24h` default) **sirf billing attribution** control karte hain — yeh storm ke asli weather start/end timestamps ko bilkul change **nahi** karte! Account Owner isay all clients ya per-client set kar sakta hai.
 
 3. **Dry-Radar vs. No-Snow Auto-Close Timers:**
    - **Snow Fell:** Radar par **12 dry hours** ke baad storm end hota hai, aur jab **har site ko snowfall estimate** mil jaye toh close hota hai.
@@ -2931,32 +2951,34 @@ Map ke upar **`Storm settings`** par click karein *(sirf **Account Owner** badal
 
 ```mermaid
 flowchart TD
-    PREP["Before Season: Sites Setup (Snow Trade + Service Level + Contractor/Contacts + Managers + Clients + Approvers)"] --> SET["Account Owner: Storm Settings (12h Pre-Storm Clock / 24h Post-Storm Buffer = Billing Attribution Only)"]
+    PREP["Before Season: Sites Setup (Snow Trade + Service Level + Contractor/Contacts + Managers + Clients + Approvers)"] --> SET["Account Owner: Storm Settings (Readiness Auto/Manual + Forecast Emails + 0.1-0.5in Min Snow + 12h/24h Billing Window)"]
     SET --> PRAC{"Offseason?"}
     PRAC -->|"Yes"| PM["Start Practice Storm (3-60 Sites) -> Messages Isolated Inside Sitefotos (200/day if Real On)"]
     PRAC -->|"Storm Season"| ST["Storm Lifecycle on Desk (8 Stages)"]
     ST --> D3["Up to 3d Ahead: Coming Weather + Forecast Email to Named Site Contacts (or <= 50 Contractor Contacts)"]
     D3 --> D1["~1d Before: Auto-Open Storm + Readiness Request (Manual Storm Needs Send Readiness Request)"]
     D1 --> REM["6h Before Reply-By: 1 Reminder -> Fix Bounced / Mark Answered by Phone"]
-    REM --> LIVE["During Snow: Sites Requiring Service + Prioritize Sites + Radar + Escalations"]
+    REM --> LIVE["During Snow: Sites Requiring Service (>= Min Snow) + Prioritize Sites + Radar + Escalations"]
     LIVE --> END{"Did It Snow?"}
     END -->|"Yes"| ES["Ends After 12 Dry Radar Hours -> Closes When All Sites Have Snow Estimate"]
     END -->|"No"| EN["Ends After 24h -> Closes 24h Later (72h Max)"]
-    ES --> CLS["Closeout Report Sent & Saved"]
+    ES --> CLS["Closeout Report Saved -> Press Send to Client Contacts"]
     EN --> CLS
 ```
 
 ---
 
 ### 4. Practical Tips & Quick Troubleshooting
-- **Season se pehle Step 1 audit zaroor karein:** Zyadatar *"contractor ko email kyun nahi mili?"* issues site par missing contractor ya missing named contact se aate hain.
-- **Dispatchers ke saath ek Practice Storm chalayein:** Asli storm se pehle 8-step Practice Walkthrough run karne se live storm mein ghaltiyan nahi hotin.
+- **Season se pehle Step 1 audit zaroor karein:** Zyadatar *"contractor ko email kyun nahi mili?"* sawalat site par missing contact ki wajah se aate hain.
+- **Dispatchers ke saath ek Practice Storm chalayein:** Pehle real storm se pehle Practice Walkthrough follow karein taake shift handoffs smooth rahein.
+- **Storm settings consistency:** Jab tak kisi contract mein alag shart na ho, **`Storm settings`** ko sab clients ke liye ek jaisa rakhein.
 - **Troubleshooting Quick Checks:**
   - *SCC2 desk open nahi ho rahi?* → Account par abhi enable nahi hui — Sitefotos Support se contact karein.
-  - *Site kabhi storm mein join nahi hoti?* → Check karein ke site par **`Snow removal`** trade aur **`Snow service level`** assign hai.
+  - *Site kabhi storms mein join nahi hoti?* → Check karein ke site par **`Snow removal`** trade aur **`Snow service level`** assign hai.
   - *Contractor ko readiness email nahi mili?* → Site par contractor aur named contacts verify karein, phir **`Callouts`** tab par **`Bounced`** check karein.
   - *Storm settings edit nahi ho rahin?* → Yeh sirf **Account Owner** hi change kar sakta hai.
-  - *Practice callouts kisi ko bahar nahi gaye?* → Expected hai; practice messages tab tak Sitefotos mein rehti hain jab tak **`Switch real practice messages on`** ON na karein.
+  - *Practice callouts kisi ko bahar nahi gaye?* → Expected hai; practice messages tab tak Sitefotos ke andar rehti hain jab tak **`Switch real practice messages on`** ON na karein.
+- **Next Guide:** [Snow Command Center 2, Phase 2: Reading the Desk](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-2-reading-the-desk)
 
 ---
 
