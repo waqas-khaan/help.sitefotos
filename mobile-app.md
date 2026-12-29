@@ -355,10 +355,10 @@ flowchart TD
 ## 6. Why is a Site or Form Not Showing in the Mobile App?
 
 - **Article URL:** https://help.sitefotos.com/articles/site-or-form-not-showing
-- **Last Updated:** August 16, 2026
+- **Last Updated:** December 28, 2026
 
 ### Quick Summary (Asaan Lafzon Mein)
-Agar koi site ya form mobile app mein nahi dikh raha, toh yeh almost always phone ki kharabi nahi balke **account ke visibility rules** ka masla hota hai. App sirf wahi sites aur forms dikhati hai jo signed-in user ko dekhne ki ijazat ho.
+Agar koi site ya form mobile app mein nahi dikh raha, toh yeh almost always phone ki kharabi nahi balke **account ke visibility rules** ka masla hota hai. App sirf wahi sites aur forms dikhati hai jo signed-in user ko dekhne ki ijazat ho — aur **kisi site ko app mein dikhne ke liye kam az kam ek active, shared form hona bhi zaroori hai**!
 
 ![The mobile app Sites list showing the sites the signed-in user can see with distances](./images/mobile-app/site-or-form-visibility-sites-list.png)
 *The app only lists the sites the signed-in user is allowed to see.*
@@ -374,7 +374,9 @@ Agar koi site ya form mobile app mein nahi dikh raha, toh yeh almost always phon
 #### B. Administrators Ke Liye 5 Ordered Checks (Jahan Gap Mile Wahin Ruk Jayein)
 1. **Kya Site Active Aur Assigned Hai?** `Sites` mein ja kar dekhein ke site **active** hai aur user ki **company** us site par **assigned** hai. *(Contractor ko sirf wahi sites dikhti hain jin par unki company assigned ho.)*
 2. **Kahin Route Ne Hide Toh Nahi Kiya?** Agar aapka account **Routes** use karta hai, toh app raw site list ki bajaye **sirf active routes mein maujood sites** dikhati hai! Site kisi **active route** mein honi chahiye, aur agar route specific people par limited hai toh user ka us route ki list mein hona zaroori hai.
-3. **Kya Form User Ke Saath Shared Hai?** Form sirf unhi logon ko dikhta hai jin se woh shared ho (**everyone**, **employees only**, **contractors only**, ya **specific contacts**). **Form Builder** mein sharing check karein.
+3. **Kya Form User Ke Saath Shared Hai? (`Key Rule: At Least 1 Active Shared Form Needed`)**  
+   - **Important:** App kisi **site** ko bhi tabhi list karti hai jab us site par **kam az kam ek active form** ho jisay woh user chala sakta ho! Sharing **`everyone`**, **`employees only`**, **`contractors only`**, ya **`specific contacts`** ho sakti hai.
+   - **Exact Fix Steps:** **`Form Builder`** mein form kholein → **`Permissions`** ke niche **`Who can use this form`** click karein → **`Everyone with my company code`** tick karein *(ya specific people / contractors select karein)* → **`Submit`** click karein → **`Save`** click karein → phir crew se app **refresh ya reopen** karne ko kahein!
 4. **Kya Form Site Se Attached Hai?** Har form ki apni site list hoti hai — woh site form ki site list mein add honi chahiye.
 5. **Kya Form Abhi Active Hai?** **Archived ya deactivated** forms app mein **kabhi show nahi hote**, chahe sharing aur site list bilkul theek hon — agar zaroori ho toh form **reactivate** karein.
 
@@ -382,9 +384,11 @@ Agar koi site ya form mobile app mein nahi dikh raha, toh yeh almost always phon
 - Work order assign karne se contractor ko **site access nahi milta** — contractor ko **dono** chahiye:
   1. Unki company **site** par assigned ho.
   2. **Work order** unhein assigned ho.
-- Agar ek user ko site dikh rahi hai aur teammate ko nahi, toh **dono ke sign-in emails compare karein** — alag contacts par alag **route lists** aur **form sharing rules** apply ho sakte hain.
+  *(Agar sirf work order banaya ho toh app mein kuch nahi dikhega.)*
+- Agar ek user ko site dikh rahi hai aur teammate ko nahi, toh **dono ke sign-in emails compare karein** — alag contacts par alag **route lists** aur **form sharing rules** apply ho sakte hain, isliye saath-saath rakhe 2 phones par alag cheezein dikhna bilkul normal ho sakta hai.
 
 #### D. Still Stuck? (Support Ko 4 Details Bhejein)
+Yeh 4 details bhejne se support visibility rules direct trace karke solve kar deti hai:
 1. App mein use hone wala **email address**
 2. **Company ID**
 3. Exact **site name**
@@ -403,17 +407,17 @@ flowchart TD
     RTE -->|"Yes"| INRTE{"Site in Active Route & User on Route List?"}
     INRTE -->|"No (Routes Filter Raw List)"| HIDE
     INRTE -->|"Yes"| FRM
-    RTE -->|"No"| FRM{"Form Checks: Active + Shared With User + Attached to Site?"}
-    FRM -->|"Any Missing (or Archived/Deactivated)"| HIDF["Form Hidden on That Site"]
-    FRM -->|"All 3 True"| SHOW["Site & Form Visible in Mobile App"]
+    RTE -->|"No"| FRM{"At Least 1 Active Form Shared With User + Attached to Site?"}
+    FRM -->|"Missing Sharing / Archived / No Form on Site"| HIDS["Both Form AND Site Hidden in Mobile App!"]
+    FRM -->|"Form Builder: Who Can Use -> Submit -> Save"| SHOW["Site & Form Visible in Mobile App"]
 ```
 
 #### System Architecture & Rules:
 1. **Strict `AND` Visibility Pipeline (Sab Layers Pass Honi Chahiye):**
    - **Device layer:** Correct `Email + Company ID` + non-stale local cache.
    - **Site layer:** Site `Active` + Company assigned to site.
-   - **Routes layer (Agar Enabled Ho):** Routes active hone par app raw site list **bypass/filter** karke sirf **active routes** ki sites dikhati hai (aur agar route person-restricted ho toh user route list mein hona lazmi hai).
-   - **Form layer (3 Conditions):** Form `Active` (not archived/deactivated) **+** `Shared with user` **+** `Site in form's site list`.
+   - **Routes layer (Agar Enabled Ho):** Routes active hone par app raw site list **filter** karke sirf **active routes** ki sites dikhati hai (aur agar route person-restricted ho toh user route list mein hona lazmi hai).
+   - **Form-Gated Site Visibility (`Key Rule`):** Site app mein tabhi list hoti hai jab us par kam az kam ek **`Active`** form ho **+** `Attached to Site` **+** **`Permissions > Who can use this form`** (`Everyone with my company code` / specific contacts) + **`Submit` -> `Save`** done ho!
 2. **Two-Key Contractor Rule:**
    - Work Order assignment sirf job assign karta hai, **Site access grant nahi karta** — contractor ke liye site assignment hamesha zaroori hai.
 
@@ -421,7 +425,8 @@ flowchart TD
 
 ### 3. Practical Tips (Kaam Ki Baatein)
 - Jab 2 field users ke phones par alag cheezein dikhein, toh sab se pehle dono ke **signed-in email addresses** check karein.
-- Agar aapke account mein **Routes** feature use ho raha hai aur koi nayi site app mein nahi dikh rahi, toh check karein ke woh kisi **active route** mein add hui hai ya nahi.
+- Agar nayi site banayi hai lekin app mein nazar nahi aa rahi, toh check karein ke us par **kam az kam ek Active, Shared Form** attached hai (`Form Builder > Permissions > Who can use this form > Submit -> Save`).
+- Agar account mein **Routes** feature use ho raha hai toh ensure karein ke site kisi **active route** mein add hui hai.
 - Purane forms recreate karne se pehle check karein ke kahin form **deactivated/archived** toh nahi ho gaya.
 
 ---
