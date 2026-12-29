@@ -3108,33 +3108,33 @@ flowchart TD
 ## 32. Snow Command Center 2, Phase 3: Running a Storm
 
 - **Source:** [Snow Command Center 2, Phase 3: Running a Storm](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-3-running-a-storm)
-- **Last Updated:** December 2026 *(Help article updated December 19, 2026)*
+- **Last Updated:** December 2026 *(Help article updated December 28, 2026)*
 
 ### Quick Summary (Urdglish)
 Yeh **Snow Command Center 2 (SCC2)** training ka **Phase 3 of 4** hai, jo storm lifecycle chalane wale 2 main tabs cover karta hai:
 1. **`Weather` Tab** (`Running`, `Closed`, `Coming Weather`, `Suggested`): Yahan storms open, monitor aur close hoti hain, aur closeout reports milti hain *(yaad: **`Send to client contacts`** dabane tak koi closeout report client ko nahi jati!)*.
-2. **`Callouts` Tab**: Yahan aap contractors, clients aur employees se readiness confirmations trace aur collect karte hain *(auto-opened storms par readiness khud jati hai, lekin manually start kiye gaye storm par **`Send readiness request`** khud dabana padta hai!)*.
+2. **`Callouts` Tab**: Yahan aap contractors, clients aur employees se readiness confirmations track aur collect karte hain — is mein phone answers (`Mark all sites ready`), follow-up notices, aur storm call-off ke liye **`Cancel callouts` / `Send stand-down notice`** tools bhi shamil hain *(manual storms ya `Manual only` setting par **`Send readiness request`** khud dabana padta hai)*.
 
 ---
 
 ### 1. Part A — `Weather` Tab (4 Sub-Tabs)
 
 #### 1. `Running` Sub-Tab (Live Storm Cards & Buttons)
-Live storm card par naam (area + dates, e.g., `Park City area · Dec 11–13`), time zone, started time, cities, **`Snow so far (radar estimate)`**, **`Additional forecast snow`**, aur **`Readiness`** counts (`ready`, `not ready`, `unanswered`, `open escalations`) dikhte hain *(weather data stale ho toh dono snow figures `"not available"` dikhti hain)*.
+Live storm card par naam (area + dates, e.g., `Butte area · Nov 17–18`), time zone, started time, cities (`Carson City, Reno · 2 sites`), **`Snow so far (radar estimate)`**, **`Additional forecast snow`**, aur **`Readiness`** counts (`ready`, `not ready`, `unanswered`, `open escalations`) dikhte hain *(weather data stale ho toh dono snow figures `"not available"` dikhti hain)*.
 
 ![Running storm card on the Weather tab showing radar estimate, forecast snow, readiness, and actions](./images/onboarding-guides/scc2-phase3-running-storm-card.png)
 
 - **Action Buttons on Card:**
   - **`Show on desk`**: Poori desk ko isi storm par filter karke `Sites` tab kholta hai (`Show all` se filter hatta hai).
   - **`Storm report (Excel)`** aur **`Reports`**: Excel workbook aur PDF versions deta hai.
-  - **`History`** aur **`Briefing`**: Storm history aur city-by-city snow + NWS advisory breakdown *(Draft storyline ke liye complete forecast run chahiye)*.
+  - **`History`** aur **`Briefing`**: Kis ne storm kab aur kitni sites ke saath start ki + city-by-city snow aur NWS advisory breakdown *(Draft storyline ke liye complete forecast run chahiye)*.
   - **`End storm` & `Dismiss`**: Yeh sirf tab dikhte hain jab card kahe `"The forecast and radar cannot decide whether this storm happened."` — baraf pari ho toh **`End storm`**, aur storm bilkul na aaya ho toh **`Dismiss`**.
 
 ![Briefing view for a running storm showing forecast model, city snow so far, and NWS advisories](./images/onboarding-guides/scc2-phase3-storm-briefing.png)
 
 #### 2. `Closed` Storms & Closeout Reports
-- Closed storms **Month** ya **Year** ke hisaab se group hoti hain (`"Closed out. Its report is kept as it was sent."`).
-- Card par **`Reports`** dabane se har closeout report version dikhta hai (e.g., `Version 1`, `Version 2 · replaces version 1`) **`Download PDF`**, **`Send to client contacts`**, aur **`Details`** ke saath.
+- Closed storms **Month** ya **Year** ke hisaab se group hoti hain count ke saath (`"Closed out. Its report is kept as it was sent."`).
+- Card par **`Reports`** dabane se har closeout report version dikhta hai (e.g., `Version 2 · replaces version 1`) **`Download PDF`**, **`Send to client contacts`**, aur **`Details`** ke saath.
 - **Important Send Rule:** Jab tak koi **`Send to client contacts`** press na kare tab tak kuch email nahi hota; **ek baar send karne ke baad future revised versions unhi logon ko khud chale jaate hain!**
 - *`"no forecast area issued for this storm's sites"` kyun likha aata hai?* → Kyunki forecast area sirf tab banta hai jab kisi site par lagataar 2 forecast runs mein 24h snowfall >= `1 inch` ho — iska matlab "no snow" nahi hota!
 
@@ -3143,42 +3143,48 @@ Live storm card par naam (area + dates, e.g., `Park City area · Dec 11–13`), 
 ![Closed storm report versions dialog showing Download PDF and Send to client contacts](./images/onboarding-guides/scc2-phase3-closeout-versions.png)
 
 #### 3. `Coming Weather` & `Suggested` Sub-Tabs
-- **`Coming Weather`**: Sites ko touch karne wale forecast areas cards par aate hain expected snowfall, snow start time aur **`Start storm now`** button ke saath *(contractors ko forecast emails khud jati hain)*. Storm tab auto-open hota hai jab **lagataar 2 forecast runs** snow start **24 hours ke andar** aur area mein **kam az kam 1 inch** forecast dikhayein.
-- **`Suggested`**: Storms ke bahar record hui baraf dhoondhta hai — `Dates` aur `At least (in)` set karke matching sites par **`Close out as a storm`** click kar sakte hain.
+- **`Coming Weather`**: Sites ko touch karne wale forecast areas cards par aate hain expected range, snow start time aur **`Start storm now`** button ke saath *(contractors ko forecast emails khud jati hain; koi area na ho toh `"No forecast area touches your sites right now."` likha aata hai)*. Storm tab auto-open hota hai jab **lagataar 2 forecast runs** snow start **24 hours ke andar** aur area mein **kam az kam 1 inch** forecast dikhayein *(dekhein [Why Hasn't My Storm Started?](https://help.sitefotos.com/articles/why-hasnt-my-storm-started))*.
+- **`Suggested`**: Storms ke bahar record hui baraf dhoondhta hai — `Dates` aur `At least (in)` set karke matching sites par **`Close out as a storm`** click kar sakte hain *(match na mile toh `"No snow is recorded at sites outside your storms for these dates."` dikhta hai)*.
 
 ---
 
-### 2. Part B — `Callouts` Tab (Readiness Queue & Writing Callouts)
+### 2. Part B — `Callouts` Tab (Readiness Queue, Phone Answers & Standing Down)
 
 Queue ke upar har running storm ki status line hoti hai:
 - **`"Readiness sent..."`**: Auto-opened storm par desk khud bhej chuki hai — dobara na bhejein, neeche queue work karein.
-- **`"No readiness request has gone out..."`**: Yeh tab hota hai jab storm aapne **manually** start kiya ho — **`Send readiness request`** click karein.
+- **`"No readiness request has gone out for this storm."`**: Yeh tab hota hai jab storm aapne **manually** start kiya ho (ya `Storm settings` **`Manual only`** par ho) — **`Send readiness request`** click karein.
 
 ![Callouts tab showing running storm line and queue with Urgent chips and Mark answered by phone](./images/onboarding-guides/scc2-phase3-callouts-tab.png)
 
 1. **Work the Queue (`Callouts` Table):**
-   - Columns: `Person`, `Company`, `Storm`, `Sites` (`0 answered · 5 unanswered`), `Reply by`, `Delivery`, `Last response`.
+   - Har contractor ki **ek row per storm** dikhti hai unke **phone number** ke saath (`Person`, `Company`, `Storm`, `Sites` e.g. `0 answered · 1 unanswered`, `Reply by`, `Delivery`, `Last response`).
    - Chips: **`Urgent`** = snow within **6 hours**; **`Warning`** = snow within **12 hours**.
    - Row Actions:
-     - **`Mark answered by phone`**: `Yes they can` ya `No they cannot` + kisse baat hui, unka role, kya kaha → **`Record it`**.
-     - **`Resend`** (unanswered logon ko) aur **`Conversation`** (Phase 4 timeline).
+     - **`Mark answered by phone`**: `Yes they can` ya `No they cannot` + kisse baat hui, unka role, kya kaha likhein. Fast shortcut ke liye **`Mark all sites ready`** ek saath saari sites ready set kar deta hai — **lekin jab tak aap `Record it` click nahi karte kuch save nahi hota!**
+     - **`Resend`** (unanswered logon ko) aur **`Conversation`** *(Phase 4 timeline)*.
    - Contractors emailed link se **bina login** `Ready` ya `Not ready` (reason lazmi → escalation banti hai) jawab dete hain. Reply-by deadline se **6 hours pehle** 1 automatic reminder jata hai.
 
-2. **Read a Callout (`Edit / new callout > Who has not answered`):**
-   - Storm line par **`Edit / new callout`** khol kar kisi callout par click karein toh **`Who has not answered`** list dikhti hai (`Silent for 12h`, phone/email, delivery status, aur sites).
+2. **Cancel Callouts & Stand-Down Notices (Storm Call Off Karna):**
+   - Agar storm call off karna ho, toh **`Cancel callouts`** se storm ki **tamam active callouts** cancel karein, ya kisi ek batch ke liye **`Cancel this callout`** dabayein.
+   - **Cancel Effect:** Reminders foran ruk jate hain, aur jo contractors email link kholein unhein dikhta hai ke **callout cancel ho chuki hai**.
+   - Cancel ke baad **`Send stand-down notice`** click karke un sites ke liye pre-written stand-down notice bhejein.
+   - *(Rule: Follow-up emails hamesha **callout** ke andar se bheji jati hain, contractor ki table row se nahi!)*
+
+3. **Read a Callout (`Edit / new callout > Who has not answered`):**
+   - Storm line par **`Edit / new callout`** khol kar kisi callout par click karein toh **`Who has not answered`** list dikhti hai (`Silent` duration, phone/email, delivery status, aur sites).
    - Yahin se **`Send a follow-up Callout`** use karein (purane silent logon ko dobara poochne ke liye), ya **`Write another callout`**.
    - Agar `Delivery` **`Bounced`** dikhaye, toh email kabhi nahi pahunchi — contact ka email theek karein!
 
 ![Who has not answered view showing Silent timers, Delivered state, and Send a follow-up Callout](./images/onboarding-guides/scc2-phase3-who-not-answered.png)
 
-3. **Write a Callout (`Edit / new callout > Write a callout`):**
+4. **Write a Callout (`Edit / new callout > Write a callout`):**
    - **Audience Choose Karein:**
      - **`The contractors on these sites`**: `Ready` / `Not ready` (+ reason) jawab dete hain.
      - **`The clients whose sites these are`**: `No change`, `Site closed`, ya `Special instructions` jawab dete hain.
-     - **`Your employees`**: Site managers se shuru hote hain *(manual picked employees ko callout ki saari sites milti hain)*.
-   - **`Subject`** (max `255` chars) aur **`Message`** likhein tokens ke saath: `{{recipient_name}}`, `{{company}}`, `{{vendor_name}}`, `{{storm_name}}`, `{{site_list}}`, `{{site_count}}`, `{{deadline}}`, `{{link}}`.
-   - **`Ask for a yes or no`** ON aur **`Reply by`** deadline set karein *(review screen par deadline lock/fix hoti hai)*.
-   - **`Who gets this callout`**: `Every site on this storm` ya `Only sites forecast at or above 0.5"` (+ `Map selection` / `Warning zones`) → **`Review recipients`** → Send! *(Missing forecast par warning aati hai: `"Sites with no data are unknown - never assume zero."`)*
+     - **`Your employees`**: Sites par assigned managers se shuru hote hain.
+   - **`Subject`** aur **`Message`** edit karein tokens ke saath: `{{recipient_name}}`, `{{company}}`, `{{vendor_name}}`, `{{storm_name}}`, `{{site_list}}`, `{{site_count}}`, `{{deadline}}`, `{{link}}`.
+   - **`Ask for a yes or no`** ON rakhein aur **`Reply by`** deadline set karein *(review screen par deadline lock/fix ho jati hai)*.
+   - **`Who gets this callout`**: `Every site on this storm` ya `Only sites forecast at or above 0.5"` (saath `Map selection` ya `Warning zones` se sites add karein; har recipient ko **sirf apni sites** dikhti hain) → **`Review recipients`** → Send! *(Missing forecast par warning aati hai: `"Sites with no data are unknown - never assume zero."`)*
 
 ![Write a callout screen with audience radio options, merge variables, deadline, and site filter](./images/onboarding-guides/scc2-phase3-write-callout.png)
 
@@ -3188,26 +3194,30 @@ Queue ke upar har running storm ki status line hoti hai:
 
 1. **Two-Run Forecast Auto-Open Gate vs. Manual Storm Start:**
    - Storm automatically tabhi open hota hai jab **lagataar 2 forecast runs** dono snow start ko **24 hours ke andar** aur area mein **>= 1 inch** snowfall dikhayein.
-   - Auto-open par **readiness request** khud bhej di jati hai; **manually (`Start storm now`)** start karne par system readiness request khud **nahi** bhejta (`Send readiness request` manual trigger hai).
+   - Auto-open par (agar `Storm settings` `Send automatically` par hon) **readiness request** khud bhej di jati hai; **manually (`Start storm now`)** start karne par ya `Manual only` par system readiness khud **nahi** bhejta (`Send readiness request` dabana parta hai).
    - Isi tarah agar radar/forecast conflict ho (`"The forecast and radar cannot decide whether this storm happened"`), toh manual **`End storm`** vs **`Dismiss`** decide karna hota hai.
 
-2. **One-Shot Client Send Activation (`Closed` Closeout Reports):**
+2. **Cancellation, Stand-Down & Commit Rules:**
+   - **`Mark answered by phone`** mein **`Mark all sites ready`** sirf form toggle hai — **`Record it`** dabane tak DB write nahi hota.
+   - **`Cancel callouts`** / **`Cancel this callout`** reminders rok kar live email links ko cancelled state dikhata hai, aur **`Send stand-down notice`** pre-written cancellation notice bhejta hai.
+
+3. **One-Shot Client Send Activation (`Closed` Closeout Reports):**
    - System automatic closeout report generate karke **`Closed > Reports`** mein version save karta hai, lekin client ko auto-email **nahi** karta jab tak pehli dafa **`Send to client contacts`** click na ho. Uske baad koi revised `Version 2`, `3` aaye toh unhi selected client contacts ko automatically send hota hai.
 
-3. **Multi-Audience No-Login Link & Auto-Escalation Hook:**
-   - Callout recipients bina login ke apni unique **`{{link}}`** se jawab dete hain (har banda sirf apni assigned sites dekhta hai). Contractor ke **`Not ready`** answer par reason mandatory hota hai aur system automatically ek **Escalation** raise kar deta hai.
-   - Delivery fail (`Bounced`) hone par contact tab tak unanswered rehta hai jab tak valid email update na ki jaye.
+4. **Multi-Audience No-Login Link & Auto-Escalation Hook:**
+   - Callout recipients bina login ke apni unique **`{{link}}`** se jawab dete hain (har banda sirf apni sites dekhta hai). Contractor ke **`Not ready`** answer par reason mandatory hota hai aur system automatically ek **Escalation** raise kar deta hai.
 
 ```mermaid
 flowchart TD
     CW["Coming Weather: 2 Consecutive Runs Within 24h & >= 1 in?"] -->|"Yes (Auto-Open)"| RUN["Running Storm + Auto Readiness Request"]
     CW -->|"Manual Click: Start storm now"| MAN["Running Storm (No Auto Callout -> Press Send readiness request)"]
-    MAN --> CAL["Callouts Tab (Urgent < 6h, Warning < 12h, 1 Reminder at -6h)"]
+    MAN --> CAL["Callouts Tab (1 Row/Contractor/Storm, Urgent < 6h, Warning < 12h, Reminder -6h)"]
     RUN --> CAL
     CAL --> RSP{"Contractor Answer via Emailed Link or Phone"}
-    RSP -->|"Ready"| RDY["Site Marked Ready"]
+    RSP -->|"Ready (or Mark all sites ready -> Record it)"| RDY["Site Marked Ready"]
     RSP -->|"Not Ready (Reason Required)"| ESC["Auto-Raises Escalation!"]
-    CAL -->|"Bounced Delivery"| FIX["Fix Contact Email -> Follow-Up Callout"]
+    CAL -->|"Call Off Storm"| CAN["Cancel callouts / Cancel this callout -> Send stand-down notice"]
+    CAL -->|"Bounced Delivery"| FIX["Fix Contact Email -> Follow-Up From Callout"]
     RUN -->|"Ambiguous Forecast & Radar"| DEC{"Press End storm (Snowed) OR Dismiss (No Snow)"}
     DEC -->|"End storm"| CLS["Closed Out -> Reports Tab"]
     CLS -->|"First Manual Send"| SND["Send to client contacts -> Subsequent Revised Versions Auto-Send"]
@@ -3217,13 +3227,16 @@ flowchart TD
 ---
 
 ### 4. Practical Tips & Quick Troubleshooting
-- **Storm Open Hote Hi `Callouts` Check Karein:** Deadline se pehle silent contractors ko call karein aur phone answers foran **`Mark answered by phone`** par record karein; unanswered chase karne ke liye naye callout ki bajaye **`Who has not answered > Send a follow-up Callout`** use karein.
-- **Closeout Report Review Pehle Karein:** Pehli dafa **`Send to client contacts`** dabane se pehle Version 1 ko dhyan se review karein, kyunki uske baad revised versions unhi contacts ko auto-send honge.
+- **Storm Open Hote Hi `Callouts` Check Karein:** Deadline se pehle silent contractors ko call karein aur phone answers foran **`Mark answered by phone`** par record karein; unanswered chase karne ke liye row ki bajaye **`Who has not answered > Send a follow-up Callout`** use karein.
+- **Closeout Report Review Pehle Karein:** Pehli dafa **`Send to client contacts`** dabane se pehle report ko dhyan se review karein, kyunki uske baad revised versions unhi contacts ko auto-send honge.
 - **Troubleshooting Quick Checks:**
-  - *Storm khul gaya lekin readiness nahi gayi?* → Storm manually start hua tha — `Callouts` tab par **`Send readiness request`** dabayein.
+  - *Storm open hua lekin readiness nahi gayi?* → Storm manually start hua tha ya **`Storm settings`** **`Manual only`** par hai — **`Callouts`** tab par **`Send readiness request`** dabayein.
   - *Contractor ko email nahi mili?* → `Delivery` column mein **`Bounced`** aur site contacts check karein.
+  - *Forecast baraf dikha raha hai lekin storm open nahi hua?* → Lagataar 2 forecast runs within 24h chahiye; **`Coming Weather`** card dekhein ya khud start karein (ya [Why Hasn't My Storm Started?](https://help.sitefotos.com/articles/why-hasnt-my-storm-started) parhein).
+  - *Storm card par **`End storm`** aur **`Dismiss`** dikh rahe hain?* → Forecast aur radar faisla nahi kar pa rahe; baraf pari ho toh **`End storm`** dabayein.
   - *`Snow so far` `"not available"` dikha raha hai?* → Weather data stale hai — agle update ke baad check karein.
   - *Baraf giri lekin koi storm open nahi hua?* → **`Weather > Suggested`** par `Dates` + `At least (in)` laga kar **`Close out as a storm`** use karein.
+- **Next Guide:** [Snow Command Center 2, Phase 4: Escalations, Communication and Reports](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-4-escalations-communication-and-reports)
 
 ---
 
