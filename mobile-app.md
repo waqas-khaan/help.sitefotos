@@ -97,10 +97,10 @@ flowchart TD
 ## 2. Clearing Out of a Form or Site You Are Checked Into
 
 - **Article URL:** https://help.sitefotos.com/articles/clear-out-of-a-form
-- **Last Updated:** December 19, 2026
+- **Last Updated:** December 28, 2026
 
 ### Quick Summary (Asaan Lafzon Mein)
-Sitefotos mobile app aapko **ek waqt mein sirf ek form par checked-in** rehne deti hai. Agar aap ghalti se galat site par check in ho jayein ya koi form complete na kar pa rahe hon, toh aap naya kaam shuru nahi kar sakte. **Clear Out** bina form submit kiye aapka check-in free kar deta hai.
+Sitefotos mobile app aapko **ek waqt mein sirf ek form par checked-in** rehne deti hai. Agar aap ghalti se galat site par check in ho jayein ya koi form complete na kar pa rahe hon, toh aap naya kaam shuru nahi kar sakte. **Clear Out** sirf **active check-in** ke dauran bina form submit kiye aapka check-in release kar deta hai *(ek baar form submit ho jaye toh check-in/out app ya website se delete nahi ho sakta)*.
 
 ![Mobile app screen showing checked-in item in orange and red Clear button after swiping left](./images/mobile-app/clear-out-swipe-left.png)
 
@@ -123,17 +123,20 @@ Sitefotos mobile app aapko **ek waqt mein sirf ek form par checked-in** rehne de
   - Us form se **koi service record nahi hoti**.
 - **Kya Safe Rehta Hai:**
   - Jo **photos aap pehle hi khinch chuke hain** woh **delete nahi hotin** — woh phir bhi aapki company ke account mein **upload** hoti hain!
+- **Active-Only Limit (`After Submission` Rule):**
+  - Clear Out **sirf tab kaam karta hai jab check-in abhi active ho**. Ek baar agar form **submit** ho jaye, toh uska **check-in aur check-out** na mobile app se hataya ja sakta hai aur na website se! Agar kisi submitted visit ko remove karwana ho toh **Sitefotos Support** se contact karein.
 
 ---
 
-### 2. How the System Actually Works (Single Active Check-In Lock & Photo Independence)
+### 2. How the System Actually Works (Single Active Check-In Lock, Photo Independence & Submit Gate)
 
 ```mermaid
 flowchart TD
-    LOK["Single Active Check-In Lock (1 Form at a Time)"] -->|"Blocks Starting Another Site/Form"| STUCK["Checked Into Wrong Site or Unfinishable Form"]
+    LOK["Single Active Check-In Lock (1 Form at a Time)"] -->|"While Still Active (Unsubmitted)"| STUCK["Checked Into Wrong Site or Unfinishable Form"]
     STUCK -->|"Swipe Left on Orange Row -> Red Clear -> Confirm"| CLR["Clear Out Action"]
     CLR -->|"Device Draft + Lock"| REL["Cancels Check-In + Deletes Local Unsubmitted Form + Records 0 Services"]
     CLR -->|"Already Taken Photos"| PHO["Photos Unaffected -> Still Upload to Company Account"]
+    LOK -->|"Form Already Submitted"| SUB["Check-In & Check-Out Cannot Be Removed in App or Website -> Contact Support"]
     WORK["Normal Completed Work"] -->|"Always Check Out Normally"| REC["Records Services + Time On Site"]
 ```
 
@@ -142,12 +145,15 @@ flowchart TD
    - App ek time par sirf **1 active check-in** rakhti hai. Jab tak active (orange) check-in clear ya submit na ho, user kisi doosri site ya form par check in nahi kar sakta.
 2. **Form Draft vs Already-Taken Photos:**
    - Clear karne par local unsubmitted **form data** delete hota hai aur **check-in cancel** hota hai (koi service record nahi hoti), jabke **pehle se li gayi photos unaffected rehti hain** aur phir bhi company ke account mein **upload** ho jati hain.
+3. **Post-Submission Irreversibility Gate:**
+   - Clear Out sirf pre-submit active state mein allowed hai — form **submit** hone ke baad check-in/check-out records app aur backoffice website dono se remove nahi kiye ja sakte; cleanup ke liye **Support** ki madad chahiye hoti hai.
 
 ---
 
 ### 3. Practical Tips (Kaam Ki Baatein)
-- **Clear Out sirf tab use karein** jab check-in **ghalti** se hua ho ya visit **complete na ho sakti ho**.
+- **Clear Out sirf tab use karein** jab check-in **ghalti** se hua ho ya visit **complete na ho sakti ho** — aur **submit karne se pehle** karein!
 - Agar kaam waqai complete hua hai toh **kabhi Clear Out na karein** — hamesha **normal Check Out** karein taake aapki **services** aur **time on site** properly record ho sakein!
+- Ghalat form ghalti se **submit** ho gaya ho? Ab app ya web se clear nahi hoga — seedha **Support** ko visit details bhejein.
 
 ---
 
