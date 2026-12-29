@@ -926,12 +926,12 @@ flowchart TD
 ## 11. Signing Into the Sitefotos Website and Resetting Your Password
 
 - **Article URL:** https://help.sitefotos.com/articles/website-sign-in-password-reset
-- **Last Updated:** December 19, 2026
+- **Last Updated:** December 28, 2026
 
 ### Quick Summary (Asaan Lafzon Mein)
 Sitefotos ki **website (`www.sitefotos.com`)** aur **mobile app** ke login systems bilkul alag hain:
 - **Website (Admins & Office Users):** **Email + Password** se chalti hai.
-- **Mobile App (Field Crews):** **Email + Company ID** se chalti hai — **bina kisi password ke**.
+- **Mobile App (Field Crews):** **Email + Company ID** se chalti hai — **bina kisi password ke** *(dekhein [Signing in to the Sitefotos Mobile App](https://help.sitefotos.com/articles/mobile-app-sign-in))*.
 
 ![The Sitefotos sign-in modal with email, password, and Forgot your password link highlighted](./images/general/website-sign-in-forgot-password.png)
 
@@ -945,14 +945,16 @@ Sitefotos ki **website (`www.sitefotos.com`)** aur **mobile app** ke login syste
 3. Agar aap naye user hain, toh jab administrator ne aapka account banaya hoga, aapka password **`Sitefotos website login`** subject wali welcome email mein aaya hoga.
 
 #### B. Bhoola Hua Password Reset Karna
-1. Sign-in modal par **`Forgot your password?`** (Forgot Password) click karein.
+1. Sign-in modal par **`Forgot your password?`** (`Forgot Password`) click karein.
 2. Apna email address enter karke submit karein.
 3. **`noreply@sitefotos.com`** ki taraf se **`Reset Password - Sitefotos`** subject wali email check karein (inbox mein na mile toh **spam folder** dekhein) aur steps follow karein.
+4. **Reset Link Expired / Already Used Error:** Agar reset link kholne par likha aaye ke **link expire ho gaya hai ya pehle hi use ho chuka hai** — toh yaad rakhein har link **sirf ek baar** aur **mehdood waqt (limited time)** ke liye kaam karta hai! Usi page par **naya link request karne wala button** click karein, ya agar password pehle hi change kar chuke hain toh seedha **Sign in** karein.
 
 #### C. Agar Reset Email Bilkul Na Aaye Toh Kya Karein?
 - Reset email **sirf tabhi aati hai jab diya gaya email kisi active account par registered ho**.
 - Agar spelling mein ghalti (typo) ho ya aap woh email daal rahe hon jo administrator ke enter kiye hue address se mukhtalif ho, toh **koi email nahi aayegi**.
 - **Hal:** Apne **administrator** se rabta karein — woh confirm kar sakte hain ke aapke account par kaunsa email registered hai, aur team members ke liye Sitefotos se **login email resend** kar sakte hain (jis se **ek naya / fresh password issue** ho jata hai).
+- Field crews ko aam taur par website password ki zaroorat hi nahi hoti — mobile app sign-in ke liye [Signing in to the Sitefotos Mobile App](https://help.sitefotos.com/articles/mobile-app-sign-in) dekhein.
 
 ---
 
@@ -963,7 +965,8 @@ flowchart TD
     USR{"User Type / Platform"} -->|"Website (www.sitefotos.com) - Office / Admins"| WEB["Login: Email + Password (Welcome Email: 'Sitefotos website login')"]
     USR -->|"Mobile App - Field Crews"| APP["Login: Email + Company ID (No Website Password Needed)"]
     WEB -->|"Forgot Password"| RST{"Email Matches Active Registered Account?"}
-    RST -->|"Yes"| SENT["Sends 'Reset Password - Sitefotos' from noreply@sitefotos.com"]
+    RST -->|"Yes"| SENT["Sends 'Reset Password - Sitefotos' from noreply@sitefotos.com (Single-Use + Time-Limited Link)"]
+    SENT -->|"Link Clicked Later / Twice"| EXP["Shows Expired / Already Used -> Click Request New Link OR Sign In If Already Changed"]
     RST -->|"Typo / Wrong Email / Inactive Account"| NONE["No Reset Email Sent"]
     NONE -->|"Admin Action"| RESEND["Admin Checks Email & Resends Login Email -> Issues Fresh Password"]
 ```
@@ -971,9 +974,11 @@ flowchart TD
 #### System Architecture & Rules:
 1. **Separate Web vs Mobile Authentication:**
    - Website password-based auth use karti hai (`www.sitefotos.com`), jabke mobile app Company ID + email auth use karti hai (crews ko website password ki zaroorat nahi hoti).
-2. **Active-Account & Exact-Match Filter on Reset:**
+2. **Single-Use & Time-Limited Reset Tokens:**
+   - Har password reset link **ek hi baar** aur **mehdood time window** tak valid rehta hai. Dobara click ya expiry par page seedha **new link request button** deta hai (ya password pehle change ho chuka ho toh direct login karein).
+3. **Active-Account & Exact-Match Filter on Reset:**
    - Password reset sirf active registered email match hone par hi `noreply@sitefotos.com` se mail bhejta hai; mismatch/typo/inactive account par email trigger nahi hoti.
-3. **Admin Resend Issues a Fresh Password:**
+4. **Admin Resend Issues a Fresh Password:**
    - Admin jab team member ka login email Sitefotos se resend karta hai, toh system purane ki bajaye ek **fresh password** issue karta hai.
 
 ---
@@ -981,6 +986,7 @@ flowchart TD
 ### 3. Practical Tips (Kaam Ki Baatein)
 - Field crew ke liye website password reset karne ki zaroorat nahi — unhein mobile app ke liye sirf unka registered email aur **Company ID** chahiye.
 - Reset email na mile toh pehle **Spam/Junk** mein `noreply@sitefotos.com` search karein, phir admin se account email verify karwayein.
+- Reset link "expired or already used" kahe toh purani mail bar-bar kholne ke bajaye page ke button se fresh link request karein.
 
 ---
 
