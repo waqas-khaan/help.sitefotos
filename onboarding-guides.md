@@ -2291,7 +2291,7 @@ flowchart TD
 ## 24. Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing
 
 - **Source:** [Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-4)
-- **Last Updated:** December 19, 2026 *(Article updated December 11, 2026)*
+- **Last Updated:** December 28, 2026 *(Original guide date: December 11, 2026)*
 
 ### Quick Summary (Urdglish)
 Yeh *Pricing, Invoicing and Billing* series ka **Phase 4 of 5** hai! **`Per Month`** aur **`Per Season`** fixed fees crew ki reported services se bill **nahi** hotin — woh apne **Installments schedule** par bill hoti hain. Agar **`Automatic fee billing`** ON ho, toh har installment date par system Client Contract se ek **unsent invoice** aur Contractor Contract se ek **`Unbilled` bill** khud bana kar **`Accounting`** mein rakh deta hai (bina notification bheje!). Har monthly/seasonal fee ke liye apni **single-service `Service Type`** (e.g., `Seasonal Monthly Billing`) banana zaroori hai taake invoice par ghalt service naam (e.g., `Plow Lots`) na chhape!
@@ -2301,11 +2301,11 @@ Yeh *Pricing, Invoicing and Billing* series ka **Phase 4 of 5** hai! **`Per Mont
 ### 1. Step-by-Step Guide (Urdglish mein)
 
 #### Before You Start
-- Phase 1 complete ho, aur site par **Client Contract** (aur subcontracted ho toh **Contractor Contract**) mein **`Per Month`** ya **`Per Season`** row ho.
+- Complete [Phase 1: Pricing Contracts and How Services Are Priced](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1), aur site par **Client Contract** (aur subcontracted ho toh **Contractor Contract**) mein **`Per Month`** ya **`Per Season`** row ho.
 
 #### Step 1: Automatic Fee Billing ON Karein
 1. **`Account Settings > Accounting Settings > Automatic fee billing`** par jayein.
-2. **`Create fee invoices and bills automatically`** toggle ON karein aur **`Save`** dabayein. *(Yeh setting by default OFF hoti hai — OFF rehne par system kuch create nahi karta aur aapko invoices/bills khud banani padti hain).*
+2. **`Create fee invoices and bills automatically`** toggle ON karein. Screen khud batati hai: *"When on, fees are created as unsent invoices and bills when they come due. When off, nothing is created."* *(Yeh setting by default OFF hoti hai — OFF rehne par system kuch create nahi karta aur aapko invoices/bills khud banani padti hain).*
 
 ![Automatic fee billing setting in Account Settings > Accounting Settings](./images/onboarding-guides/pricing-phase-4-auto-fee-setting.png)
 
@@ -2315,11 +2315,12 @@ Yeh *Pricing, Invoicing and Billing* series ka **Phase 4 of 5** hai! **`Per Mont
 3. **`Per Month`** ya **`Per Season`** row par **`Installments Details`** (schedule icon) kholein:
    - Dates aur amounts enter karein *(saari installments ka sum row ki total price ke barabar hona zaroori hai)*.
    - **`Generate invoice before due date`** ko **`Same day (0 days)`** ya pehle (earlier) set karein.
-   - **`Done`** / **`Save`** click karein.
+   - **`Save`** click karein.
 
-> **Date Cutoff Rules (Zaroori):**
+> **Date Cutoff & Toggle-Off Warnings (Zaroori):**
 > - Jo installment date row create karte waqt **pehle hi guzar chuki ho**, woh automatic bill **nahi** hoti.
-> - **`January 1, 2027`** se pehle wali dates ke installments bhi automatically create **nahi** hote — unhein manually banana padta hai.
+> - **`January 1, 2027`** se pehle wali dates ke installments bhi automatically create **nahi** hote — unhein khud banana padta hai.
+> - Agar automatic fee billing **OFF** ho, toh **Installments dialog** khud warn karta hai ke in installments ke liye koi invoice ya bill nahi banegi — **Account Owner** isay `Accounting Settings` mein ON kar sakta hai.
 
 ![Installments window opened from Per Season row with dates, amounts, and Generate invoice before due date](./images/onboarding-guides/pricing-phase-4-installments-details.png)
 
@@ -2373,6 +2374,7 @@ flowchart TD
   - *Invoice par ghalt service naam aa raha hai?* → Fee wali `Service Type` mein 1 se zyada services hain; usko single-service type par shift karein.
   - *Services par `$0.00 "Covered by the seasonal fee"` dikh raha hai?* → Yeh bilkul sahi hai — fee installment se bill hoti hai taake services dubara charge na hon.
   - *Koi fee invoice nahi bani?* → Check karein: toggle ON hai, installment row creation par past nahi thi, aur date **`January 1, 2027`** ya uske baad ki hai.
+- **Next Guide:** [Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-5)
 
 ---
 
