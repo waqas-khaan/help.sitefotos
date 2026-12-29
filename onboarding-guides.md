@@ -51,6 +51,7 @@
 45. [New User Onboarding Guide](#45-new-user-onboarding-guide)
 46. [Photos: How to Manage Your Dashboard](#46-photos-how-to-manage-your-dashboard)
 47. [Site Leads: How are They Different from Sites?](#47-site-leads-how-are-they-different-from-sites)
+48. [Resource Catalog: Choose the QuickBooks Item for Each Service](#48-resource-catalog-choose-the-quickbooks-item-for-each-service)
 
 ---
 
@@ -4586,3 +4587,88 @@ flowchart TD
 - **Pro-Tip (Prospect Stage Par Hi Geofence Lagayein):** Lead banate waqt hi address search kar ke geofence set kar lein — deal won hone par wahi coordinates aur data seedha active Site par carry over ho jate hain.
 - **Activities Log Rakhna Mat Bhoolein:** Har prospect call/email **`CRM → Activities`** mein log karein taake team members bina pooche pipeline history samajh sakein.
 - **Confusion Door Karein (`CRM` vs Main List):** Active billing/servicing wali properties **`Sites`** mein hoti hain; jin properties se abhi deal finalize nahi hui woh **`CRM > Site Leads`** mein rehti hain taake crews ke mobile app ya routes mein ghalti se na aa jayein.
+
+---
+
+## 48. Resource Catalog: Choose the QuickBooks Item for Each Service
+
+**Source:** [Resource Catalog: Choose the QuickBooks Item for Each Service](https://help.sitefotos.com/categories/onboarding)  
+**Category:** Onboarding Guides | **Last Updated:** December 28, 2026
+
+### 1. Quick Summary (Asaan Lafzon Mein)
+Ab aapke **`Resource Catalog`** ki har **service** (`Service Type`) ka apna **ek QuickBooks item** hota hai. Jab bhi us service se jura koi catalog item **save**, **import**, **invoice**, **bill**, ya **QuickBooks mein export** hota hai, Sitefotos wahi mapped QuickBooks item use karta hai. Is guide mein aap seekhenge ke **unlinked services (`No QuickBooks item` tile)** kaise dhoondhte hain, aur kisi ek catalog item ya kayi items par ek saath QuickBooks item kaise set karte hain.
+
+> **Sabse Zaroori Rule (Service-Level Ownership):**  
+> **QuickBooks item poori `service` par set hota hai, sirf ek catalog item par nahi!** Iska matlab agar aap ek catalog item par QuickBooks item change karte hain, toh **us same service ke saare catalog items par automatically change apply ho jata hai**. *(Agar 2 catalog items ko alag-alag QuickBooks items chahiye hon, toh unhein alag services par rakhna hoga.)*
+
+---
+
+### 2. Step-by-Step Guide (Urdglish)
+
+#### Before You Start (Shuru Karne Se Pehle)
+- Aapka Sitefotos account **QuickBooks** se connected ho, aur jo items aap link karna chahte hain woh **pehle se QuickBooks mein maujood** hon *(setup ke liye [QuickBooks and Sitefotos Sync](https://help.sitefotos.com/articles/quickbooks-and-sitefotos-sync) dekhein)*.
+- Aapke login ke paas **`Resource Catalog`** edit karne ki permission ho.
+- Aapko pehle se pata ho ke kaun si service kis QuickBooks item par post honi chahiye *(maslan salting services ke liye `"Salt"` item)*.
+
+---
+
+#### Part A: Baghair QuickBooks Item Wali Services Dhoondhna
+1. **`Resources > Resource Catalog`** par jayein.
+2. Page ke top par mojood summary tiles mein **`No QuickBooks item`** tile par click karein *(maslan count `98` dikhega)*.
+3. Ab list filter ho kar **sirf woh catalog items** dikhayegi jin ki service par abhi koi valid QuickBooks item set nahi hai.
+4. Filter clear karke poori list wapas dekhne ke liye **`Show all`** click karein.
+
+---
+
+#### Part B: Kisi Ek Catalog Item Par QuickBooks Item Set Karna
+1. Matlooba catalog item ki row par **edit (pencil) icon** click karein.
+2. **`Edit Item`** window khulne par **`QuickBooks Item`** dropdown open karein aur sahi QuickBooks item chunein.  
+   *(Field ke bilkul niche warning note dikhega: **`Applies to every catalog item on this service`** — yaad dilane ke liye ke yeh poori service par apply hoga.)*
+3. **`Save Item`** par click karein.
+
+---
+
+#### Part C: Kayi Catalog Items Par Ek Saath Bulk QuickBooks Item Set Karna
+1. **`Resource Catalog`** list mein un tamam rows ke checkboxes tick karein jinhein update karna hai *(list mein `Item ID`, `Category`, `Trade`, `Service Type`, aur `Item Name` columns dikhte hain)*.
+2. Page ke top-right par **three dots (`...`) menu** kholein aur **`QuickBooks item (n)`** choose karein *(jahan `n` aapki ticked rows ki taadad hai — toolbar par bhi **`QuickBooks item`** action milta hai)*.
+3. **`QuickBooks item`** window mein sahi **`QuickBooks Item`** select karein. Window khud batayegi ke is change se kitne **selected items** aur kitni **services** update hongi.
+4. **`Set QuickBooks Item`** par click karein.
+
+#### Result (Nateeja)
+- In catalog items ki services ab aapke chune hue QuickBooks item par post hongi.
+- Ab se banne wali nayi **invoices**, **bills**, aur har **QuickBooks export** yahi mapped item use karegi.
+- Jaise-jaise aap har service fix karte jayenge, top par **`No QuickBooks item`** tile ka count kam hota jayega.
+
+---
+
+### 3. System Actually Kaise Kaam Karta Hai (Mapping, Warnings & Import Rules)
+
+| System Mechanism | Kaise Kaam Karta Hai | Practical Asar |
+| :--- | :--- | :--- |
+| **Service-Level QuickBooks Link** | QuickBooks Item catalog item ke bajaye uski **`Service`** par store hota hai | Ek service ke under jitne bhi items hon sab ek hi QB item share karte hain; **Single** ya **Bulk** edit sab par apply hota hai |
+| **Pre-Change Impact Warnings** | Sitefotos confirm karne se pehle warning dikhata hai agar change dusre catalog items ko affect kare ya **1 QB item kayi services** par lag raha ho | Confirm karne se pehle warning zaroor parhein taake unintentional bulk overwrite na ho |
+| **Strict Import Matching** | **`Import`** ab mojooda services ko **khud rename nahi karta** aur multiple matching services ke darmiyan **tukka (guess) nahi lagata** | Agar Excel/CSV import row 1 se zyada services se match kare toh import ruk jata hai — row theek karke dubara import karein *(dekhein [Resource Catalog: How to Import Data](https://help.sitefotos.com/articles/resource-catalog-how-to-import-data))* |
+| **Actionable Export Errors** | Agar QuickBooks export fail ho toh ab exact missing cheez batata hai (**QuickBooks item**, **customer**, ya **vendor**) | Guessing khatam — seedha missing mapping fix karke dubara export karein |
+
+```mermaid
+flowchart TD
+    A["Open Resources > Resource Catalog"] --> B["Click 'No QuickBooks item' Summary Tile (Filters Unmapped Services)"]
+    B --> C{"Update One or Many?"}
+    C -->|"Single Row"| D["Click Pencil (Edit Item) -> Pick QuickBooks Item -> Save Item"]
+    C -->|"Multiple Rows"| E["Tick Rows -> Menu (...) QuickBooks item (n) -> Pick Item -> Set QuickBooks Item"]
+    D --> F{"Affects Other Items or Duplicate QB Mapping?"}
+    E --> F
+    F -->|"Yes"| G["Review Warning Message & Confirm"]
+    F -->|"No"| H["Mapping Saved on the Service (Updates All Catalog Items on That Service)"]
+    G --> H
+    H --> I["'No QuickBooks item' Tile Count Drops -> Future Invoices, Bills & QB Exports Use Chosen Item"]
+```
+
+---
+
+### 4. Pro-Tips & Quick Troubleshooting
+- **Season Ki Pehli Invoice Run Se Pehle Check Karein:** Season ki first invoice run se pehle **`No QuickBooks item`** tile zero kar lein, taake kisi ek unlinked service ki wajah se poora QuickBooks export block na ho.
+- **Warnings Dhyan Se Parhein:** Jab Sitefotos warning de ke change baaki catalog items ko affect karega ya ek hi QuickBooks item multiple services par lag raha hai, toh **`Set QuickBooks Item` / `Save`** dabane se pehle verify zaroor karein.
+- **Troubleshooting — `Export to QuickBooks failed`:** Error message parhein — ab yeh exact batata hai ke **QuickBooks item**, **customer**, ya **vendor** mein se kya missing hai. Ya toh upar wale steps se service par QuickBooks item set karein, ya client/contractor/site ko QuickBooks customer/vendor se link karein, phir dubara export karein *(mazid dekhein [Resource Catalog: Creating and Managing Items](https://help.sitefotos.com/articles/resource-catalog-creating-and-managing-items))*.
+- **Troubleshooting — Required Item Dropdown Mein Nazar Nahi Aa Raha:** Pehle woh item **QuickBooks** mein banayein, phir **`Resource Catalog`** dubara khol kar dropdown se select karein.
+- **Troubleshooting — "Maine Ek Item Badla Aur Baaki Bhi Badal Gaye":** Yeh expected behavior hai kyunke QuickBooks item **service par set hota hai**. Agar 2 catalog items ko alag QuickBooks items par bhejna zaroori hai, toh dono ko **alag services** par rakhein.
