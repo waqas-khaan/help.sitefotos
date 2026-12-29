@@ -37,8 +37,9 @@ export default function VisualAtlasView({ kbData, theme, onOpenArticle }) {
             Visual Workflow &amp; Architecture Atlas
           </h1>
           <div className="section-sub">
-            Browse all {kbData.stats.diagramCount} interactive Mermaid flowcharts across the 5
-            Sitefotos documentation modules — zoom, inspect source, or jump straight to the guide.
+            Browse all {kbData.stats.diagramCount} interactive Mermaid flowcharts across the{' '}
+            {kbData.stats.moduleCount} Sitefotos documentation modules — zoom, inspect source, or
+            jump straight to the guide.
           </div>
         </div>
         <span className="mod-badge mod-accent-blue">

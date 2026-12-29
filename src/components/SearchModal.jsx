@@ -151,7 +151,7 @@ export default function SearchModal({
             className="search-modal-input"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search 86 guides, Urdglish explanations, diagrams, or screenshots..."
+            placeholder={`Search ${kbData.stats.articleCount} guides, Urdglish explanations, diagrams, or screenshots...`}
           />
           {query && (
             <button type="button" className="mini-tool-btn" onClick={() => setQuery('')}>

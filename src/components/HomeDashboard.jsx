@@ -12,6 +12,17 @@ import {
 
 const LEARNING_TRACKS = [
   {
+    title: 'Chris Flows: Scope 1 → 3 Rollout Blueprints',
+    accent: 'teal',
+    badge: 'Chris Flows',
+    desc: 'Basic Operations, Pricing Modules aur Full Suite ke mukammal 3-stage onboarding blueprints aur checklists.',
+    slugs: [
+      'onboarding-flow-1-basic-operations-scope-1-of-3',
+      'onboarding-flow-2-pricing-modules-scope-2-of-3',
+      'onboarding-flow-3-full-suite-scope-3-of-3',
+    ],
+  },
+  {
     title: 'Account Launch & First Field Report',
     accent: 'emerald',
     badge: 'Start Here',

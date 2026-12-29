@@ -41,6 +41,8 @@
   --mod-orange-bg: rgba(234, 88, 12, 0.11);
   --mod-violet: #7c3aed;
   --mod-violet-bg: rgba(124, 58, 237, 0.1);
+  --mod-teal: #0d9488;
+  --mod-teal-bg: rgba(13, 148, 136, 0.11);
 }
 
 [data-theme='dark'] {
@@ -81,6 +83,8 @@
   --mod-orange-bg: rgba(251, 146, 60, 0.15);
   --mod-violet: #a78bfa;
   --mod-violet-bg: rgba(167, 139, 250, 0.15);
+  --mod-teal: #2dd4bf;
+  --mod-teal-bg: rgba(45, 212, 191, 0.14);
 }
 
 *,
@@ -362,6 +366,7 @@ img {
 .mod-accent-amber { color: var(--mod-amber); background: var(--mod-amber-bg); }
 .mod-accent-orange { color: var(--mod-orange); background: var(--mod-orange-bg); }
 .mod-accent-violet { color: var(--mod-violet); background: var(--mod-violet-bg); }
+.mod-accent-teal { color: var(--mod-teal); background: var(--mod-teal-bg); }
 
 /* Sidebar + Main Container (Docs Workspace) */
 .docs-workspace {
@@ -473,6 +478,7 @@ img {
 .sidebar-dot.amber { background: var(--mod-amber); }
 .sidebar-dot.orange { background: var(--mod-orange); }
 .sidebar-dot.violet { background: var(--mod-violet); }
+.sidebar-dot.teal { background: var(--mod-teal); }
 
 .sidebar-mod-count {
   font-size: 0.72rem;
@@ -728,6 +734,25 @@ img {
 .markdown-body li > ol {
   margin-top: 6px;
   margin-bottom: 4px;
+}
+
+.markdown-body ul.contains-task-list {
+  list-style: none;
+  padding-left: 4px;
+}
+
+.markdown-body li.task-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.markdown-body li.task-list-item input[type='checkbox'] {
+  margin-top: 5px;
+  width: 15px;
+  height: 15px;
+  accent-color: var(--brand-primary);
+  flex-shrink: 0;
 }
 
 .markdown-body hr {

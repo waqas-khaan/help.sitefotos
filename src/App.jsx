@@ -297,7 +297,7 @@ export default function App() {
                 className="sidebar-filter-input"
                 value={sidebarFilter}
                 onChange={(e) => setSidebarFilter(e.target.value)}
-                placeholder="Filter 86 guide titles..."
+                placeholder={`Filter ${kbData.stats.articleCount} guide titles...`}
               />
               {sidebarFilter && (
                 <button

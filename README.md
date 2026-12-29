@@ -1,12 +1,12 @@
 # Sitefotos Urdglish Visual Knowledge Base
 
-Interactive documentation web app built with React, Vite, `react-markdown`, `remark-gfm`, and Mermaid (`^11.4.1`) from the 5 Sitefotos Urdglish markdown modules and annotated screenshots.
+Interactive documentation web app built with React, Vite, `react-markdown`, `remark-gfm`, and Mermaid (`^11.4.1`) from the 6 Sitefotos Urdglish markdown modules and annotated screenshots.
 
 ## Coverage
 
-- **5 Modules** (`getting-started.md`, `onboarding-guides.md`, `general.md`, `mobile-app.md`, `new-releases-and-updates.md`)
-- **86 Step-by-Step Urdglish Guides**
-- **86 Interactive Mermaid Flowcharts** (`flowchart TD` / `flowchart LR`)
+- **6 Modules** (`getting-started.md`, `chris-flows.md`, `onboarding-guides.md`, `general.md`, `mobile-app.md`, `new-releases-and-updates.md`)
+- **89 Step-by-Step Urdglish Guides**
+- **90 Interactive Mermaid Flowcharts** (`flowchart TD` / `flowchart LR`)
 - **278 UI Screenshots** (`/images/...`)
 
 ## Quick Start
