@@ -384,7 +384,7 @@ flowchart TD
 ## 5. Giving a Contractor Access to the Mobile App
 
 **Source:** [Giving a Contractor Access to the Mobile App](https://help.sitefotos.com/articles/contractor-mobile-app-access)  
-**Category:** Getting Started | **Last Updated:** December 19, 2026
+**Category:** Getting Started | **Last Updated:** December 28, 2026
 
 ### 1. Quick Summary (Asaan Lafzon Mein)
 Kisi bhi subcontractor ke liye Sitefotos mobile app useful hone ke liye **3 cheezein** isi sequence mein zaroori hoti hain:
@@ -400,8 +400,11 @@ Kisi bhi subcontractor ke liye Sitefotos mobile app useful hone ke liye **3 chee
 1. Backoffice mein **`CRM > Contractors`** open karein aur **`First Name`**, **`Last Name`**, aur **`Email`** add karein *(Email sab se ahem hai — crew isi email se sign in karti hai)*.
 2. **Access Code / Company ID Choose Karein (3 Scenarios):**
    - **New External Contractor:** Ensure karein ke contact ko **contractor access code** assigned ho (yahi code un ki **`Company ID`** banta hai, aur **bina is ke Welcome email nahi ja sakti**). Phir **`Create Sitefotos Account`** button click karein.
-   - **Already Uses Sitefotos (Existing Account):** `Create Sitefotos Account` click **na** karein — un se un ki **32-character `Long Company ID`** *(Short ID nahi)* maangein aur **`Sitefotos Account > Sitefotos Contractor ID`** mein paste kar ke link karein.
-   - **Internal Contractor:** Unhein alag code nahi chahiye — woh aap ki company ki apni **`Company ID`** se sign in karte hain *(dekhein `Internal vs External Contractors`)*.
+   - **Already Uses Sitefotos (Existing Account):** `Create Sitefotos Account` click **na** karein — un se un ki **32-character `Long Company ID`** *(Short ID nahi)* maangein aur **`Sitefotos Account`** section mein paste kar ke link karein *(dekhein [How to Link an Existing Contractor Account](https://help.sitefotos.com/articles/how-to-link-an-existing-contractor-account))*.
+   - **Internal Contractor:** Unhein alag code nahi chahiye — woh aap ki company ki apni **`Company ID`** se sign in karte hain *(dekhein [Internal vs External Contractors](https://help.sitefotos.com/articles/internal-vs-external-contractors))*.
+
+> **Agar `Create Sitefotos Account` Button Nazar Na Aaye:**  
+> Contractors **edit** karna aur **add** karna 2 alag role permissions hain! CRM mein **pehle se mojood** contractor ka Sitefotos account banane ke liye aapke role mein **`edit contractors`** permission honi chahiye; **naya contractor** add karne ke liye **`add contractors`** permission chahiye. Agar aapka role dono kaam karta hai toh dono permissions enable honi zaroori hain — kuch missing ho toh account admin se apna role update karwayein.
 
 ![New Contractor screen showing Profile fields on top, Sitefotos Account section with Create Sitefotos Account below, and right-side assignment panels](./images/getting-started/contractor-app-access-create.png)
 
@@ -418,7 +421,7 @@ Kisi bhi subcontractor ke liye Sitefotos mobile app useful hone ke liye **3 chee
 ![Contractor record Sites panel displaying the exact assigned sites visible to the contractor in the mobile app](./images/getting-started/contractor-app-access-sites.png)
 
 #### Step 4: Jab Phir Bhi Work Nazar Na Aaye / API Automation
-- Agar contractor ab bhi sites ya forms na dekh sake toh is check order mein troubleshoot karein: **Sign-in email confirm -> Site assignment -> Routes -> Form sharing -> Form active status** *(dekhein `Why is a Site or Form Not Showing in the Mobile App?`)*.
+- Agar contractor ab bhi sites ya forms na dekh sake toh is check order mein troubleshoot karein: **Sign-in email confirm -> Site assignment -> Routes -> Form sharing -> Form active status** *(dekhein [Why is a Site or Form Not Showing in the Mobile App?](https://help.sitefotos.com/articles/site-or-form-not-showing))*.
 - **API Option:** Sitefotos API bhi bilkul isi tarah contractors create aur welcome emails send kar sakta hai (API docs ke liye support se pooch sakte hain).
 
 ---
@@ -432,6 +435,7 @@ Kisi bhi subcontractor ke liye Sitefotos mobile app useful hone ke liye **3 chee
 | **Gate 3 — Form Permissions** | Form **`Active`** ho + **Site** attached ho + **Contractor / Specific Contact** ke saath shared ho *(plus active Routes)* | Site dikhti hai magar us par check-in/submit karne ke liye form nazar nahi aata |
 
 - **1-Email-Per-Hour Throttle:** Backend anti-spam/rate limiter **`Resend Welcome Email`** aur **`Create Sitefotos Account`** par max **1 welcome email per contact per hour** enforce karta hai.
+- **Role Permission Split (`Add` vs `Edit` Contractors):** Existing CRM contractor record par **`Create Sitefotos Account`** UI button dikhane ke liye user ke role mein **Edit Contractors** permission lazmi honi chahiye, jabke naya contractor add karne ke liye **Add Contractors** alag permission hoti hai.
 
 ```mermaid
 flowchart TD
@@ -449,6 +453,7 @@ flowchart TD
 ---
 
 ### 4. Practical Tips & Quick Troubleshooting
+- **`Create Sitefotos Account` button dikhai nahi de raha?** Apne account admin se **`Settings > Roles`** check karwayein: existing contractor ka account banane ke liye **`Edit Contractors`** aur naya add karne ke liye **`Add Contractors`** dono permissions alag hoti hain.
 - **`Create Sitefotos Account` click kiya magar Welcome Email nahi gayi?** Pehle check karein ke contact ko **contractor access code** assigned hai ya nahi — bina access code welcome email send nahi hoti.
 - **Repeated **`Resend Welcome Email`** kaam nahi kar raha?** Per contact **1 welcome email per hour** ki limit hai — 1 ghante baad dubara try karein aur spam folder check karwayein.
 - **Contractor sign in ho gaya magar koi site/form nahi dikh raha?** Order mein check karein: (1) Exact Email & Company ID, (2) Contractor **`Sites`** assignment, (3) Active **`Routes`**, (4) **`Form Builder`** sharing + site attachment, (5) Form **`Active`** status.
