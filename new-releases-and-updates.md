@@ -5,12 +5,13 @@
 
 ## Items Index
 1. [Snow Command Center 2: Game-Changing Weather and Service Tracking](#1-snow-command-center-2-game-changing-weather-and-service-tracking)
-2. [New Releases & Updates: Weekly Summary 12/18](#2-new-releases-updates-weekly-summary-1218)
-3. [New Releases & Updates: Weekly Summary 12/11](#3-new-releases-updates-weekly-summary-1211)
-4. [New Release: Accounting Settings](#4-new-release-accounting-settings)
-5. [Update: Table and Map Views](#5-update-table-and-map-views)
-6. [New Release: Weekly Summary 12/04](#6-new-release-weekly-summary-1204)
-7. [New Release: Contractor Compliance Map View](#7-new-release-contractor-compliance-map-view)
+2. [New Releases & Updates: Weekly Summary 12/28](#2-new-releases-and-updates-weekly-summary-1228)
+3. [New Releases & Updates: Weekly Summary 12/18](#3-new-releases-updates-weekly-summary-1218)
+4. [New Releases & Updates: Weekly Summary 12/11](#4-new-releases-updates-weekly-summary-1211)
+5. [New Release: Accounting Settings](#5-new-release-accounting-settings)
+6. [Update: Table and Map Views](#6-update-table-and-map-views)
+7. [New Release: Weekly Summary 12/04](#7-new-release-weekly-summary-1204)
+8. [New Release: Contractor Compliance Map View](#8-new-release-contractor-compliance-map-view)
 
 ---
 
@@ -110,7 +111,110 @@ flowchart TD
 
 ---
 
-## 2. New Releases & Updates: Weekly Summary 12/18
+## 2. New Releases & Updates: Weekly Summary 12/28
+
+**Source:** [New Releases & Updates: Weekly Summary 12/28](https://help.sitefotos.com/categories/new-releases-updates)  
+**Category:** New Releases and Updates | **Last Updated:** December 28, 2026
+
+### 1. Quick Summary (Asaan Lafzon Mein)
+**December 28** wali weekly release mein Sitefotos ke **12 areas** mein major upgrades aaye hain: **Snow Command Center 2** (contractor readiness/forecast controls, stand-down notices, `0.1–0.5"` minimum snow threshold, aur storm hold/resume rules), **Resource Catalog** (`1 QuickBooks item per service` + `No QuickBooks item` tile), **Pricing & Installments** safety warnings aur depth validation, **Service History** clear bulk diagnostics, **`Sites` `Maps` column** + auto-centered pins + owner-only notes, live **Routes groups**, **Sign-In / Password Reset** error improvements, accurate **Live Map Last Seen**, weekly **Payroll Overtime**, **Property Takeoffs** upload guards, aur **Client Portal** fixes!
+
+---
+
+### 2. Feature-by-Feature Release Breakdown (Urdglish)
+
+#### 1. Choose How and When Contractors Hear About a Storm (`SCC2 Storm Settings & Callouts`)
+- **Kya Change Hua:**
+  - **`Storm settings` > `Readiness requests to contractors`:** Choose karein **`Send automatically`** *(storm open hote hi aur nayi sites join hone par auto requests jayein)* ya **`Manual only`** *(khud kuch nahi jata; `Callouts` tab par `Send readiness request` dabayein)*.
+  - **`Forecast emails to contractors`:** Choose karein **`Send to every contractor in the forecast area`**, **`Only after a readiness request`**, ya **`Do not send`**.
+  - **Call Off / Stand Down:** Active storm ke `Callouts` tab par ek saath saari active callouts cancel karein (**`Cancel callouts`**) ya koi ek batch (**`Cancel this callout`**) — foran **`Send stand-down notice`** button pre-written notice ke saath milta hai, aur purana link kholne wale contractor ko cancelled status dikhta hai.
+  - **Phone Recording & Follow-Ups:** `Callouts` tab ab **1 row per contractor per storm** (phone number ke saath) dikhata hai; **`Mark all sites ready`** ek saath saari sites ready set karta hai jab tak **`Record it`** na dabaye save nahi hota. Follow-up emails ab row ki bajaye **callout ke andar se** send hotin hain.
+- **Why It Helps & Fix:** Ab aap decide karte hain ke contractors ko kya jaye aur 2 clicks mein sab ko stand down kar sakte hain. Storm reports, desk rows, site cards, aur filter ab contractor ka code/blank ke bajaye **aapke CRM wala naam** dikhate hain.
+- **Read More:** [Snow Command Center 2, Phase 3: Running a Storm](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-3-running-a-storm)
+
+#### 2. Set How Much Snow a Site Needs Before It Requires Service (`Minimum Snow & Storm Timing`)
+- **Kya Change Hua:**
+  - **`Storm settings` > `Minimum snow for service`:** Pick **`0.1`, `0.2`, `0.3`, `0.4`, ya `0.5 in`** (`0.1 in` default; `< 0.1 in` trace kabhi count nahi hoti). Is se kam baraf par koi site **`Behind`** ya requiring service nahi dikhti *(client ki apni screen change nahi hoti)*.
+  - Storm cards dikhate hain ke kaun si sites storm ko open rakhe hue hain aur kab clear honi chahiye.
+  - Forecast se aage nikal chuki (1 day past) ya snow ke saath `24 hours` open rehne wali storm ko warning confirm karke manually end kar sakte hain.
+  - Forecast storms ab main snow se pehle aane wali halki flurry ke dauran open rehti hain; dry spell ke baad auto-end hone par permanently close hone se pehle kam az kam **12 hours** resume karne ke liye milte hain.
+- **Also Fixed:** Deactivated sites ab storm ko automatically end hone se nahi roktin.
+- **Read More:** [Why Hasn't My Storm Started?](https://help.sitefotos.com/articles/why-hasnt-my-storm-started)
+
+#### 3. Pick the QuickBooks Item for Each Service (`Resource Catalog`)
+- **Kya Change Hua:** Har **service** ka ab apna **ek QuickBooks item** hota hai jo catalog edits, imports, invoices aur bills sab use karte hain (`Edit Item > QuickBooks Item`, poori service par apply hota hai).
+- **`No QuickBooks item` Tile & Bulk Fix:** Unlinked services dekhne ke liye **`No QuickBooks item`** tile aur kayi rows ek saath update karne ke liye menu mein **`QuickBooks item (n)`** add hua hai.
+- **Strict Imports & Clear Export Errors:** Imports ab mojooda services ko rename nahi kartin aur multiple matches par guess nahi lagatin; export fail ho toh seedha missing item, customer, ya vendor batata hai.
+- **Also Fixed:** Dropped reply par duplicate QB invoices/bills nahi bantin; restart se ruki exports finish ho kar linked rehtin hain; due dates sahi din rakhti hain; merge par discounts & taxes carry forward hote hain.
+- **Read More:** Guide **`#48` Resource Catalog: Choose the QuickBooks Item for Each Service** (`Onboarding Guides`)
+
+#### 4. Get Warned Before a Pricing Change Costs You a Bill (`Pricing & Installments`)
+- **Kya Change Hua:**
+  - **`Automatic fee billing` OFF warning:** Pricing editor aur Quick Bid ke `Installments` dialog warn karte hain ke OFF hone par koi invoice/bill create nahi hogi aur Account Owner ko `Accounting Settings` mein ON karne ka batate hain.
+  - **Overlap Installment Protection:** Jab naya contract purane ko replace karke early end kare, toh purane contract ki **nayi last date par due unbilled installment safe** rehti hai (sirf uske *baad* wali unbilled installments delete hotin hain, warning sahit).
+  - **Snow Depth Validation:** Negative, non-numeric, ya `Lo > Hi` snow depth ranges (bulk upload, proposals, estimates par) refuse ho kar exact row name batati hain.
+  - Accepted estimate se pricing contracts banana overlap confirm ke baad fail nahi hota; **`Locked`** service invoice/bill banne par **`Invoiced`/`Billed`** aur delete karne par wapas **`Locked`** hoti hai; invoices/bills/payments par role permissions strictly check hoti hain.
+- **Also Fixed:** Snow & landscape estimates mein equipment pricing sahi calculate hoti hai; copied pricing contract se line delete karne par original change nahi hota.
+- **Read More:** [Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-4)
+
+#### 5. See Exactly What a Service History Bulk Action Did (`Service History`)
+- **Kya Change Hua:** Bulk approve, lock, reject, aur field updates ab saaf batate hain ke kya change hua aur har skipped row kyun skip hui (**skipped view** aur **retry failed** buttons ke saath).
+- Invoices/bills banate waqt saare blockers ek saath list hote hain aur baaki valid services continue ho sakti hain.
+- **`Select All`** ab Status filter retain karte hue tamam matching services select karta hai (batch limit se badi list par clear message aata hai); blank Snow Total, Hours, ya People values refuse hotin hain.
+- **Read More:** [Service History Actions](https://help.sitefotos.com/articles/service-history-actions)
+
+#### 6. See Each Site's Maps & Keep Pins on the Property (`Sites`)
+- **Kya Change Hua:**
+  - **`Sites` table `Maps` column (`Forms` ke saath):** Site ki maps ki count aur links dikhata hai (`Map Builder` access ke baghair sub-users ko links ke baghair names dikhte hain); map name filter aur export shamil hain.
+  - **Pin Auto-Centering:** Geofence move/reshape karke Save karte hi pin foran nayi boundary ke **center** mein aa jata hai.
+  - **Owner-Only Notes & Hours:** Site notes aur operating hours ab sirf **site owner aur team** ko dikhte hain (contractors/client portals ko nahi).
+  - Multi-parcel properties (jaise airport) par auto-outline sirf site ke nearest parcel par banta hai; zero coordinates wali imports address se locate hotin hain.
+- **Read More:** [Adding Sites and Managing Site Details](https://help.sitefotos.com/articles/adding-sites)
+
+#### 7. Routes Keep Their Groups (`Routes`)
+- **`Everyone`**, **`All Employees`**, aur **`All Contractors`** assigned routes ab fixed names mein tootne ki bajaye live group rehte hain aur **new hires khud shamil** ho jate hain! Individually added log saath rehte hain (`"All Employees and 1 other"`), employee pages par group routes dikhte hain, aur Save par double-tap se duplicate route nahi banta.
+
+#### 8. Sign-In & Account Updates
+- Expired ya already-used password reset link par misleading internet error ke bajaye clear message + request new link / sign in button milta hai.
+- Contact/company save fail hone par field ke niche exact wajah (`"Email already exists"`, `"Required"`) dikhti hai.
+- Sub-users sign in hote hi apne **`Default Page`** par land karte hain (agar menu mein ho).
+- Existing contractor ke liye Sitefotos account banate waqt clear error milta hai agar email kisi sub-user ki ho, multiple accounts se match kare, ya aapki apni company ki ho.
+
+#### 9–12. Live Map, Payroll, Property Takeoffs & Client Portal
+- **Live Map Last Seen:** Ab upload time ki bajaye **worker ke phone par location record hone ka asli time** dikhata hai, aur bina GPS fix ke phone par last known location barkarar rehti hai.
+- **Payroll Overtime by Workweek:** Lamba pay period hone par bhi weekly overtime har **workweek** ke hisaab se calculate hota hai, aur reports double time ko alag dikhate hue sahi hours/pay show kartin hain.
+- **Property Takeoffs Orders:** Attachments upload hote waqt ya fail hone par order block ho kar failed file name batata hai; unavailable/unlinked par spinner ki bajaye clear message milta hai.
+- **Client Portal:** `Client Janitorial Table` user ko sirf uski allowed sites aur us site ke apne vendor ka kaam dikhata hai; limited client users ko emailed unassigned work orders **`Escalations`** tab mein dikhte hain.
+
+---
+
+### 3. System Actually Kaise Kaam Karta Hai (12/28 Safeguards Summary)
+
+| Area | Old Pain Point | New Behavior (12/28 Release) |
+| :--- | :--- | :--- |
+| **`SCC2` Dispatch & Callouts** | Auto-emails sent to all contractors; manual row walk-back; flurries missed | **`Readiness` Auto/Manual**, **`Forecast` filter**, **`Cancel callouts` + `Stand-down`**, **`0.1–0.5"` trigger**, **12h resume window** |
+| **`Resource Catalog` & QB** | No QB item field per service; silent duplicate/date bugs | **`QuickBooks Item` on Service**, **`No QuickBooks item` tile**, strict imports, **idempotent exports** |
+| **Pricing & Contracts** | Silent unbilled installments; overlap drops final due bill | **Off-warning dialog**, **keeps last-day unbilled installment**, **`Lo > Hi` / negative guard**, **`Locked` revert** |
+| **Sites, Routes & Auth** | Pins left outside geofence; notes leaked to contractors; routes froze groups | **Center-pin on Save**, **owner-only notes/hours**, **live Routes groups**, **clear field/token errors** |
+
+```mermaid
+flowchart TD
+    W28["Weekly Summary 12/28 Release"] --> SCC["SCC2: Storm Settings (Auto/Manual + Min Snow 0.1-0.5in) & Cancel/Stand-Down Callouts"]
+    W28 --> QB["Catalog & Billing: 1 QB Item per Service + Installments Off Warning + Safe Overlap End-Day"]
+    W28 --> OPS["Sites, Routes & Bulk History: Maps Column + Center Pin + Live Route Groups + Skipped/Retry Actions"]
+    W28 --> AUTH["Auth, Live Map & Payroll: Clear Reset/Email Errors + True GPS Last Seen + Workweek Overtime"]
+```
+
+---
+
+### 4. Practical Tips (Kaam Ki Baatein)
+- **`Storm settings` Abhi Review Karein:** Next storm se pehle `SCC2` mein **`Minimum snow for service`**, **`Readiness requests`**, aur **`Forecast emails`** confirm karein.
+- **`No QuickBooks item` Clear Karein:** Next invoice export se pehle `Resource Catalog` mein **`No QuickBooks item`** tile zero karein taake koi batch block na ho.
+- **`Routes` Group Assigning Use Karein:** Har naye hire ko manual add karne ke bajaye `All Employees` / `All Contractors` groups use karein taake future hires automatically add hote rahein.
+
+---
+
+## 3. New Releases & Updates: Weekly Summary 12/18
 
 **Source:** [New Releases & Updates: Weekly Summary 12/18](https://help.sitefotos.com/articles/new-release-weekly-summary-12-18)  
 **Category:** New Releases and Updates | **Last Updated:** December 19, 2026 *(Summary Date: December 18, 2026)*
@@ -201,7 +305,7 @@ flowchart TD
 
 ---
 
-## 3. New Releases & Updates: Weekly Summary 12/11
+## 4. New Releases & Updates: Weekly Summary 12/11
 
 **Source:** [New Releases & Updates: Weekly Summary 12/11](https://help.sitefotos.com/articles/new-release-weekly-summary-12-11)  
 **Category:** New Releases and Updates | **Last Updated:** December 19, 2026 *(Summary Date: December 11, 2026)*
@@ -273,7 +377,7 @@ flowchart TD
 
 ---
 
-## 4. New Release: Accounting Settings
+## 5. New Release: Accounting Settings
 
 **Source:** [New Release: Accounting Settings](https://help.sitefotos.com/articles/new-release-accounting-settings)  
 **Category:** New Releases and Updates | **Last Updated:** December 19, 2026 *(Release: November 2026)*
@@ -345,7 +449,7 @@ flowchart TD
 
 ---
 
-## 5. Update: Table and Map Views
+## 6. Update: Table and Map Views
 
 **Source:** [Update: Table and Map Views](https://help.sitefotos.com/articles/update-table-and-map-views)  
 **Category:** New Releases and Updates | **Last Updated:** December 13, 2026
@@ -411,7 +515,7 @@ flowchart TD
 
 ---
 
-## 6. New Release: Weekly Summary 12/04
+## 7. New Release: Weekly Summary 12/04
 
 **Source:** [New Release: Weekly Summary 12/04](https://help.sitefotos.com/articles/new-release-weekly-summary-12-04)  
 **Category:** New Releases and Updates | **Last Updated:** December 4, 2026
@@ -489,7 +593,7 @@ flowchart TD
 
 ---
 
-## 7. New Release: Contractor Compliance Map View
+## 8. New Release: Contractor Compliance Map View
 
 **Source:** [New Release: Contractor Compliance Map View](https://help.sitefotos.com/articles/contractor-compliance-map-view)  
 **Category:** New Releases and Updates | **Last Updated:** November 6, 2026 *(Release: November 2026)*
