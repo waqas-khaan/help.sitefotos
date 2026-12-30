@@ -49,7 +49,7 @@ const MODULES_CONFIG = [
     slug: 'new-releases-and-updates',
     name: 'New Releases & Updates',
     file: 'new-releases-and-updates.md',
-    description: 'Snow Command Center 2 release highlights, Weekly Summaries (12/04, 12/11, 12/18), Accounting Settings, Unified Table & Map views, Compliance Map.',
+    description: 'Snow Command Center 2 release highlights, Weekly Summaries (12/04, 12/11, 12/18, 12/28), Accounting Settings, Unified Table & Map views, Compliance Map.',
     accent: 'violet',
     badge: 'Releases',
   },

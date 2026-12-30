@@ -5,9 +5,9 @@ Interactive documentation web app built with React, Vite, `react-markdown`, `rem
 ## Coverage
 
 - **6 Modules** (`getting-started.md`, `chris-flows.md`, `onboarding-guides.md`, `general.md`, `mobile-app.md`, `new-releases-and-updates.md`)
-- **92 Step-by-Step Urdglish Guides**
-- **93 Interactive Mermaid Flowcharts** (`flowchart TD` / `flowchart LR`)
-- **278 UI Screenshots** (`/images/...`)
+- **93 Step-by-Step Urdglish Guides**
+- **94 Interactive Mermaid Flowcharts** (`flowchart TD` / `flowchart LR`)
+- **291 UI Screenshots** (`/images/...`)
 
 ## Quick Start
 

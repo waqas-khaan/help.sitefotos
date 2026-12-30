@@ -4,32 +4,265 @@
 > **Guide Language:** Urdglish (Roman Urdu + English)
 
 ## Items Index
-1. [Work Order Statuses and Scheduled Dates](#1-work-order-statuses-and-scheduled-dates)
-2. [Form Builder Field Types Explained](#2-form-builder-field-types-explained)
-3. [Form Emails Aren't Reaching a Shared Mailbox](#3-form-emails-arent-reaching-a-shared-mailbox)
-4. [Sites FAQ](#4-sites-faq)
-5. [Snow Command Center FAQ](#5-snow-command-center-faq)
-6. [Why Hasn't My Storm Started?](#6-why-hasnt-my-storm-started)
-7. [Forms FAQ](#7-forms-faq)
-8. [Reports: Forms Report Updates](#8-reports-forms-report-updates)
-9. [Snow Command Center 2: Site Drawer](#9-snow-command-center-2-site-drawer)
-10. [How to Link an Existing Contractor Account](#10-how-to-link-an-existing-contractor-account)
-11. [Signing Into the Sitefotos Website and Resetting Your Password](#11-signing-into-the-sitefotos-website-and-resetting-your-password)
-12. [I Can't Create an Invoice or Bill for a \$0 Service](#12-i-cant-create-an-invoice-or-bill-for-a-0-service)
-13. [Snow Command Center2: Snow Triggers Now Follow Service Levels](#13-snow-command-center2-snow-triggers-now-follow-service-levels)
-14. [New Release: Resource Catalog, Estimates & Proposal Builder](#14-new-release-resource-catalog-estimates-and-proposal-builder)
-15. [Service History Statuses Explained](#15-service-history-statuses-explained)
-16. [Sites: Assign Clients and Managers in Bulk](#16-sites-assign-clients-and-managers-in-bulk)
-17. [How to Contact Support and Track your Requests](#17-how-to-contact-support-and-track-your-requests)
-18. [Backoffice Page Looks Wrong or Data Seems Missing](#18-backoffice-page-looks-wrong-or-data-seems-missing)
-19. [Form Report Links you Receive by Email](#19-form-report-links-you-receive-by-email)
-20. [Why a Contractor is Missing Work Orders](#20-why-a-contractor-is-missing-work-orders)
-21. [I Can't Add a User Because the Email Is Already in Use](#21-i-cant-add-a-user-because-the-email-is-already-in-use)
+1. [Sites FAQ](#1-sites-faq)
+2. [Signing Into the Sitefotos Website and Resetting Your Password](#2-signing-into-the-sitefotos-website-and-resetting-your-password)
+3. [I Can't Add a User Because the Email Is Already in Use](#3-i-cant-add-a-user-because-the-email-is-already-in-use)
+4. [Work Order Statuses and Scheduled Dates](#4-work-order-statuses-and-scheduled-dates)
+5. [Form Builder Field Types Explained](#5-form-builder-field-types-explained)
+6. [Form Emails Aren't Reaching a Shared Mailbox](#6-form-emails-arent-reaching-a-shared-mailbox)
+7. [Snow Command Center FAQ](#7-snow-command-center-faq)
+8. [Why Hasn't My Storm Started?](#8-why-hasnt-my-storm-started)
+9. [Forms FAQ](#9-forms-faq)
+10. [Reports: Forms Report Updates](#10-reports-forms-report-updates)
+11. [Snow Command Center 2: Site Drawer](#11-snow-command-center-2-site-drawer)
+12. [How to Link an Existing Contractor Account](#12-how-to-link-an-existing-contractor-account)
+13. [I Can't Create an Invoice or Bill for a \$0 Service](#13-i-cant-create-an-invoice-or-bill-for-a-0-service)
+14. [Snow Command Center2: Snow Triggers Now Follow Service Levels](#14-snow-command-center2-snow-triggers-now-follow-service-levels)
+15. [New Release: Resource Catalog, Estimates & Proposal Builder](#15-new-release-resource-catalog-estimates-proposal-builder)
+16. [Service History Statuses Explained](#16-service-history-statuses-explained)
+17. [Sites: Assign Clients and Managers in Bulk](#17-sites-assign-clients-and-managers-in-bulk)
+18. [How to Contact Support and Track your Requests](#18-how-to-contact-support-and-track-your-requests)
+19. [Backoffice Page Looks Wrong or Data Seems Missing](#19-backoffice-page-looks-wrong-or-data-seems-missing)
+20. [Form Report Links you Receive by Email](#20-form-report-links-you-receive-by-email)
+21. [Why a Contractor is Missing Work Orders](#21-why-a-contractor-is-missing-work-orders)
 
 ---
 
-## 1. Work Order Statuses and Scheduled Dates
+## 1. Sites FAQ
+- **Article URL:** https://help.sitefotos.com/articles/sites-faq
+- **Last Updated:** December 28, 2026 (Article note: December 18, 2026)
 
+### Quick Summary (Asaan Lafzon Mein)
+Yeh FAQ batata hai ke **Site par upload ki gayi files/docs** kaun dekh sakta hai (internal web users vs crew vs clients), **Mobile App mein site map** kaise show hota hai, PDF/PNG maps ka kya rule hai, **Map Builder layers** par permission error kyun aata hai, aur agar **site ka pin geofence se bahar** ho toh usay address badle baghair kaise fix karein.
+
+*(Note: Is help article mein website par koi image/screenshot nahi hai.)*
+
+---
+
+### 1. Questions & Answers (Urdglish Guide)
+
+1. **Kya meri crew mobile app mein site par upload ki gayi files dekh sakti hai?**
+   - **Nahi.** Site ke **Files/Docs** section mein upload ki gayi files aur maps sirf **website** par rehti hain.
+   - Mobile app mein **sirf Sitefotos maps** dikhte hain jo **Map Builder** mein banaye gaye hon *(neeche #4 dekhein)*.
+
+2. **Kya mere clients site par upload ki gayi files dekh sakte hain?**
+   - **Nahi.** Site par upload ki gayi files aur maps sirf aapke **`sitefotos.com` web account** ke users ko nazar aati hain. Clients unhein nahi dekh sakte.
+
+3. **Kya main site files ko sirf apni internal team tak mehdood (internal only) rakh sakta hoon?**
+   - **Haan.** Site par upload ki gayi files waise hi **sirf internal use** ke liye hoti hain.
+   - Agar aap internal team mein bhi yeh control karna chahte hain ke kaunse **managers** sites ko view ya edit kar sakein, toh **main account holder** `Settings > Roles` mein ja kar unhein sahi permissions wala role assign kar sakta hai *(dekhein [Employees: Roles & Permissions](https://help.sitefotos.com/articles/employees-roles-permissions))*.
+
+4. **Mobile app mein site map kaise show karwayein?**
+   - Iske 3 steps hain:
+     1. **Map Builder** mein map banayein.
+     2. Us map ko us **Site** par assign karein.
+     3. Crew jo **Form** use karti hai, us form mein **`Site Info`** field add karein.
+   - Jo bhi shakhs us site par woh form use kar sakta hai, usay woh map dikhega — isliye form ki site aur people assignment zaroor check karein *(dekhein [Forms FAQ](https://help.sitefotos.com/articles/forms-faq))*.
+
+5. **Kya main Maps mein PDF ya PNG map seedha upload kar sakta hoon?**
+   - **Nahi.** Maps ko **Map Builder** mein hi banana parta hai.
+   - Agar aapke paas pehle se PDF ya image maps mojood hain, toh Sitefotos ki sister company **Property Takeoffs** aapki files se unhein **Sitefotos maps** ke taur par rebuild karke aapke account mein add kar sakti hai (quote ke liye support se rabta karein).
+
+6. **Map par yeh kyun likha aata hai ke mujhe layer change karne ki permission nahi hai?**
+   - **Pre-set layers** ko **koi bhi edit nahi kar sakta** (system-locked hoti hain).
+   - Apni khud ki layers banane ke liye **Layer Manager** use karein.
+   - Kisi layer par shape dalne ke liye pehle **polygon**, **polyline**, ya koi aur shape tool le kar shape **draw** karein — phir system khud aapse poochta hai ke isay kis layer par rakhna hai.
+
+7. **Meri site ka pin uski geofence se bahar hai — isay kaise theek karein?**
+   - **Site kholein** → uski **geofence ko move ya reshape** karein → **`Save`** click karein.
+   - Save karte hi **pin foran nayi boundary ke bilkul center** mein aa jata hai, aur **site ka address change nahi hota**!
+
+---
+
+### 2. How the System Actually Works (Permissions, Maps, Geofence & Visibility Architecture)
+
+```mermaid
+flowchart LR
+    U1["Site Files / Docs (PDF, PNG, Docs)"] -->|"Internal Web Only"| WEB["sitefotos.com Web Users (Controlled via Settings > Roles)"]
+    U1 -.->|"Blocked / Not Synced"| NO["Crew Mobile App & Clients Cannot See"]
+    MB["Map Builder (Native Sitefotos Map)"] -->|"Assign to Site"| SITE["Site Record"]
+    SITE -->|"Add 'Site Info' Field to Form"| FORM["Assigned Form (Site + User Permissions)"]
+    FORM -->|"Visible in Field"| APP["Crew Mobile App"]
+    U1 -->|"Optional Conversion Service"| PT["Property Takeoffs Rebuilds as Native Map"]
+    PT --> MB
+    GF["Move or Reshape Geofence -> Save"] -->|"Auto-Centers Immediately"| PIN["Pin Moves to Center of New Boundary (Address Unchanged)"]
+```
+
+#### System Rules Breakdown:
+
+1. **Files/Docs Storage Boundary (Strict Internal Isolation):**
+   - Site ke **Files/Docs** section mein upload ki gayi har file (documents, PDFs, static PNG maps) **web-only storage** mein rehti hai.
+   - System isay na **Client portal/view** par expose karta hai aur na **Mobile App** par sync karta hai.
+   - Web par bhi kaunsa manager kis site ko view/edit kar sakta hai, yeh **`Settings > Roles`** ke zariye **main account holder** control karta hai.
+
+2. **Mobile App Map Pipeline (Map Builder → Site → Form `Site Info`):**
+   - Mobile app uploaded Files/Docs nahi dikhata — app sirf **Map Builder** mein banaye gaye Sitefotos maps show karta hai.
+   - Map ko field mein dikhane ke liye **3 cheezein connected honi chahiye**:
+     1. Map **Map Builder** mein bana ho.
+     2. Map us **Site** ko assigned ho.
+     3. Crew ke **Form** mein **`Site Info`** field dali ho, aur woh form us site aur user ko assigned ho.
+   - **Resulting Access Rule:** Jo bhi user us site par us form ka access rakhta hai, woh map dekh sakta hai.
+
+3. **PDF / PNG Map Limitation & Workaround:**
+   - **Maps** mein direct PDF ya PNG upload nahi ki ja sakti; maps ko **Map Builder** mein hi banana parta hai. Ya toh khud **Map Builder** mein banayein ya **Property Takeoffs** se rebuild karwayein.
+
+4. **Map Layer Locking & Draw-First Workflow:**
+   - **Pre-set layers** system-protected hoti hain — admin/user koi bhi unhein modify nahi kar sakta.
+   - Custom layers sirf **Layer Manager** se banti hain.
+   - **UI Order of Operations:** Pehle shape (`polygon`, `polyline`, etc.) canvas par **draw** hoti hai → phir system prompt karta hai ke **kis layer par assign** karni hai (pehle layer select karke draw karne ki bajaye, draw-then-assign workflow hai).
+
+5. **Geofence-Driven Pin Auto-Centering (Address Preserved):**
+   - Site ka **pin** manually drag karne ki zaroorat nahi — jaise hi aap geofence ko move ya reshape karke **`Save`** karte hain, Sitefotos pin ko automatically **nayi boundary ke center** par recalculate kar deta hai jabke site ka street address wahi rehta hai.
+
+---
+
+### 3. Practical Tips (Kaam Ki Baatein)
+- Agar crew keh rahi hai ke unhein mobile app mein site map nahi dikh raha, toh yeh 3 cheezein check karein: (1) map **Map Builder** mein bana hai (Files/Docs mein uploaded PDF/PNG toh nahi?), (2) map us site ko assigned hai, aur (3) crew ke form mein **`Site Info`** field mojood hai aur form us user + site par assigned hai.
+- Sensitive internal site documents bina tension **Files/Docs** mein upload karein — clients aur field crew unhein nahi dekh sakte; internal managers ki access **`Settings > Roles`** se control karein.
+- Map Builder mein layer error aaye toh pre-set layer chhor kar **Layer Manager** se apni layer banayein aur pehle shape draw karein.
+- Agar map pin geofence ke bahar nazar aaye toh address edit mat karein — bas geofence ko theek karke **`Save`** karein, pin khud center mein aa jayega.
+
+---
+
+## 2. Signing Into the Sitefotos Website and Resetting Your Password
+- **Article URL:** https://help.sitefotos.com/articles/website-sign-in-password-reset
+- **Last Updated:** December 28, 2026
+
+### Quick Summary (Asaan Lafzon Mein)
+Sitefotos ki **website (`www.sitefotos.com`)** aur **mobile app** ke login systems bilkul alag hain:
+- **Website (Admins & Office Users):** **Email + Password** se chalti hai.
+- **Mobile App (Field Crews):** **Email + Company ID** se chalti hai — **bina kisi password ke** *(dekhein [Signing in to the Sitefotos Mobile App](https://help.sitefotos.com/articles/mobile-app-sign-in))*.
+
+![The Sitefotos sign-in modal with email, password, and Forgot your password link highlighted](./images/general/website-sign-in-forgot-password.png)
+
+---
+
+### 1. Urdglish Guide (Sign In & Password Reset)
+
+#### A. Website Par Sign In Karna
+1. `www.sitefotos.com` par jayein aur **Sign in** select karein.
+2. Apna **Email address** aur **Password** enter karein.
+3. Agar aap naye user hain, toh jab administrator ne aapka account banaya hoga, aapka password **`Sitefotos website login`** subject wali welcome email mein aaya hoga.
+
+#### B. Bhoola Hua Password Reset Karna
+1. Sign-in modal par **`Forgot your password?`** (`Forgot Password`) click karein.
+2. Apna email address enter karke submit karein.
+3. **`noreply@sitefotos.com`** ki taraf se **`Reset Password - Sitefotos`** subject wali email check karein (inbox mein na mile toh **spam folder** dekhein) aur steps follow karein.
+4. **Reset Link Expired / Already Used Error:** Agar reset link kholne par likha aaye ke **link expire ho gaya hai ya pehle hi use ho chuka hai** — toh yaad rakhein har link **sirf ek baar** aur **mehdood waqt (limited time)** ke liye kaam karta hai! Usi page par **naya link request karne wala button** click karein, ya agar password pehle hi change kar chuke hain toh seedha **Sign in** karein.
+
+#### C. Agar Reset Email Bilkul Na Aaye Toh Kya Karein?
+- Reset email **sirf tabhi aati hai jab diya gaya email kisi active account par registered ho**.
+- Agar spelling mein ghalti (typo) ho ya aap woh email daal rahe hon jo administrator ke enter kiye hue address se mukhtalif ho, toh **koi email nahi aayegi**.
+- **Hal:** Apne **administrator** se rabta karein — woh confirm kar sakte hain ke aapke account par kaunsa email registered hai, aur team members ke liye Sitefotos se **login email resend** kar sakte hain (jis se **ek naya / fresh password issue** ho jata hai).
+- Field crews ko aam taur par website password ki zaroorat hi nahi hoti — mobile app sign-in ke liye [Signing in to the Sitefotos Mobile App](https://help.sitefotos.com/articles/mobile-app-sign-in) dekhein.
+
+---
+
+### 2. How the System Actually Works (Dual Auth & Reset Validation)
+
+```mermaid
+flowchart TD
+    USR{"User Type / Platform"} -->|"Website (www.sitefotos.com) - Office / Admins"| WEB["Login: Email + Password (Welcome Email: 'Sitefotos website login')"]
+    USR -->|"Mobile App - Field Crews"| APP["Login: Email + Company ID (No Website Password Needed)"]
+    WEB -->|"Forgot Password"| RST{"Email Matches Active Registered Account?"}
+    RST -->|"Yes"| SENT["Sends 'Reset Password - Sitefotos' from noreply@sitefotos.com (Single-Use + Time-Limited Link)"]
+    SENT -->|"Link Clicked Later / Twice"| EXP["Shows Expired / Already Used -> Click Request New Link OR Sign In If Already Changed"]
+    RST -->|"Typo / Wrong Email / Inactive Account"| NONE["No Reset Email Sent"]
+    NONE -->|"Admin Action"| RESEND["Admin Checks Email & Resends Login Email -> Issues Fresh Password"]
+```
+
+#### System Architecture & Rules:
+1. **Separate Web vs Mobile Authentication:**
+   - Website password-based auth use karti hai (`www.sitefotos.com`), jabke mobile app Company ID + email auth use karti hai (crews ko website password ki zaroorat nahi hoti).
+2. **Single-Use & Time-Limited Reset Tokens:**
+   - Har password reset link **ek hi baar** aur **mehdood time window** tak valid rehta hai. Dobara click ya expiry par page seedha **new link request button** deta hai (ya password pehle change ho chuka ho toh direct login karein).
+3. **Active-Account & Exact-Match Filter on Reset:**
+   - Password reset sirf active registered email match hone par hi `noreply@sitefotos.com` se mail bhejta hai; mismatch/typo/inactive account par email trigger nahi hoti.
+4. **Admin Resend Issues a Fresh Password:**
+   - Admin jab team member ka login email Sitefotos se resend karta hai, toh system purane ki bajaye ek **fresh password** issue karta hai.
+
+---
+
+### 3. Practical Tips (Kaam Ki Baatein)
+- Field crew ke liye website password reset karne ki zaroorat nahi — unhein mobile app ke liye sirf unka registered email aur **Company ID** chahiye.
+- Reset email na mile toh pehle **Spam/Junk** mein `noreply@sitefotos.com` search karein, phir admin se account email verify karwayein.
+- Reset link "expired or already used" kahe toh purani mail bar-bar kholne ke bajaye page ke button se fresh link request karein.
+
+---
+
+## 3. I Can't Add a User Because the Email Is Already in Use
+- **Article URL:** https://help.sitefotos.com/articles/email-already-in-use
+- **Last Updated:** December 28, 2026 *(Article note: December 22, 2026)*
+
+### Quick Summary (Asaan Lafzon Mein)
+Jab aap kisi teammate ya employee ko account mein add karte hain (ya unhein/khud ko **`Role`** dete hain), aur contact form par email ke neeche error aaye: **`"Email already exists"`**, halanke woh banda aapke poore account mein kahin maujood hi nahi — toh iska matlab hai ke **woh email kisi doosre Sitefotos account ke login par pehle se registered hai**. Kyunke Sitefotos mein **ek email ek waqt mein sirf ek hi account login par chal sakta hai**, is guide mein is error ki wajah aur **2 hal (fixes)** samjhaye gaye hain.
+
+---
+
+### 1. Why It Happens & Two Ways to Fix It (Urdglish Guide)
+
+#### Yeh Error Kyun Aata Hai?
+- Us bande ne pehle kabhi usi email se apna khud ka **standalone Sitefotos account** banaya tha, **YA**
+- Us bande ka login abhi bhi kisi **purane company account** par bana hua hai (maslan koi purana account jo aapki company pehle use karti thi).
+- Agar aap Sitefotos Support ko us bande ki email bhejein toh woh check karke bata sakte hain ke woh email kis account par hai *(dekhein [How to Contact Support and Track your Requests](https://help.sitefotos.com/articles/contact-support))*.
+
+#### Before You Start
+- Us bande ki **email address** jo aap add karne ki koshish kar rahe hain.
+- Us account ka **naam ya main email** jis mein aap usay add karna chahte hain.
+
+---
+
+#### Option 1: Us Email Ko Free Karwayein (`Best Clean Fix`)
+1. Sitefotos Support ko contact karein aur dein:
+   - Us bande ki **email address**
+   - Jis **account** mein aap usay add karna chahte hain uska naam / main email
+2. Sitefotos purane login par email badal kar koi aur address kar deta hai, ya band ho chuke purane account se woh login remove kar deta hai. *(Email badalne se us login par li gayi purani **photos ka access barkarar rehta hai**!)*
+3. Jab support confirm kar de, toh aap apne account mein us bande ko uski **normal email address** ke saath dubara add kar lein.
+
+---
+
+#### Option 2: Email Alias Se Foran Add Karein (`Immediate Access Without Waiting`)
+Agar teammate ko **aaj hi access chahiye** aur aap wait nahi kar sakte:
+1. Unki email mein **`@`** se pehle **`+` aur ek number** add kar dein — maslan **`name+1@yourcompany.com`**. Sitefotos isay bilkul naya email address samjhta hai, jabke is par aane wali saari emails **usi purane inbox** mein pahunchti hain!
+2. Us **`+1` alias** ke saath us bande ko apne account mein add karein (ya Role assign karein).
+3. Us bande ko bata dein ke aage se **usi alias (`name+1@...`) se sign in** kare — unki original email purane login ke saath hi rehti hai.
+
+> **Result:** Us bande ka login aapke account mein ban jata hai aur aap unhein zaroori Role assign kar sakte hain.
+
+---
+
+### 2. How the System Actually Works (Global Login Uniqueness & Resolution Options)
+
+| Approach | Kab Use Karein | System Effect |
+| :--- | :--- | :--- |
+| **Option 1: Free Up Email via Support** | Jab bande ko apni clean normal email hi rakhni ho aur thoda wait chal sakta ho | Old login par email change ya inactive login delete hota hai; purani **photos ka access preserve** rehta hai |
+| **Option 2: `+number` Email Alias (`name+1@...`)** | Jab **aaj hi turant** account login / role chahiye | Sitefotos unique login string manta hai, aur mail server emails same inbox mein deliver karta hai |
+| **Global Uniqueness Rule** | Sab Sitefotos logins par laagu | **1 email = 1 Sitefotos login globally** — ek hi company ke ilawa cross-account duplicates bhi blocked hote hain |
+
+```mermaid
+flowchart TD
+    ERR["Save User / Assign Role Fails: 'Email already exists' (Not Found in Your Account)"] --> WHY{"Email Bound Elsewhere"}
+    WHY --> W1["Standalone Sitefotos Account Created Earlier"]
+    WHY --> W2["Login Still Active on Older Company Account"]
+    W1 --> FIX{"Choose Fix"}
+    W2 --> FIX
+    FIX -->|"Option 1: Need Normal Email"| SUP["Contact Support (Email + Target Account) -> Support Swaps/Removes Old Login (Photos Preserved) -> Re-Add Normal Email"]
+    FIX -->|"Option 2: Need Access Today"| AL["Use Alias Before @ (e.g. name+1@domain.com) -> Routing Stays in Same Inbox -> Sign In With Alias"]
+```
+
+---
+
+### 3. Troubleshooting & Related Guides
+- **Troubleshooting — "Update ke baad mera Admin role chala gaya aur main khud ko wapas nahi de pa raha":**
+  - Mumkin hai aapki email main company account ke bajaye kisi **standalone account** par lagi ho. Support se poochein ke aapki email kis account par hai. Agar aapko pehle se apna required access mil raha hai toh usay waise hi rehne de sakte hain — warna **Option 1** ya **Option 2** use karein!
+- **Related Guides:**
+  - [Employees: Setup](https://help.sitefotos.com/articles/employees-setup)
+  - [Employees: Roles & Permissions](https://help.sitefotos.com/articles/employees-roles-permissions)
+  - [Signing Into the Sitefotos Website and Resetting Your Password](https://help.sitefotos.com/articles/website-sign-in-password-reset)
+
+---
+
+## 4. Work Order Statuses and Scheduled Dates
 - **Article URL:** https://help.sitefotos.com/articles/work-order-statuses
 - **Last Updated:** December 19, 2026
 
@@ -118,8 +351,7 @@ flowchart LR
 
 ---
 
-## 2. Form Builder Field Types Explained
-
+## 5. Form Builder Field Types Explained
 - **Article URL:** https://help.sitefotos.com/articles/form-builder-field-types
 - **Last Updated:** December 19, 2026
 
@@ -248,8 +480,7 @@ flowchart TD
 
 ---
 
-## 3. Form Emails Aren't Reaching a Shared Mailbox
-
+## 6. Form Emails Aren't Reaching a Shared Mailbox
 - **Article URL:** https://help.sitefotos.com/articles/form-emails-not-reaching-shared-mailbox
 - **Last Updated:** December 19, 2026 (Article note: December 18, 2026)
 
@@ -311,105 +542,7 @@ flowchart TD
 
 ---
 
-## 4. Sites FAQ
-
-- **Article URL:** https://help.sitefotos.com/articles/sites-faq
-- **Last Updated:** December 28, 2026 (Article note: December 18, 2026)
-
-### Quick Summary (Asaan Lafzon Mein)
-Yeh FAQ batata hai ke **Site par upload ki gayi files/docs** kaun dekh sakta hai (internal web users vs crew vs clients), **Mobile App mein site map** kaise show hota hai, PDF/PNG maps ka kya rule hai, **Map Builder layers** par permission error kyun aata hai, aur agar **site ka pin geofence se bahar** ho toh usay address badle baghair kaise fix karein.
-
-*(Note: Is help article mein website par koi image/screenshot nahi hai.)*
-
----
-
-### 1. Questions & Answers (Urdglish Guide)
-
-1. **Kya meri crew mobile app mein site par upload ki gayi files dekh sakti hai?**
-   - **Nahi.** Site ke **Files/Docs** section mein upload ki gayi files aur maps sirf **website** par rehti hain.
-   - Mobile app mein **sirf Sitefotos maps** dikhte hain jo **Map Builder** mein banaye gaye hon *(neeche #4 dekhein)*.
-
-2. **Kya mere clients site par upload ki gayi files dekh sakte hain?**
-   - **Nahi.** Site par upload ki gayi files aur maps sirf aapke **`sitefotos.com` web account** ke users ko nazar aati hain. Clients unhein nahi dekh sakte.
-
-3. **Kya main site files ko sirf apni internal team tak mehdood (internal only) rakh sakta hoon?**
-   - **Haan.** Site par upload ki gayi files waise hi **sirf internal use** ke liye hoti hain.
-   - Agar aap internal team mein bhi yeh control karna chahte hain ke kaunse **managers** sites ko view ya edit kar sakein, toh **main account holder** `Settings > Roles` mein ja kar unhein sahi permissions wala role assign kar sakta hai *(dekhein [Employees: Roles & Permissions](https://help.sitefotos.com/articles/employees-roles-permissions))*.
-
-4. **Mobile app mein site map kaise show karwayein?**
-   - Iske 3 steps hain:
-     1. **Map Builder** mein map banayein.
-     2. Us map ko us **Site** par assign karein.
-     3. Crew jo **Form** use karti hai, us form mein **`Site Info`** field add karein.
-   - Jo bhi shakhs us site par woh form use kar sakta hai, usay woh map dikhega — isliye form ki site aur people assignment zaroor check karein *(dekhein [Forms FAQ](https://help.sitefotos.com/articles/forms-faq))*.
-
-5. **Kya main Maps mein PDF ya PNG map seedha upload kar sakta hoon?**
-   - **Nahi.** Maps ko **Map Builder** mein hi banana parta hai.
-   - Agar aapke paas pehle se PDF ya image maps mojood hain, toh Sitefotos ki sister company **Property Takeoffs** aapki files se unhein **Sitefotos maps** ke taur par rebuild karke aapke account mein add kar sakti hai (quote ke liye support se rabta karein).
-
-6. **Map par yeh kyun likha aata hai ke mujhe layer change karne ki permission nahi hai?**
-   - **Pre-set layers** ko **koi bhi edit nahi kar sakta** (system-locked hoti hain).
-   - Apni khud ki layers banane ke liye **Layer Manager** use karein.
-   - Kisi layer par shape dalne ke liye pehle **polygon**, **polyline**, ya koi aur shape tool le kar shape **draw** karein — phir system khud aapse poochta hai ke isay kis layer par rakhna hai.
-
-7. **Meri site ka pin uski geofence se bahar hai — isay kaise theek karein?**
-   - **Site kholein** → uski **geofence ko move ya reshape** karein → **`Save`** click karein.
-   - Save karte hi **pin foran nayi boundary ke bilkul center** mein aa jata hai, aur **site ka address change nahi hota**!
-
----
-
-### 2. How the System Actually Works (Permissions, Maps, Geofence & Visibility Architecture)
-
-```mermaid
-flowchart LR
-    U1["Site Files / Docs (PDF, PNG, Docs)"] -->|"Internal Web Only"| WEB["sitefotos.com Web Users (Controlled via Settings > Roles)"]
-    U1 -.->|"Blocked / Not Synced"| NO["Crew Mobile App & Clients Cannot See"]
-    MB["Map Builder (Native Sitefotos Map)"] -->|"Assign to Site"| SITE["Site Record"]
-    SITE -->|"Add 'Site Info' Field to Form"| FORM["Assigned Form (Site + User Permissions)"]
-    FORM -->|"Visible in Field"| APP["Crew Mobile App"]
-    U1 -->|"Optional Conversion Service"| PT["Property Takeoffs Rebuilds as Native Map"]
-    PT --> MB
-    GF["Move or Reshape Geofence -> Save"] -->|"Auto-Centers Immediately"| PIN["Pin Moves to Center of New Boundary (Address Unchanged)"]
-```
-
-#### System Rules Breakdown:
-
-1. **Files/Docs Storage Boundary (Strict Internal Isolation):**
-   - Site ke **Files/Docs** section mein upload ki gayi har file (documents, PDFs, static PNG maps) **web-only storage** mein rehti hai.
-   - System isay na **Client portal/view** par expose karta hai aur na **Mobile App** par sync karta hai.
-   - Web par bhi kaunsa manager kis site ko view/edit kar sakta hai, yeh **`Settings > Roles`** ke zariye **main account holder** control karta hai.
-
-2. **Mobile App Map Pipeline (Map Builder → Site → Form `Site Info`):**
-   - Mobile app uploaded Files/Docs nahi dikhata — app sirf **Map Builder** mein banaye gaye Sitefotos maps show karta hai.
-   - Map ko field mein dikhane ke liye **3 cheezein connected honi chahiye**:
-     1. Map **Map Builder** mein bana ho.
-     2. Map us **Site** ko assigned ho.
-     3. Crew ke **Form** mein **`Site Info`** field dali ho, aur woh form us site aur user ko assigned ho.
-   - **Resulting Access Rule:** Jo bhi user us site par us form ka access rakhta hai, woh map dekh sakta hai.
-
-3. **PDF / PNG Map Limitation & Workaround:**
-   - **Maps** mein direct PDF ya PNG upload nahi ki ja sakti; maps ko **Map Builder** mein hi banana parta hai. Ya toh khud **Map Builder** mein banayein ya **Property Takeoffs** se rebuild karwayein.
-
-4. **Map Layer Locking & Draw-First Workflow:**
-   - **Pre-set layers** system-protected hoti hain — admin/user koi bhi unhein modify nahi kar sakta.
-   - Custom layers sirf **Layer Manager** se banti hain.
-   - **UI Order of Operations:** Pehle shape (`polygon`, `polyline`, etc.) canvas par **draw** hoti hai → phir system prompt karta hai ke **kis layer par assign** karni hai (pehle layer select karke draw karne ki bajaye, draw-then-assign workflow hai).
-
-5. **Geofence-Driven Pin Auto-Centering (Address Preserved):**
-   - Site ka **pin** manually drag karne ki zaroorat nahi — jaise hi aap geofence ko move ya reshape karke **`Save`** karte hain, Sitefotos pin ko automatically **nayi boundary ke center** par recalculate kar deta hai jabke site ka street address wahi rehta hai.
-
----
-
-### 3. Practical Tips (Kaam Ki Baatein)
-- Agar crew keh rahi hai ke unhein mobile app mein site map nahi dikh raha, toh yeh 3 cheezein check karein: (1) map **Map Builder** mein bana hai (Files/Docs mein uploaded PDF/PNG toh nahi?), (2) map us site ko assigned hai, aur (3) crew ke form mein **`Site Info`** field mojood hai aur form us user + site par assigned hai.
-- Sensitive internal site documents bina tension **Files/Docs** mein upload karein — clients aur field crew unhein nahi dekh sakte; internal managers ki access **`Settings > Roles`** se control karein.
-- Map Builder mein layer error aaye toh pre-set layer chhor kar **Layer Manager** se apni layer banayein aur pehle shape draw karein.
-- Agar map pin geofence ke bahar nazar aaye toh address edit mat karein — bas geofence ko theek karke **`Save`** karein, pin khud center mein aa jayega.
-
----
-
-## 5. Snow Command Center FAQ
-
+## 7. Snow Command Center FAQ
 - **Article URL:** https://help.sitefotos.com/articles/snow-command-center-faq
 - **Last Updated:** December 19, 2026
 
@@ -481,8 +614,7 @@ flowchart TD
 
 ---
 
-## 6. Why Hasn't My Storm Started?
-
+## 8. Why Hasn't My Storm Started?
 - **Article URL:** https://help.sitefotos.com/articles/why-hasnt-my-storm-started
 - **Last Updated:** December 19, 2026
 
@@ -574,8 +706,7 @@ flowchart TD
 
 ---
 
-## 7. Forms FAQ
-
+## 9. Forms FAQ
 - **Article URL:** https://help.sitefotos.com/articles/forms-faq
 - **Last Updated:** December 19, 2026
 
@@ -708,8 +839,7 @@ flowchart TD
 
 ---
 
-## 8. Reports: Forms Report Updates
-
+## 10. Reports: Forms Report Updates
 - **Article URL:** https://help.sitefotos.com/articles/forms-report-updates
 - **Last Updated:** December 19, 2026 (Article note: November 2026)
 
@@ -779,8 +909,7 @@ flowchart TD
 
 ---
 
-## 9. Snow Command Center 2: Site Drawer
-
+## 11. Snow Command Center 2: Site Drawer
 - **Article URL:** https://help.sitefotos.com/articles/snowcommand-site-drawer
 - **Last Updated:** December 19, 2026 (Article note: November 2026)
 
@@ -852,8 +981,7 @@ flowchart TD
 
 ---
 
-## 10. How to Link an Existing Contractor Account
-
+## 12. How to Link an Existing Contractor Account
 - **Article URL:** https://help.sitefotos.com/articles/how-to-link-an-existing-contractor-account
 - **Last Updated:** December 19, 2026 (Article note: November 2026)
 
@@ -923,75 +1051,7 @@ flowchart TD
 
 ---
 
-## 11. Signing Into the Sitefotos Website and Resetting Your Password
-
-- **Article URL:** https://help.sitefotos.com/articles/website-sign-in-password-reset
-- **Last Updated:** December 28, 2026
-
-### Quick Summary (Asaan Lafzon Mein)
-Sitefotos ki **website (`www.sitefotos.com`)** aur **mobile app** ke login systems bilkul alag hain:
-- **Website (Admins & Office Users):** **Email + Password** se chalti hai.
-- **Mobile App (Field Crews):** **Email + Company ID** se chalti hai — **bina kisi password ke** *(dekhein [Signing in to the Sitefotos Mobile App](https://help.sitefotos.com/articles/mobile-app-sign-in))*.
-
-![The Sitefotos sign-in modal with email, password, and Forgot your password link highlighted](./images/general/website-sign-in-forgot-password.png)
-
----
-
-### 1. Urdglish Guide (Sign In & Password Reset)
-
-#### A. Website Par Sign In Karna
-1. `www.sitefotos.com` par jayein aur **Sign in** select karein.
-2. Apna **Email address** aur **Password** enter karein.
-3. Agar aap naye user hain, toh jab administrator ne aapka account banaya hoga, aapka password **`Sitefotos website login`** subject wali welcome email mein aaya hoga.
-
-#### B. Bhoola Hua Password Reset Karna
-1. Sign-in modal par **`Forgot your password?`** (`Forgot Password`) click karein.
-2. Apna email address enter karke submit karein.
-3. **`noreply@sitefotos.com`** ki taraf se **`Reset Password - Sitefotos`** subject wali email check karein (inbox mein na mile toh **spam folder** dekhein) aur steps follow karein.
-4. **Reset Link Expired / Already Used Error:** Agar reset link kholne par likha aaye ke **link expire ho gaya hai ya pehle hi use ho chuka hai** — toh yaad rakhein har link **sirf ek baar** aur **mehdood waqt (limited time)** ke liye kaam karta hai! Usi page par **naya link request karne wala button** click karein, ya agar password pehle hi change kar chuke hain toh seedha **Sign in** karein.
-
-#### C. Agar Reset Email Bilkul Na Aaye Toh Kya Karein?
-- Reset email **sirf tabhi aati hai jab diya gaya email kisi active account par registered ho**.
-- Agar spelling mein ghalti (typo) ho ya aap woh email daal rahe hon jo administrator ke enter kiye hue address se mukhtalif ho, toh **koi email nahi aayegi**.
-- **Hal:** Apne **administrator** se rabta karein — woh confirm kar sakte hain ke aapke account par kaunsa email registered hai, aur team members ke liye Sitefotos se **login email resend** kar sakte hain (jis se **ek naya / fresh password issue** ho jata hai).
-- Field crews ko aam taur par website password ki zaroorat hi nahi hoti — mobile app sign-in ke liye [Signing in to the Sitefotos Mobile App](https://help.sitefotos.com/articles/mobile-app-sign-in) dekhein.
-
----
-
-### 2. How the System Actually Works (Dual Auth & Reset Validation)
-
-```mermaid
-flowchart TD
-    USR{"User Type / Platform"} -->|"Website (www.sitefotos.com) - Office / Admins"| WEB["Login: Email + Password (Welcome Email: 'Sitefotos website login')"]
-    USR -->|"Mobile App - Field Crews"| APP["Login: Email + Company ID (No Website Password Needed)"]
-    WEB -->|"Forgot Password"| RST{"Email Matches Active Registered Account?"}
-    RST -->|"Yes"| SENT["Sends 'Reset Password - Sitefotos' from noreply@sitefotos.com (Single-Use + Time-Limited Link)"]
-    SENT -->|"Link Clicked Later / Twice"| EXP["Shows Expired / Already Used -> Click Request New Link OR Sign In If Already Changed"]
-    RST -->|"Typo / Wrong Email / Inactive Account"| NONE["No Reset Email Sent"]
-    NONE -->|"Admin Action"| RESEND["Admin Checks Email & Resends Login Email -> Issues Fresh Password"]
-```
-
-#### System Architecture & Rules:
-1. **Separate Web vs Mobile Authentication:**
-   - Website password-based auth use karti hai (`www.sitefotos.com`), jabke mobile app Company ID + email auth use karti hai (crews ko website password ki zaroorat nahi hoti).
-2. **Single-Use & Time-Limited Reset Tokens:**
-   - Har password reset link **ek hi baar** aur **mehdood time window** tak valid rehta hai. Dobara click ya expiry par page seedha **new link request button** deta hai (ya password pehle change ho chuka ho toh direct login karein).
-3. **Active-Account & Exact-Match Filter on Reset:**
-   - Password reset sirf active registered email match hone par hi `noreply@sitefotos.com` se mail bhejta hai; mismatch/typo/inactive account par email trigger nahi hoti.
-4. **Admin Resend Issues a Fresh Password:**
-   - Admin jab team member ka login email Sitefotos se resend karta hai, toh system purane ki bajaye ek **fresh password** issue karta hai.
-
----
-
-### 3. Practical Tips (Kaam Ki Baatein)
-- Field crew ke liye website password reset karne ki zaroorat nahi — unhein mobile app ke liye sirf unka registered email aur **Company ID** chahiye.
-- Reset email na mile toh pehle **Spam/Junk** mein `noreply@sitefotos.com` search karein, phir admin se account email verify karwayein.
-- Reset link "expired or already used" kahe toh purani mail bar-bar kholne ke bajaye page ke button se fresh link request karein.
-
----
-
-## 12. I Can't Create an Invoice or Bill for a \$0 Service
-
+## 13. I Can't Create an Invoice or Bill for a \$0 Service
 - **Article URL:** https://help.sitefotos.com/articles/cant-create-invoice-or-bill-for-0-service
 - **Last Updated:** December 19, 2026 (Article note: December 18, 2026)
 
@@ -1063,8 +1123,7 @@ flowchart TD
 
 ---
 
-## 13. Snow Command Center2: Snow Triggers Now Follow Service Levels
-
+## 14. Snow Command Center2: Snow Triggers Now Follow Service Levels
 - **Article URL:** https://help.sitefotos.com/articles/snowcommand-snow-triggers-follow-service-levels
 - **Last Updated:** December 19, 2026 (Article note: December 2026)
 
@@ -1147,8 +1206,7 @@ flowchart TD
 
 ---
 
-## 14. New Release: Resource Catalog, Estimates & Proposal Builder
-
+## 15. New Release: Resource Catalog, Estimates & Proposal Builder
 - **Article URL:** https://help.sitefotos.com/articles/new-release-resource-catalog-estimates-and-proposal-builder
 - **Last Updated:** December 19, 2026 (September 18 / September 2026 Feature Release)
 
@@ -1246,8 +1304,7 @@ flowchart TD
 
 ---
 
-## 15. Service History Statuses Explained
-
+## 16. Service History Statuses Explained
 - **Article URL:** https://help.sitefotos.com/articles/service-history-statuses
 - **Last Updated:** December 19, 2026 (Article note: December 18, 2026)
 
@@ -1323,8 +1380,7 @@ flowchart TD
 
 ---
 
-## 16. Sites: Assign Clients and Managers in Bulk
-
+## 17. Sites: Assign Clients and Managers in Bulk
 - **Article URL:** https://help.sitefotos.com/articles/assign-clients-and-managers-in-bulk
 - **Last Updated:** December 8, 2026 (Article note: December 2026)
 
@@ -1389,8 +1445,7 @@ flowchart TD
 
 ---
 
-## 17. How to Contact Support and Track your Requests
-
+## 18. How to Contact Support and Track your Requests
 - **Article URL:** https://help.sitefotos.com/articles/contact-support
 - **Last Updated:** August 16, 2026
 
@@ -1457,8 +1512,7 @@ flowchart TD
 
 ---
 
-## 18. Backoffice Page Looks Wrong or Data Seems Missing
-
+## 19. Backoffice Page Looks Wrong or Data Seems Missing
 - **Article URL:** https://help.sitefotos.com/articles/backoffice-page-looks-wrong
 - **Last Updated:** August 16, 2026
 
@@ -1514,8 +1568,7 @@ flowchart TD
 
 ---
 
-## 19. Form Report Links you Receive by Email
-
+## 20. Form Report Links you Receive by Email
 - **Article URL:** https://help.sitefotos.com/articles/form-report-links
 - **Last Updated:** July 30, 2026 (Article note: July 2026)
 
@@ -1570,8 +1623,7 @@ flowchart TD
 
 ---
 
-## 20. Why a Contractor is Missing Work Orders
-
+## 21. Why a Contractor is Missing Work Orders
 - **Article URL:** https://help.sitefotos.com/articles/contractor-cant-see-work-order
 - **Last Updated:** July 30, 2026 (Article note: July 2026)
 
@@ -1633,76 +1685,3 @@ flowchart TD
 - Jab bhi koi contractor kahe *"mujhe work order nahi dikh raha"*, pehle **Site → Contractors** check karein (work order assign hona kaafi nahi hai), phir **Scheduled Date** check karein.
 - Subcontractor ko sirf specific work orders dikhane hon toh us site par generic forms ko `"all contractors"` sharing se hata dein.
 - Phone par troubleshooting mein app band karke **freshly reopen** karwayein aur Email + Company ID verify karein.
-
----
-
-## 21. I Can't Add a User Because the Email Is Already in Use
-
-- **Article URL:** https://help.sitefotos.com/categories/general
-- **Last Updated:** December 28, 2026 *(Article note: December 22, 2026)*
-
-### Quick Summary (Asaan Lafzon Mein)
-Jab aap kisi teammate ya employee ko account mein add karte hain (ya unhein/khud ko **`Role`** dete hain), aur contact form par email ke neeche error aaye: **`"Email already exists"`**, halanke woh banda aapke poore account mein kahin maujood hi nahi — toh iska matlab hai ke **woh email kisi doosre Sitefotos account ke login par pehle se registered hai**. Kyunke Sitefotos mein **ek email ek waqt mein sirf ek hi account login par chal sakta hai**, is guide mein is error ki wajah aur **2 hal (fixes)** samjhaye gaye hain.
-
----
-
-### 1. Why It Happens & Two Ways to Fix It (Urdglish Guide)
-
-#### Yeh Error Kyun Aata Hai?
-- Us bande ne pehle kabhi usi email se apna khud ka **standalone Sitefotos account** banaya tha, **YA**
-- Us bande ka login abhi bhi kisi **purane company account** par bana hua hai (maslan koi purana account jo aapki company pehle use karti thi).
-- Agar aap Sitefotos Support ko us bande ki email bhejein toh woh check karke bata sakte hain ke woh email kis account par hai *(dekhein [How to Contact Support and Track your Requests](https://help.sitefotos.com/articles/contact-support))*.
-
-#### Before You Start
-- Us bande ki **email address** jo aap add karne ki koshish kar rahe hain.
-- Us account ka **naam ya main email** jis mein aap usay add karna chahte hain.
-
----
-
-#### Option 1: Us Email Ko Free Karwayein (`Best Clean Fix`)
-1. Sitefotos Support ko contact karein aur dein:
-   - Us bande ki **email address**
-   - Jis **account** mein aap usay add karna chahte hain uska naam / main email
-2. Sitefotos purane login par email badal kar koi aur address kar deta hai, ya band ho chuke purane account se woh login remove kar deta hai. *(Email badalne se us login par li gayi purani **photos ka access barkarar rehta hai**!)*
-3. Jab support confirm kar de, toh aap apne account mein us bande ko uski **normal email address** ke saath dubara add kar lein.
-
----
-
-#### Option 2: Email Alias Se Foran Add Karein (`Immediate Access Without Waiting`)
-Agar teammate ko **aaj hi access chahiye** aur aap wait nahi kar sakte:
-1. Unki email mein **`@`** se pehle **`+` aur ek number** add kar dein — maslan **`name+1@yourcompany.com`**. Sitefotos isay bilkul naya email address samjhta hai, jabke is par aane wali saari emails **usi purane inbox** mein pahunchti hain!
-2. Us **`+1` alias** ke saath us bande ko apne account mein add karein (ya Role assign karein).
-3. Us bande ko bata dein ke aage se **usi alias (`name+1@...`) se sign in** kare — unki original email purane login ke saath hi rehti hai.
-
-> **Result:** Us bande ka login aapke account mein ban jata hai aur aap unhein zaroori Role assign kar sakte hain.
-
----
-
-### 2. How the System Actually Works (Global Login Uniqueness & Resolution Options)
-
-| Approach | Kab Use Karein | System Effect |
-| :--- | :--- | :--- |
-| **Option 1: Free Up Email via Support** | Jab bande ko apni clean normal email hi rakhni ho aur thoda wait chal sakta ho | Old login par email change ya inactive login delete hota hai; purani **photos ka access preserve** rehta hai |
-| **Option 2: `+number` Email Alias (`name+1@...`)** | Jab **aaj hi turant** account login / role chahiye | Sitefotos unique login string manta hai, aur mail server emails same inbox mein deliver karta hai |
-| **Global Uniqueness Rule** | Sab Sitefotos logins par laagu | **1 email = 1 Sitefotos login globally** — ek hi company ke ilawa cross-account duplicates bhi blocked hote hain |
-
-```mermaid
-flowchart TD
-    ERR["Save User / Assign Role Fails: 'Email already exists' (Not Found in Your Account)"] --> WHY{"Email Bound Elsewhere"}
-    WHY --> W1["Standalone Sitefotos Account Created Earlier"]
-    WHY --> W2["Login Still Active on Older Company Account"]
-    W1 --> FIX{"Choose Fix"}
-    W2 --> FIX
-    FIX -->|"Option 1: Need Normal Email"| SUP["Contact Support (Email + Target Account) -> Support Swaps/Removes Old Login (Photos Preserved) -> Re-Add Normal Email"]
-    FIX -->|"Option 2: Need Access Today"| AL["Use Alias Before @ (e.g. name+1@domain.com) -> Routing Stays in Same Inbox -> Sign In With Alias"]
-```
-
----
-
-### 3. Troubleshooting & Related Guides
-- **Troubleshooting — "Update ke baad mera Admin role chala gaya aur main khud ko wapas nahi de pa raha":**
-  - Mumkin hai aapki email main company account ke bajaye kisi **standalone account** par lagi ho. Support se poochein ke aapki email kis account par hai. Agar aapko pehle se apna required access mil raha hai toh usay waise hi rehne de sakte hain — warna **Option 1** ya **Option 2** use karein!
-- **Related Guides:**
-  - [Employees: Setup](https://help.sitefotos.com/articles/employees-setup)
-  - [Employees: Roles & Permissions](https://help.sitefotos.com/articles/employees-roles-permissions)
-  - [Signing Into the Sitefotos Website and Resetting Your Password](https://help.sitefotos.com/articles/website-sign-in-password-reset)

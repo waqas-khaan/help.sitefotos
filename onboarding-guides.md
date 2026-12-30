@@ -4,59 +4,737 @@
 > **Guide Language:** Urdglish (Roman Urdu + English)
 
 ## Items Index
-1. [API Integrations](#1-api-integrations)
-2. [Proposals, Templates and Revisions](#2-proposals-templates-and-revisions)
-3. [Work Order Schedules and NTEs](#3-work-order-schedules-and-ntes)
-4. [Conversations: Messages, Calls and Notes in One Place](#4-conversations-messages-calls-and-notes-in-one-place)
-5. [Creating Service Levels](#5-creating-service-levels)
-6. [Service History for Basic Operations](#6-service-history-for-basic-operations)
-7. [Service History Actions](#7-service-history-actions)
-8. [Pricing Contracts](#8-pricing-contracts)
-9. [Accounting — Invoices & Bills](#9-accounting-invoices--bills)
-10. [Time Tracking](#10-time-tracking)
-11. [Reports](#11-reports)
-12. [Livemap: Keep Up With your Field Team](#12-livemap-keep-up-with-your-field-team)
-13. [Routes](#13-routes)
-14. [Employees: Roles & Permissions](#14-employees-roles--permissions)
-15. [Employees: Setup](#15-employees-setup)
-16. [Maps & Snow Bidder](#16-maps--snow-bidder)
-17. [Estimates: Creating Estimates and Emailing Proposals](#17-estimates-creating-estimates-and-emailing-proposals)
-18. [Generating Work Orders from Estimates](#18-generating-work-orders-from-estimates)
-19. [Resource Catalog: How to Import Data](#19-resource-catalog-how-to-import-data)
-20. [Resource Catalog: Creating and Managing Items](#20-resource-catalog-creating-and-managing-items)
-21. [Service Forms and T&M Forms, Step by Step](#21-service-forms-and-tm-forms-step-by-step)
-22. [Internal vs External Contractors](#22-internal-vs-external-contractors)
-23. [Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking](#23-pricing-invoicing-and-billing-phase-5-payroll-in-time-tracking)
-24. [Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing](#24-pricing-invoicing-and-billing-phase-4-automatic-fee-billing)
-25. [Pricing, Invoicing and Billing, Phase 2: Estimates and Work Orders](#25-pricing-invoicing-and-billing-phase-2-estimates-and-work-orders)
-26. [Pricing, Invoicing and Billing, Phase 1: Pricing Contracts and How Services Are Priced](#26-pricing-invoicing-and-billing-phase-1-pricing-contracts-and-how-services-are-priced)
-27. [Parent and Child Work Orders](#27-parent-and-child-work-orders)
-28. [Employees: Give Several Employees a Website Login at Once](#28-employees-give-several-employees-a-website-login-at-once)
-29. [Routes: Plan a Route with Drive Times](#29-routes-plan-a-route-with-drive-times)
-30. [Snow Command Center 2, Phase 1: Getting Ready](#30-snow-command-center-2-phase-1-getting-ready)
-31. [Snow Command Center 2, Phase 4: Escalations, Communication and Reports](#31-snow-command-center-2-phase-4-escalations-communication-and-reports)
-32. [Snow Command Center 2, Phase 3: Running a Storm](#32-snow-command-center-2-phase-3-running-a-storm)
-33. [Snow Command Center 2, Phase 2: Reading the Desk](#33-snow-command-center-2-phase-2-reading-the-desk)
-34. [Employees: Resend Login Emails to Several Users at Once](#34-employees-resend-login-emails-to-several-users-at-once)
-35. [Limit Which Sites an Employee Can See (Mobile App and Website)](#35-limit-which-sites-an-employee-can-see-mobile-app-and-website)
-36. [Form Builder: Minimum Photos, Inspection Field and Gallery Uploads](#36-form-builder-minimum-photos-inspection-field-and-gallery-uploads)
-37. [Site Observations: Review and Act on Field Issues](#37-site-observations-review-and-act-on-field-issues)
-38. [Contractors & Compliance](#38-contractors--compliance)
-39. [Working with Tables: Summary Tiles, Filters and Saved Views](#39-working-with-tables-summary-tiles-filters-and-saved-views)
-40. [Sites: Map View and Site Preview](#40-sites-map-view-and-site-preview)
-41. [Payment Terms: Set Defaults and Know Which Terms Apply](#41-payment-terms-set-defaults-and-know-which-terms-apply)
-42. [QuickBooks and Sitefotos Sync](#42-quickbooks-and-sitefotos-sync)
-43. [Summary Tiles in Accounting and Time Tracking](#43-summary-tiles-in-accounting-and-time-tracking)
-44. [Photo Sources and Web Form Uploads](#44-photo-sources-and-web-form-uploads)
-45. [New User Onboarding Guide](#45-new-user-onboarding-guide)
-46. [Photos: How to Manage Your Dashboard](#46-photos-how-to-manage-your-dashboard)
-47. [Site Leads: How are They Different from Sites?](#47-site-leads-how-are-they-different-from-sites)
-48. [Resource Catalog: Choose the QuickBooks Item for Each Service](#48-resource-catalog-choose-the-quickbooks-item-for-each-service)
+1. [QuickBooks and Sitefotos Sync](#1-quickbooks-and-sitefotos-sync)
+2. [Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing](#2-pricing-invoicing-and-billing-phase-4-automatic-fee-billing)
+3. [Snow Command Center 2, Phase 3: Running a Storm](#3-snow-command-center-2-phase-3-running-a-storm)
+4. [Snow Command Center 2, Phase 1: Getting Ready](#4-snow-command-center-2-phase-1-getting-ready)
+5. [Resource Catalog: Creating and Managing Items](#5-resource-catalog-creating-and-managing-items)
+6. [Resource Catalog: Choose the QuickBooks Item for Each Service](#6-resource-catalog-choose-the-quickbooks-item-for-each-service)
+7. [API Integrations](#7-api-integrations)
+8. [Proposals, Templates and Revisions](#8-proposals-templates-and-revisions)
+9. [Work Order Schedules and NTEs](#9-work-order-schedules-and-ntes)
+10. [Conversations: Messages, Calls and Notes in One Place](#10-conversations-messages-calls-and-notes-in-one-place)
+11. [Creating Service Levels](#11-creating-service-levels)
+12. [Service History for Basic Operations](#12-service-history-for-basic-operations)
+13. [Service History Actions](#13-service-history-actions)
+14. [Pricing Contracts](#14-pricing-contracts)
+15. [Accounting — Invoices & Bills](#15-accounting---invoices-bills)
+16. [Time Tracking](#16-time-tracking)
+17. [Reports](#17-reports)
+18. [Livemap: Keep Up With your Field Team](#18-livemap-keep-up-with-your-field-team)
+19. [Routes](#19-routes)
+20. [Employees: Roles & Permissions](#20-employees-roles-permissions)
+21. [Employees: Setup](#21-employees-setup)
+22. [Maps & Snow Bidder](#22-maps-snow-bidder)
+23. [Estimates: Creating Estimates and Emailing Proposals](#23-estimates-creating-estimates-and-emailing-proposals)
+24. [Generating Work Orders from Estimates](#24-generating-work-orders-from-estimates)
+25. [Resource Catalog: How to Import Data](#25-resource-catalog-how-to-import-data)
+26. [Service Forms and T&M Forms, Step by Step](#26-service-forms-and-tm-forms-step-by-step)
+27. [Internal vs External Contractors](#27-internal-vs-external-contractors)
+28. [Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking](#28-pricing-invoicing-and-billing-phase-5-payroll-in-time-tracking)
+29. [Pricing, Invoicing and Billing, Phase 3: Approve, Invoice and Bill](#29-pricing-invoicing-and-billing-phase-3-approve-invoice-and-bill)
+30. [Pricing, Invoicing and Billing, Phase 2: Estimates and Work Orders](#30-pricing-invoicing-and-billing-phase-2-estimates-and-work-orders)
+31. [Pricing, Invoicing and Billing, Phase 1: Pricing Contracts and How Services Are Priced](#31-pricing-invoicing-and-billing-phase-1-pricing-contracts-and-how-services-are-priced)
+32. [Parent and Child Work Orders](#32-parent-and-child-work-orders)
+33. [Employees: Give Several Employees a Website Login at Once](#33-employees-give-several-employees-a-website-login-at-once)
+34. [Routes: Plan a Route with Drive Times](#34-routes-plan-a-route-with-drive-times)
+35. [Snow Command Center 2, Phase 4: Escalations, Communication and Reports](#35-snow-command-center-2-phase-4-escalations-communication-and-reports)
+36. [Snow Command Center 2, Phase 2: Reading the Desk](#36-snow-command-center-2-phase-2-reading-the-desk)
+37. [Employees: Resend Login Emails to Several Users at Once](#37-employees-resend-login-emails-to-several-users-at-once)
+38. [Limit Which Sites an Employee Can See (Mobile App and Website)](#38-limit-which-sites-an-employee-can-see-mobile-app-and-website)
+39. [Form Builder: Minimum Photos, Inspection Field and Gallery Uploads](#39-form-builder-minimum-photos-inspection-field-and-gallery-uploads)
+40. [Site Observations: Review and Act on Field Issues](#40-site-observations-review-and-act-on-field-issues)
+41. [Contractors & Compliance](#41-contractors-compliance)
+42. [Working with Tables: Summary Tiles, Filters and Saved Views](#42-working-with-tables-summary-tiles-filters-and-saved-views)
+43. [Sites: Map View and Site Preview](#43-sites-map-view-and-site-preview)
+44. [Payment Terms: Set Defaults and Know Which Terms Apply](#44-payment-terms-set-defaults-and-know-which-terms-apply)
+45. [Summary Tiles in Accounting and Time Tracking](#45-summary-tiles-in-accounting-and-time-tracking)
+46. [Photo Sources and Web Form Uploads](#46-photo-sources-and-web-form-uploads)
+47. [New User Onboarding Guide](#47-new-user-onboarding-guide)
+48. [Photos: How to Manage Your Dashboard](#48-photos-how-to-manage-your-dashboard)
+49. [Site Leads: How are They Different from Sites?](#49-site-leads-how-are-they-different-from-sites)
 
 ---
 
-## 1. API Integrations
+## 1. QuickBooks and Sitefotos Sync
+**Source:** [QuickBooks and Sitefotos Sync](https://help.sitefotos.com/articles/quickbooks-and-sitefotos-sync)  
+**Category:** Onboarding Guides | **Last Updated:** December 28, 2026 *(Original guide date: December 11, 2026)*
 
+### 1. Quick Summary (Asaan Lafzon Mein)
+Sitefotos ko **QuickBooks Online (QBO)** se connect karne par aap ki **services**, **clients**, aur **contractors** QuickBooks records ke saath sync rehte hain, aur aap ke **invoices** aur **bills** sahi customer/vendor, line descriptions, invoice numbering, aur payment terms ke saath seedha QuickBooks mein export hote hain.
+
+| Library / Record | Linking Method | Extra Required Step |
+| :--- | :--- | :--- |
+| **Services (`Resource Catalog`)** | QuickBooks Import Wizard | Har item ka **`Trade`** aur **`Service Type`** verify/set karein |
+| **Clients** | QuickBooks Import Wizard | **`Default Payment Terms`** check karein |
+| **Contractors** | QuickBooks Import Wizard | Agar mobile app use karte hain toh un ka Sitefotos account link karein |
+| **Sites** | Manually (by hand), ek site ek waqt mein | Har site par **`Quickbooks Customer`** select kar ke save karein |
+
+> **Prerequisites:**
+> - Jis company ko connect karna hai us ka **QuickBooks Online login** hona chahiye.
+> - **`API Integrations`** aur **`Account Settings`** ka access hona chahiye.
+
+---
+
+### 2. Step-by-Step Guide (Urdglish)
+
+#### Step 1: QuickBooks Connect Karna
+1. Left menu mein **`API Integrations`** kholein.
+2. **`Sales & Workorder Systems`** ke neeche **`QuickBooks`** card par **`Connect`** click karein.
+3. QuickBooks Online mein sign in kar ke company choose karein.
+4. Sitefotos par wapas aa kar verify karein ke card **`Connected`** show kar raha hai *(agar connection drop ho toh **`Reconnect`** dabayein)*.
+
+![QuickBooks card in API Integrations under Sales and Workorder Systems showing Connected status and Reconnect button](./images/onboarding-guides/quickbooks-api-connected.jpg)
+
+#### Step 2: Services, Clients Aur Contractors Import Karna
+1. **`Resources > Resource Catalog`**, **`CRM > Clients`**, ya **`CRM > Contractors`** open karein aur toolbar par **`QuickBooks`** button click karein.
+2. Pehli baar wizard list khali hogi — **`Sync From QuickBooks`** click karein taake QBO se records load hon.
+3. Har row par status dikhta hai: **`New`** (Sitefotos mein abhi nahi hai) ya **`Updated`** (pehle import ho chuka tha aur QBO mein change hua hai).
+4. Zaroori rows select karein (ek ek ya sab) aur **`Import Selected`** dabayein. *(Note: Wizard khud update nahi hota — jab bhi QBO mein naya data dalna ho toh dubara **`Sync From QuickBooks`** click karein.)*
+
+![Resource Catalog toolbar featuring the QuickBooks import button](./images/onboarding-guides/quickbooks-catalog-button.jpg)
+
+![QuickBooks Services Integration wizard showing Sync From QuickBooks, New and Updated statuses, and Import Selected button](./images/onboarding-guides/quickbooks-import-wizard.jpg)
+
+##### Import Ke Baad Teeno Libraries Ka Setup:
+- **Services:** Sitefotos service ko **`Service Type`** ke zariye price karta hai *(crew form par item tap karti hai -> item Service Type se jurta hai -> site pricing contract mein us Service Type ka rate lagta hai)*. Imported service jab tak **`Resource Catalog`** mein sahi **`Trade`** aur **`Service Type`** na rakhe, pricing contract us par price nahi uthayega — har imported item check/edit karein *(dekhein [Pricing, Invoicing and Billing, Phase 1](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1))*.
+  - **QuickBooks Item per Service (`No QuickBooks item` tile):** Resource Catalog mein har service ka **ek QuickBooks item** hota hai jo invoices, bills, imports aur exports sab use karte hain. Unlinked services dhoondhne ke liye **`No QuickBooks item`** tile use karein *(dekhein Onboarding Guides `#48` — **Resource Catalog: Choose the QuickBooks Item for Each Service**)*.
+- **Clients:** Record par **`API Integrations > Quickbooks Customer`** auto-link hota hai aur **`Default Payment Terms`** import hoti hain (baad mein QBO mein terms badlein toh import wizard mein update dikhta hai jahan aap apply karna choose kar sakte hain).
+- **Contractors:** Record par **`API Integrations > Quickbooks Vendor`** auto-link hota hai taake bills sahi vendor ko jayein. Agar contractor Sitefotos mobile app bhi use karega toh **`Sitefotos Account`** section mein un ki Contractor ID se link karein ya account create karein *(dekhein [How to Link an Existing Contractor Account](https://help.sitefotos.com/articles/how-to-link-an-existing-contractor-account))*.
+
+#### Step 3: Har Site Ko QuickBooks Customer Se Link Karna
+Kyunke Sitefotos mein sab kuch site ke hisaab se organize hota hai, har site par us ka QuickBooks customer manually link karna hota hai:
+1. **`Sites`** mein ja kar site open karein.
+2. Neeche **`API Integrations`** section par scroll karein.
+3. **`Quickbooks Customer`** dropdown se QuickBooks customer choose karein aur **`Save`** click karein.
+
+![Site API Integrations section with Quickbooks Customer selector](./images/onboarding-guides/quickbooks-site-customer.jpg)
+
+#### Step 4: Configure Karna Ke Sitefotos QuickBooks Ko Kya Bhejega
+Top-right avatar -> **`Settings > Accounting Settings`** open karein. QuickBooks area mein **4 tabs** hote hain (header mein connected company name aur `Fields last read` time show hota hai):
+
+1. **`Invoice fields` & `Bill fields` (Field Linking):**
+   - Har field ke liye 3 options mein se ek chunein: **`SiteFotos field`** (Sitefotos value bhejo), **`QuickBooks fills`** (QBO khud fill kare), ya **`Off`** (mat bhejo).
+   - Jab tak **`Save field links`** click nahi hota tab tak standard QB export chalta rehta hai. Naye QBO fields parhne ke liye **`Refresh from QuickBooks`** dabayein. Apne Sitefotos invoice numbers bhejne ke liye pehle QuickBooks mein **custom transaction numbers** ON karein.
+
+![Field Linking on the Invoice fields tab showing SiteFotos field, QuickBooks fills, Off selectors and Save field links](./images/onboarding-guides/quickbooks-invoice-field-linking.jpg)
+
+2. **`QuickBooks Settings` (Line Descriptions & Export Toggles):**
+   - **`Invoice Descriptions` & `Bill Descriptions`:** Click kar ke fields add karein aur drag kar ke order set karein: `Date/Time`, `Site Name`, `Description`, `Service ID`, `Event`, `Lo(in) - Hi(in)`, `Internal Work Order`, `External Work Order`, `Check-in`, aur `Check-out` — saath **`Live Preview`** dikhta hai.
+   - **`Invoice Export Settings` & `Bill Export Settings`:** Choose karein `Export Payment Terms`, `Sync SiteFotos to QuickBooks`, `Sync QuickBooks to SiteFotos`, `Sync Tax and Price from QuickBooks`, aur `Export SiteFotos invoice number` (ya bill number).
+   - **`Save QuickBooks Settings`** dabayein — descriptions aur export settings ek saath save ho kar har export par apply hote hain.
+
+![QuickBooks Settings tab showing Invoice Descriptions, Bill Descriptions field chips, and Save QuickBooks Settings](./images/onboarding-guides/quickbooks-settings-tab.jpg)
+
+3. **`Payment Terms`:** QuickBooks se aayi terms list hoti hain aur default invoice/bill terms set hoti hain *(dekhein [Payment Terms: Set Defaults and Know Which Terms Apply](https://help.sitefotos.com/articles/payment-terms))*.
+
+#### Step 5: Invoices Aur Bills Export Karna
+1. **`Service History`** mein approved services se invoices aur bills create karein.
+2. **`Accounting > Invoices`** (ya **`Bills`**) mein document open kar ke **`Export To QB`** click karein, aur list mein export status column check karein. *(Emailed PDFs Sitefotos preview se match karti hain.)*
+3. **Important Email Rule:** Sitefotos se invoice ko QuickBooks mein **`Export To QB`** karne par **client ko kabhi auto-email nahi jati** — jab aap ready hon toh invoice **QuickBooks ke andar se** send karein.
+
+---
+
+### 3. System Actually Kaise Kaam Karta Hai (Under the Hood)
+
+| Mechanism / Rule | System Behavior |
+| :--- | :--- |
+| **Manual Pull Wizard (`Sync From QuickBooks`)** | Import wizard background auto-import nahi karta; jab tak user **`Sync From QuickBooks`** click na kare tab tak `New`/`Updated` records pull nahi hote — is se account data user control mein rehta hai. |
+| **Pricing Resolution Bridge (`Item` -> `Service Type`)** | QB se aaya service item sirf naam lata hai; crew app mein item tap karta hai -> item apni **`Service Type`** se jorta hai -> site pricing contract mein us **`Service Type`** ka rate lagta hai. Is liye imported services par **`Trade`** aur **`Service Type`** set karna mandatory hai. |
+| **Site-Level Customer Anchor** | Client record QB Customer se linked hone ke bawajood har **Site** par bhi **`Quickbooks Customer`** link hona zaroori hai — bina us ke site-level invoice export fail/wrong customer par ja sakti hai. |
+| **Staged Field Linking Activation** | **`Invoice fields` / `Bill fields`** mein changes turant live nahi hote; jab tak **`Save field links`** nahi dabta tab tak system standard QuickBooks export profile use karta hai. |
+| **Unified Export Settings Commit** | **`Invoice/Bill Descriptions`** aur **`Invoice/Bill Export Settings`** dono ek saath **`Save QuickBooks Settings`** par commit ho kar har future **`Export To QB`** action par enforce hote hain. |
+
+```mermaid
+flowchart TD
+    A["API Integrations -> Connect QuickBooks Online"] --> B["Sync From QuickBooks in Resource Catalog, Clients & Contractors"]
+    B --> C["Catalog Items: Verify Trade & Service Type for Pricing Contracts"]
+    B --> D["Clients / Contractors: Verify Payment Terms & QB Customer/Vendor Link"]
+    D --> E["Sites: Manually Set Quickbooks Customer & Save"]
+    E --> F["Accounting Settings: Save Field Links, QuickBooks Settings & Payment Terms"]
+    F --> G["Service History Approved -> Create Invoice/Bill -> Export To QB"]
+    C --> G
+```
+
+---
+
+### 4. Practical Tips & Quick Troubleshooting
+- **Pro-Tip (Order of Operations):** Pricing contracts banane se *pehle* QuickBooks se sync & import karein taake contracts seedha QBO-linked services use karein; har nayi site banate waqt **`Quickbooks Customer`** zaroor link karein; aur pehle export se pehle **`Invoice fields` / `Bill fields`** review kar ke **`Save field links`** dabayein.
+- **Import wizard khali hai / naya QB record nahi dikh raha?** **`Sync From QuickBooks`** click karein — wizard auto-refresh nahi hota.
+- **Imported service par price $0 / missing aa raha hai?** **`Resource Catalog`** mein us item ka **`Trade`** aur **`Service Type`** check karein, aur verify karein ke site ke pricing contract mein us **`Service Type`** ki row mojood hai.
+- **Export galat customer par chala gaya?** Site record aur Client record dono ke **`API Integrations > Quickbooks Customer`** check karein.
+- **Mere Sitefotos invoice numbers QuickBooks mein use nahi ho rahe?** Pehle QuickBooks mein **custom transaction numbers** ON karein, phir Sitefotos **`QuickBooks Settings`** mein **`Export SiteFotos invoice number`** enable karein.
+- **Exports ruk gaye / fail ho rahe hain?** **`API Integrations`** mein ja kar QuickBooks card par **`Reconnect`** click karein.
+- **Maine invoice sirf export ki thi lekin client ko email mil gayi?** Sitefotos export karte waqt client ko email **nahi** bhejta. Apni **QuickBooks settings** check karein aur tasalli karein ke QuickBooks khud customers ko auto-send par set na ho — agar wahan bhi off ho toh **Support** se contact karein.
+
+---
+
+## 2. Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing
+- **Source:** [Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-4)
+- **Last Updated:** December 28, 2026 *(Original guide date: December 11, 2026)*
+
+### Quick Summary (Urdglish)
+Yeh *Pricing, Invoicing and Billing* series ka **Phase 4 of 5** hai! **`Per Month`** aur **`Per Season`** fixed fees crew ki reported services se bill **nahi** hotin — woh apne **Installments schedule** par bill hoti hain. Agar **`Automatic fee billing`** ON ho, toh har installment date par system Client Contract se ek **unsent invoice** aur Contractor Contract se ek **`Unbilled` bill** khud bana kar **`Accounting`** mein rakh deta hai (bina notification bheje!). Har monthly/seasonal fee ke liye apni **single-service `Service Type`** (e.g., `Seasonal Monthly Billing`) banana zaroori hai taake invoice par ghalt service naam (e.g., `Plow Lots`) na chhape!
+
+---
+
+### 1. Step-by-Step Guide (Urdglish mein)
+
+#### Before You Start
+- Complete [Phase 1: Pricing Contracts and How Services Are Priced](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1), aur site par **Client Contract** (aur subcontracted ho toh **Contractor Contract**) mein **`Per Month`** ya **`Per Season`** row ho.
+
+#### Step 1: Automatic Fee Billing ON Karein
+1. **`Account Settings > Accounting Settings > Automatic fee billing`** par jayein.
+2. **`Create fee invoices and bills automatically`** toggle ON karein. Screen khud batati hai: *"When on, fees are created as unsent invoices and bills when they come due. When off, nothing is created."* *(Yeh setting by default OFF hoti hai — OFF rehne par system kuch create nahi karta aur aapko invoices/bills khud banani padti hain).*
+
+![Automatic fee billing setting in Account Settings > Accounting Settings](./images/onboarding-guides/pricing-phase-4-auto-fee-setting.png)
+
+#### Step 2: Fee Row, `$0.00` Rows aur Installments Set Karein
+1. Fee ko kisi aisi **`Service Type`** par rakhein jisme Resource Catalog mein **sirf ek active service** ho (for example, **`Seasonal Monthly Billing`**).
+2. Site par crews jo baaki services report karengi, un har service ke liye contract mein **`$0.00`** row add karein *(yeh Service History mein `$0.00 "Covered by the seasonal fee"` dikhengi taake dobara charge na hon)*.
+3. **`Per Month`** ya **`Per Season`** row par **`Installments Details`** (schedule icon) kholein:
+   - Dates aur amounts enter karein *(saari installments ka sum row ki total price ke barabar hona zaroori hai)*.
+   - **`Generate invoice before due date`** ko **`Same day (0 days)`** ya pehle (earlier) set karein.
+   - **`Save`** click karein.
+
+> **Date Cutoff & Toggle-Off Warnings (Zaroori):**
+> - Jo installment date row create karte waqt **pehle hi guzar chuki ho**, woh automatic bill **nahi** hoti.
+> - **`January 1, 2027`** se pehle wali dates ke installments bhi automatically create **nahi** hote — unhein khud banana padta hai.
+> - Agar automatic fee billing **OFF** ho, toh **Installments dialog** khud warn karta hai ke in installments ke liye koi invoice ya bill nahi banegi — **Account Owner** isay `Accounting Settings` mein ON kar sakta hai.
+
+![Installments window opened from Per Season row with dates, amounts, and Generate invoice before due date](./images/onboarding-guides/pricing-phase-4-installments-details.png)
+
+#### Step 3: Accounting Mein Review, Send aur Export Karein
+- Har installment due date par Sitefotos:
+  - Client contract se **1 unsent invoice** banata hai (`due date` = installment date), aur
+  - Contractor contract se **1 bill** banata hai (status = **`Unbilled`**).
+- Example: Dec 1 ki **`$6,000` / `$4,200`** seasonal installment se **`$6,000`** ki invoice aur **`$4,200`** ka bill banta hai.
+- **No Notification Rule:** Sitefotos invoice/bill banne par email/alert **nahi** bhejta — installment dates par khud **`Accounting`** khol kar review, send ya export karein.
+
+---
+
+### 2. How the System Actually Works (System Logic)
+
+1. **Why a Single-Service `Service Type` Is Required (`QB / Oldest` Fallback Logic):**
+   - Generated invoice line par us **catalog service ka naam** print hota hai jis ke neeche fee bill hui hai.
+   - Agar fee wali `Service Type` mein Resource Catalog ke andar:
+     - **0 active services** hon → Fee bill **nahi** hoti aur contract row error deti hai (`"Installment needs attention. Open installment details for the reason."`).
+     - **2+ services** hon → System pehle **QuickBooks Online se mapped** service chunta hai, ya agar koi QBO-mapped na ho toh **sabse purani (oldest)** service chunta hai! *(Isliye purane contracts mein `Push Lots` par fee lagane se invoice par **`Plow Lots`** chhap jata tha!)*
+     - **Exact 1 active service** ho (e.g., `Seasonal Monthly Billing`) → Invoice line par hamesha clean, sahi fee name chhapta hai.
+
+2. **Idempotent Installment Engine (Missed vs. Duplicate Protection):**
+   - Har installment sirf **ek hi dafa** invoice + bill generate karta hai (never billed twice). Agar kisi wajah se scheduled run miss ho jaye, toh missed installment agli billing run par ban jata hai — shart yeh hai ke date valid ho (not passed at row creation and `>= Jan 1, 2027`).
+
+3. **Zero-Dollar Coverage Suppression (`$0.00` Rows):**
+   - Jab baaki site services `$0.00` rows par hoti hain, toh crew app mein report kar sakta hai aur records Service History mein `"Covered by the seasonal fee"` (`$0.00`) ke saath track hoti hain bina double billing ke.
+
+```mermaid
+flowchart TD
+    SET{"Automatic Fee Billing Toggle ON & Save?"} -->|"OFF"| MAN["Kuch auto create nahi hoga — Manual creation"]
+    SET -->|"ON"| CAT{"Fee Service Type has how many Catalog Services?"}
+    CAT -->|"0 Active Services"| ERR["Blocked: Installment needs attention!"]
+    CAT -->|"2+ Services"| AMB["Picks QBO-mapped OR Oldest Service (e.g. Plow Lots on invoice!)"]
+    CAT -->|"1 Dedicated Service (Recommended)"| DAT{"Installment Date Valid? (>= Jan 1, 2027 AND not past at creation)"}
+    DAT -->|"No (Past / Pre-2027)"| SKP["Not Auto-Created — Create Manually"]
+    DAT -->|"Yes"| GEN["On Generate Date (0+ days before Due Date)"]
+    GEN --> INV["Creates 1 Unsent Client Invoice (Due Date = Installment Date)"]
+    GEN --> BIL["Creates 1 Contractor Bill (Status: Unbilled)"]
+    INV --> CHK["Silent Creation (No Notification) — Review in Accounting"]
+    BIL --> CHK
+```
+
+---
+
+### 3. Practical Tips & Troubleshooting (Kaam Ki Baatein)
+- **Dedicated Fee `Service Type` banayein:** **`Seasonal Monthly Billing`** (ya aisi hi ek single-service type) Resource Catalog mein banayein aur har site ki monthly/seasonal fee usi par shift karein; site ki doosri crew services ke liye `$0.00` rows add karein.
+- **First Installment Date se Pehle Row Banayein:** Agar contract row tab banayi jab pehli date guzar chuki thi, toh woh past installment auto create nahi hoga.
+- **Har Mahine ki 1st ko Accounting Check Karein:** Kyunki creation par notification nahi aati, calendar reminder rakh kar **`Accounting`** mein nayi unsent invoices check karke bhejein.
+- **Quick Troubleshooting:**
+  - *`"Installment needs attention..."`?* → **`Installments Details`** kholein; aksar service type mein active service missing hoti hai ya past installment date hoti hai.
+  - *Invoice par ghalt service naam aa raha hai?* → Fee wali `Service Type` mein 1 se zyada services hain; usko single-service type par shift karein.
+  - *Services par `$0.00 "Covered by the seasonal fee"` dikh raha hai?* → Yeh bilkul sahi hai — fee installment se bill hoti hai taake services dubara charge na hon.
+  - *Koi fee invoice nahi bani?* → Check karein: toggle ON hai, installment row creation par past nahi thi, aur date **`January 1, 2027`** ya uske baad ki hai.
+- **Next Guide:** [Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-5)
+
+---
+
+## 3. Snow Command Center 2, Phase 3: Running a Storm
+- **Source:** [Snow Command Center 2, Phase 3: Running a Storm](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-3-running-a-storm)
+- **Last Updated:** December 2026 *(Help article updated December 28, 2026)*
+
+### Quick Summary (Urdglish)
+Yeh **Snow Command Center 2 (SCC2)** training ka **Phase 3 of 4** hai, jo storm lifecycle chalane wale 2 main tabs cover karta hai:
+1. **`Weather` Tab** (`Running`, `Closed`, `Coming Weather`, `Suggested`): Yahan storms open, monitor aur close hoti hain, aur closeout reports milti hain *(yaad: **`Send to client contacts`** dabane tak koi closeout report client ko nahi jati!)*.
+2. **`Callouts` Tab**: Yahan aap contractors, clients aur employees se readiness confirmations track aur collect karte hain — is mein phone answers (`Mark all sites ready`), follow-up notices, aur storm call-off ke liye **`Cancel callouts` / `Send stand-down notice`** tools bhi shamil hain *(manual storms ya `Manual only` setting par **`Send readiness request`** khud dabana padta hai)*.
+
+---
+
+### 1. Part A — `Weather` Tab (4 Sub-Tabs)
+
+#### 1. `Running` Sub-Tab (Live Storm Cards & Buttons)
+Live storm card par naam (area + dates, e.g., `Butte area · Nov 17–18`), time zone, started time, cities (`Carson City, Reno · 2 sites`), **`Snow so far (radar estimate)`**, **`Additional forecast snow`**, aur **`Readiness`** counts (`ready`, `not ready`, `unanswered`, `open escalations`) dikhte hain *(weather data stale ho toh dono snow figures `"not available"` dikhti hain)*.
+
+![Running storm card on the Weather tab showing radar estimate, forecast snow, readiness, and actions](./images/onboarding-guides/scc2-phase3-running-storm-card.png)
+
+- **Action Buttons on Card:**
+  - **`Show on desk`**: Poori desk ko isi storm par filter karke `Sites` tab kholta hai (`Show all` se filter hatta hai).
+  - **`Storm report (Excel)`** aur **`Reports`**: Excel workbook aur PDF versions deta hai.
+  - **`History`** aur **`Briefing`**: Kis ne storm kab aur kitni sites ke saath start ki + city-by-city snow aur NWS advisory breakdown *(Draft storyline ke liye complete forecast run chahiye)*.
+  - **`End storm` & `Dismiss`**: Yeh sirf tab dikhte hain jab card kahe `"The forecast and radar cannot decide whether this storm happened."` — baraf pari ho toh **`End storm`**, aur storm bilkul na aaya ho toh **`Dismiss`**.
+
+![Briefing view for a running storm showing forecast model, city snow so far, and NWS advisories](./images/onboarding-guides/scc2-phase3-storm-briefing.png)
+
+#### 2. `Closed` Storms & Closeout Reports
+- Closed storms **Month** ya **Year** ke hisaab se group hoti hain count ke saath (`"Closed out. Its report is kept as it was sent."`).
+- Card par **`Reports`** dabane se har closeout report version dikhta hai (e.g., `Version 2 · replaces version 1`) **`Download PDF`**, **`Send to client contacts`**, aur **`Details`** ke saath.
+- **Important Send Rule:** Jab tak koi **`Send to client contacts`** press na kare tab tak kuch email nahi hota; **ek baar send karne ke baad future revised versions unhi logon ko khud chale jaate hain!**
+- *`"no forecast area issued for this storm's sites"` kyun likha aata hai?* → Kyunki forecast area sirf tab banta hai jab kisi site par lagataar 2 forecast runs mein 24h snowfall >= `1 inch` ho — iska matlab "no snow" nahi hota!
+
+![Closed storms list grouped by month with closed storm cards](./images/onboarding-guides/scc2-phase3-closed-storms.png)
+
+![Closed storm report versions dialog showing Download PDF and Send to client contacts](./images/onboarding-guides/scc2-phase3-closeout-versions.png)
+
+#### 3. `Coming Weather` & `Suggested` Sub-Tabs
+- **`Coming Weather`**: Sites ko touch karne wale forecast areas cards par aate hain expected range, snow start time aur **`Start storm now`** button ke saath *(contractors ko forecast emails khud jati hain; koi area na ho toh `"No forecast area touches your sites right now."` likha aata hai)*. Storm tab auto-open hota hai jab **lagataar 2 forecast runs** snow start **24 hours ke andar** aur area mein **kam az kam 1 inch** forecast dikhayein *(dekhein [Why Hasn't My Storm Started?](https://help.sitefotos.com/articles/why-hasnt-my-storm-started))*.
+- **`Suggested`**: Storms ke bahar record hui baraf dhoondhta hai — `Dates` aur `At least (in)` set karke matching sites par **`Close out as a storm`** click kar sakte hain *(match na mile toh `"No snow is recorded at sites outside your storms for these dates."` dikhta hai)*.
+
+---
+
+### 2. Part B — `Callouts` Tab (Readiness Queue, Phone Answers & Standing Down)
+
+Queue ke upar har running storm ki status line hoti hai:
+- **`"Readiness sent..."`**: Auto-opened storm par desk khud bhej chuki hai — dobara na bhejein, neeche queue work karein.
+- **`"No readiness request has gone out for this storm."`**: Yeh tab hota hai jab storm aapne **manually** start kiya ho (ya `Storm settings` **`Manual only`** par ho) — **`Send readiness request`** click karein.
+
+![Callouts tab showing running storm line and queue with Urgent chips and Mark answered by phone](./images/onboarding-guides/scc2-phase3-callouts-tab.png)
+
+1. **Work the Queue (`Callouts` Table):**
+   - Har contractor ki **ek row per storm** dikhti hai unke **phone number** ke saath (`Person`, `Company`, `Storm`, `Sites` e.g. `0 answered · 1 unanswered`, `Reply by`, `Delivery`, `Last response`).
+   - Chips: **`Urgent`** = snow within **6 hours**; **`Warning`** = snow within **12 hours**.
+   - Row Actions:
+     - **`Mark answered by phone`**: `Yes they can` ya `No they cannot` + kisse baat hui, unka role, kya kaha likhein. Fast shortcut ke liye **`Mark all sites ready`** ek saath saari sites ready set kar deta hai — **lekin jab tak aap `Record it` click nahi karte kuch save nahi hota!**
+     - **`Resend`** (unanswered logon ko) aur **`Conversation`** *(Phase 4 timeline)*.
+   - Contractors emailed link se **bina login** `Ready` ya `Not ready` (reason lazmi → escalation banti hai) jawab dete hain. Reply-by deadline se **6 hours pehle** 1 automatic reminder jata hai.
+
+2. **Cancel Callouts & Stand-Down Notices (Storm Call Off Karna):**
+   - Agar storm call off karna ho, toh **`Cancel callouts`** se storm ki **tamam active callouts** cancel karein, ya kisi ek batch ke liye **`Cancel this callout`** dabayein.
+   - **Cancel Effect:** Reminders foran ruk jate hain, aur jo contractors email link kholein unhein dikhta hai ke **callout cancel ho chuki hai**.
+   - Cancel ke baad **`Send stand-down notice`** click karke un sites ke liye pre-written stand-down notice bhejein.
+   - *(Rule: Follow-up emails hamesha **callout** ke andar se bheji jati hain, contractor ki table row se nahi!)*
+
+3. **Read a Callout (`Edit / new callout > Who has not answered`):**
+   - Storm line par **`Edit / new callout`** khol kar kisi callout par click karein toh **`Who has not answered`** list dikhti hai (`Silent` duration, phone/email, delivery status, aur sites).
+   - Yahin se **`Send a follow-up Callout`** use karein (purane silent logon ko dobara poochne ke liye), ya **`Write another callout`**.
+   - Agar `Delivery` **`Bounced`** dikhaye, toh email kabhi nahi pahunchi — contact ka email theek karein!
+
+![Who has not answered view showing Silent timers, Delivered state, and Send a follow-up Callout](./images/onboarding-guides/scc2-phase3-who-not-answered.png)
+
+4. **Write a Callout (`Edit / new callout > Write a callout`):**
+   - **Audience Choose Karein:**
+     - **`The contractors on these sites`**: `Ready` / `Not ready` (+ reason) jawab dete hain.
+     - **`The clients whose sites these are`**: `No change`, `Site closed`, ya `Special instructions` jawab dete hain.
+     - **`Your employees`**: Sites par assigned managers se shuru hote hain.
+   - **`Subject`** aur **`Message`** edit karein tokens ke saath: `{{recipient_name}}`, `{{company}}`, `{{vendor_name}}`, `{{storm_name}}`, `{{site_list}}`, `{{site_count}}`, `{{deadline}}`, `{{link}}`.
+   - **`Ask for a yes or no`** ON rakhein aur **`Reply by`** deadline set karein *(review screen par deadline lock/fix ho jati hai)*.
+   - **`Who gets this callout`**: `Every site on this storm` ya `Only sites forecast at or above 0.5"` (saath `Map selection` ya `Warning zones` se sites add karein; har recipient ko **sirf apni sites** dikhti hain) → **`Review recipients`** → Send! *(Missing forecast par warning aati hai: `"Sites with no data are unknown - never assume zero."`)*
+
+![Write a callout screen with audience radio options, merge variables, deadline, and site filter](./images/onboarding-guides/scc2-phase3-write-callout.png)
+
+---
+
+### 3. How the System Actually Works (System Logic)
+
+1. **Two-Run Forecast Auto-Open Gate vs. Manual Storm Start:**
+   - Storm automatically tabhi open hota hai jab **lagataar 2 forecast runs** dono snow start ko **24 hours ke andar** aur area mein **>= 1 inch** snowfall dikhayein.
+   - Auto-open par (agar `Storm settings` `Send automatically` par hon) **readiness request** khud bhej di jati hai; **manually (`Start storm now`)** start karne par ya `Manual only` par system readiness khud **nahi** bhejta (`Send readiness request` dabana parta hai).
+   - Isi tarah agar radar/forecast conflict ho (`"The forecast and radar cannot decide whether this storm happened"`), toh manual **`End storm`** vs **`Dismiss`** decide karna hota hai.
+
+2. **Cancellation, Stand-Down & Commit Rules:**
+   - **`Mark answered by phone`** mein **`Mark all sites ready`** sirf form toggle hai — **`Record it`** dabane tak DB write nahi hota.
+   - **`Cancel callouts`** / **`Cancel this callout`** reminders rok kar live email links ko cancelled state dikhata hai, aur **`Send stand-down notice`** pre-written cancellation notice bhejta hai.
+
+3. **One-Shot Client Send Activation (`Closed` Closeout Reports):**
+   - System automatic closeout report generate karke **`Closed > Reports`** mein version save karta hai, lekin client ko auto-email **nahi** karta jab tak pehli dafa **`Send to client contacts`** click na ho. Uske baad koi revised `Version 2`, `3` aaye toh unhi selected client contacts ko automatically send hota hai.
+
+4. **Multi-Audience No-Login Link & Auto-Escalation Hook:**
+   - Callout recipients bina login ke apni unique **`{{link}}`** se jawab dete hain (har banda sirf apni sites dekhta hai). Contractor ke **`Not ready`** answer par reason mandatory hota hai aur system automatically ek **Escalation** raise kar deta hai.
+
+```mermaid
+flowchart TD
+    CW["Coming Weather: 2 Consecutive Runs Within 24h & >= 1 in?"] -->|"Yes (Auto-Open)"| RUN["Running Storm + Auto Readiness Request"]
+    CW -->|"Manual Click: Start storm now"| MAN["Running Storm (No Auto Callout -> Press Send readiness request)"]
+    MAN --> CAL["Callouts Tab (1 Row/Contractor/Storm, Urgent < 6h, Warning < 12h, Reminder -6h)"]
+    RUN --> CAL
+    CAL --> RSP{"Contractor Answer via Emailed Link or Phone"}
+    RSP -->|"Ready (or Mark all sites ready -> Record it)"| RDY["Site Marked Ready"]
+    RSP -->|"Not Ready (Reason Required)"| ESC["Auto-Raises Escalation!"]
+    CAL -->|"Call Off Storm"| CAN["Cancel callouts / Cancel this callout -> Send stand-down notice"]
+    CAL -->|"Bounced Delivery"| FIX["Fix Contact Email -> Follow-Up From Callout"]
+    RUN -->|"Ambiguous Forecast & Radar"| DEC{"Press End storm (Snowed) OR Dismiss (No Snow)"}
+    DEC -->|"End storm"| CLS["Closed Out -> Reports Tab"]
+    CLS -->|"First Manual Send"| SND["Send to client contacts -> Subsequent Revised Versions Auto-Send"]
+    SUG["Suggested Sub-Tab (Snow Outside Storms)"] -->|"Close out as a storm"| CLS
+```
+
+---
+
+### 4. Practical Tips & Quick Troubleshooting
+- **Storm Open Hote Hi `Callouts` Check Karein:** Deadline se pehle silent contractors ko call karein aur phone answers foran **`Mark answered by phone`** par record karein; unanswered chase karne ke liye row ki bajaye **`Who has not answered > Send a follow-up Callout`** use karein.
+- **Closeout Report Review Pehle Karein:** Pehli dafa **`Send to client contacts`** dabane se pehle report ko dhyan se review karein, kyunki uske baad revised versions unhi contacts ko auto-send honge.
+- **Troubleshooting Quick Checks:**
+  - *Storm open hua lekin readiness nahi gayi?* → Storm manually start hua tha ya **`Storm settings`** **`Manual only`** par hai — **`Callouts`** tab par **`Send readiness request`** dabayein.
+  - *Contractor ko email nahi mili?* → `Delivery` column mein **`Bounced`** aur site contacts check karein.
+  - *Forecast baraf dikha raha hai lekin storm open nahi hua?* → Lagataar 2 forecast runs within 24h chahiye; **`Coming Weather`** card dekhein ya khud start karein (ya [Why Hasn't My Storm Started?](https://help.sitefotos.com/articles/why-hasnt-my-storm-started) parhein).
+  - *Storm card par **`End storm`** aur **`Dismiss`** dikh rahe hain?* → Forecast aur radar faisla nahi kar pa rahe; baraf pari ho toh **`End storm`** dabayein.
+  - *`Snow so far` `"not available"` dikha raha hai?* → Weather data stale hai — agle update ke baad check karein.
+  - *Baraf giri lekin koi storm open nahi hua?* → **`Weather > Suggested`** par `Dates` + `At least (in)` laga kar **`Close out as a storm`** use karein.
+- **Next Guide:** [Snow Command Center 2, Phase 4: Escalations, Communication and Reports](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-4-escalations-communication-and-reports)
+
+---
+
+## 4. Snow Command Center 2, Phase 1: Getting Ready
+- **Source:** [Snow Command Center 2, Phase 1: Getting Ready](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-1-getting-ready)
+- **Last Updated:** December 2026 *(Help article updated December 28, 2026)*
+
+### Quick Summary (Urdglish)
+Yeh vendor accounts ke liye **Snow Command Center 2 (SCC2)** training ka **Phase 1 of 4** hai *(client accounts ke liye alag guides hain: Snow Command Center 2 for Clients, Parts 1 and 2)*. Jab account mein **Snow Command Center 2** enable hota hai, toh left menu ke **`Snow Command Center 2`** se poora account desk khol sakta hai (`Overview`, `Weather`, `Sites`, `Escalations`, `Callouts`, `Communication`, `Reports`). Is guide mein samjhaya gaya hai ke ek storm **8 automated + manual stages** mein kaise chalta hai, Quick Reference se har kaam kahan milta hai, season se pehle har site par kya check karna hai, **`Storm settings`** (`Readiness requests`, `Forecast emails`, `Minimum snow for service`, `12h` pre-storm / `24h` post-storm) kaise kaam karti hain, aur offseason **Practice storm** se rehearsal kaise karein!
+
+---
+
+### 1. Big Picture: How a Storm Runs on the Desk (8 Stages)
+
+| Stage / Timing | System (Desk) Khud Kya Karta Hai | Aap (Dispatcher) Kya Karte Hain | Desk Tab |
+|---|---|---|---|
+| **1. Up to 3 Days Ahead** | Forecast area dikhata hai aur un sites ke contractors ko forecast email karta hai. | Area padhein aur check karein kaunsi sites cover ho rahi hain. | `Weather` (`Coming Weather`) — Phase 3 |
+| **2. About 1 Day Before Snow** | Storm khud open karta hai aur **readiness request** bhejta hai. | Storm card kholein *(yaad: **`Send readiness request`** sirf tab dabayein jab storm aapne khud manually start kiya ho)*. | `Weather` (`Running`), `Callouts` — Phase 3 |
+| **3. Before Reply-By Time** | Reply-by time se **6 hours pehle** ek reminder bhejta hai. | Unanswered logon ko phone karein, **`Mark answered by phone`** lagayein, aur **`Bounced`** email fix karein. | `Callouts` — Phase 3 |
+| **4. While It Snows** | Snowfall update karta hai aur reported services ko har site se match karta hai. | **`Sites that require service now`** dekhein, **`Prioritize sites`** kholein aur **`Service Level Status`** check karein. | `Overview`, `Sites`, Map + `Radar` — Phase 2 |
+| **5. When Something Goes Wrong** | `"Not ready"` answer ya client request par **Escalation** khud uthata hai. | **`+ New escalation`** se khud escalation banayein, assign karein, contractor side likhein aur calls log karein. | `Escalations` — Phase 4 |
+| **6. At Each Shift Change** | Kuch khud nahi karta. | **`Daily briefing`** run karein aur PDF download ya email draft karein. | `Reports` — Phase 4 |
+| **7. After the Snow** | Agar baraf pari: radar par **12 dry hours** baad storm end hota hai aur har site ko snowfall estimate milne par close hota hai. Agar baraf na pari: **24 hours** baad end aur **24 hours** baad close (**72h max**). | **`End storm`** sirf tab dabayein jab card aapse decision maange. | `Weather` (`Running`) — Phase 3 |
+| **8. After the Close** | Closeout report exactly jaise bheja gaya waise save rakhta hai. | Report review karein aur **`Send to client contacts`** dabayein. | `Weather` (`Closed`), `Reports` — Phase 3 |
+
+![Snow Command Center 2 Desk showing Overview cards, Active Runs, and Site Details drawer](./images/onboarding-guides/scc2-phase1-desk-overview.png)
+
+#### Quick Reference (Kaun Sa Kaam Kahan Milta Hai)
+| Task | Where to Go | Guide |
+| :--- | :--- | :--- |
+| **Find or filter sites** | **Find a site** on the map aur map ke upar **Filters** | Phase 2 |
+| **Open one site's details** | Site marker click karein, ya **`Sites`** tab par uski row click karein | Phase 2 |
+| **Narrow the desk to one storm** | **`Weather`** tab → **`Running`** → storm card par **`Show on desk`** | Phase 3 |
+| **Write a callout** | Storm ka **Callout page** → **`Write a callout`** | Phase 3 |
+| **Close an escalation** | Escalation page: **`Client confirmed fixed`** ya **`Close with a reason`** | Phase 4 |
+| **Message contractor, client ya employee** | **`Communication`** tab, ya left menu mein **`Conversations`** | Phase 4 |
+| **Set billing hours around a storm** | Map ke upar **`Storm settings`** | Phase 1 *(below)* |
+| **Rehearse a storm** | **`Practice mode`** → **`Start practice storm`** | Phase 1 *(below)* |
+
+---
+
+### 2. Step-by-Step Getting Ready Setup (3 Steps)
+
+#### Step 1: Har Snow Site Ka Setup Check Karein (`Sites` Page)
+Desk tabhi smoothly chalti hai jab har site par yeh **7 cheezein** set hon *(kami baad mein missing email ya `Unknown` ki shakal mein dikhti hai)*:
+1. **`Snow removal` trade + `Snow service level`:** Site storm mein tabhi join hoti hai jab forecast uske trigger tak pahunche.
+2. **Contractor + Named Contacts:** Forecast aur readiness emails site par **named contacts** ko jati hain *(agar koi contact named na ho toh contractor company ke max **50 active contacts** ko email jati hai; self-performed sites par jahan koi contractor nahi, wahan contractor emails nahi jatin)*.
+3. **Site Managers:** Contractor replies site ke **Managers** ko jati hain.
+4. **Client Contacts (ek client company se):** Client-side escalation emails aur storm reports site ke **Client contacts** ko jate hain.
+5. **Users With `Work Orders Add` Right:** Escalation se Work Order banana ya escalation close with reason sirf wahi user kar sakta hai jiske paas **Work Orders Add** permission ho.
+6. **Working Contact Emails:** Kharab email **`Bounced`** dikhata hai *(Phase 3)*.
+7. **Storm Settings:** Pre-storm clock aur post-storm buffer tay karte hain ke billing ke liye kaun si services storm mein count hongi *(Step 2)*.
+
+> **Bulk Shortcut:** Kai sites par ek saath Service Level, Managers ya Clients lagane ke liye **`Sites`** page par unhein select karke **`Bulk Actions`** use karein — warna single site par **Save** dabayein.
+
+---
+
+#### Step 2: `Storm settings` Review Karein *(Account Owner Only)*
+**Storm settings** poore account par apply hoti hain aur **sirf Account Owner** inhein badal sakta hai. Yeh control karti hain ke forecast par contractors ko kya milega, kitni baraf ke baad site par service required show hogi, aur kaun si services storm par bill hongi.
+
+1. Map ke upar **`Storm settings`** (settings icon) par click karein:
+   - **`Readiness requests to contractors`:** **`Send automatically`** chunein *(forecast storm open hote hi aur nayi sites join hone par auto requests bhejta hai)* ya **`Manual only`** chunein *(jab tak aap `Callouts` tab par `Send readiness request` click na karein kuch nahi jaata)*.
+   - **`Forecast emails to contractors`:** Choose karein **`Send to every contractor in the forecast area`**, **`Only after a readiness request`**, ya **`Do not send`**.
+   - **`Minimum snow for service`:** **`0.1 to 0.5 in`** ke darmiyan set karein aur **`Save`** click karein. Is se kam snowfall par koi site **`Behind`** ya service-required show nahi hoti, aur trace (**`under 0.1 in`**) kabhi count nahi hota. *(Aapke clients ki apni screens change nahi hotin.)*
+2. **`Pre-storm clock and post-storm buffer`** section mein:
+   - **`Applies to`**: `All your clients` ya kisi ek specific client ko chunein.
+   - **`Pre-storm clock (hours)` (Default: `12`):** Storm start (ya site ke storm join hone) se itne ghante **pehle** ki services billing ke liye is storm mein count hongi.
+   - **`Post-storm buffer (hours)` (Default: `24`):** Storm end hone ke itne ghante **baad** tak ki services storm mein count hongi.
+   - Agar kuch change kiya ho toh **`Save`** click karein, phir **`Close`**.
+
+**Top of `Storm settings` window (Readiness Requests, Forecast Emails & Minimum Snow for Service):**
+
+![Storm settings window with Readiness requests to contractors, Forecast emails to contractors and Minimum snow for service](./images/onboarding-guides/scc2-phase1-storm-settings-readiness.png)
+
+**Pre-storm clock & Post-storm buffer:**
+
+![Storm settings modal showing Applies to, Pre-storm clock 12.0h, and Post-storm buffer 24.0h](./images/onboarding-guides/scc2-phase1-storm-settings.jpg)
+
+---
+
+#### Step 3: Practice Storm Se Rehearsal Karein *(Offseason Only)*
+> **Note:** Practice mode sirf **offseason** mein active hota hai!
+
+1. **`Start practice storm`** click karein — ek brown band dikhega: **`PRACTICE · EMAILS STAY INSIDE SITEFOTOS.`** (jis par `Start practice storm`, `Practice settings`, aur `Back to real work` hote hain) aur panel par **`PRACTICE`** watermark dikhega. Practice storm wahi 7 real tabs use karta hai.
+2. **3-Step Setup:** **3 se 60 sites** chunein (click, Shift+click, ya **`Select on map`**) → **Who gets contacted** select karein → Storm start karein.
+3. **`Practice settings`** mein tools milte hain:
+   - **`Past Practice`** (purane practice runs aur unki site counts) aur **`Practice walkthrough`** (8 stages: Pick sites → Review the forecast → Send a Callout → Check answers → Work escalations → Record conversations → Review services → Finish Practice).
+   - **`Age the storm` (`1h`, `6h`, ya `12h`):** Storm ko aage badhata hai *(date change nahi hoti; agle weather update par storm ka next stage dikhta hai)*.
+   - **`Real practice messages`:** Default par practice messages kahin bahar nahi jatin jab tak aap **`Switch real practice messages on`** click na karein *(window aaj bheje gaye messages ki count dikhati hai — **200/day max**)*.
+   - **`Clear all Practice work`:** Tamam practice sessions, callouts, conversations, aur escalations permanently delete kar deta hai.
+4. Kaam mukammal hone par **`Back to real work`** dabayein.
+
+---
+
+### 3. How the System Actually Works (System Logic)
+
+1. **Named Site Contact -> 50-Contact Contractor Fallback -> Self-Performed Bypass:**
+   - Forecast aur Readiness emails ke liye system sabse pehle **site par named contractor contacts** dekhta hai. Agar site par specific contacts named na hon, toh system contractor company ke **up to 50 active contacts** ko email bhejta hai. Agar site par koi contractor assigned hi na ho (**self-performed**), toh koi contractor email nahi jati.
+
+2. **Dispatch Triggers vs. Billing Attribution Window:**
+   - **`Minimum snow for service`** (`0.1–0.5 in`; trace `< 0.1 in` ignored) vendor desk par decide karta hai ke site kab **`Behind`** ya service-required dikhegi (client screen unchanged rehti hai).
+   - **`Pre-storm clock`** (`12h` default) aur **`Post-storm buffer`** (`24h` default) **sirf billing attribution** control karte hain — yeh storm ke asli weather start/end timestamps ko bilkul change **nahi** karte! Account Owner isay all clients ya per-client set kar sakta hai.
+
+3. **Dry-Radar vs. No-Snow Auto-Close Timers:**
+   - **Snow Fell:** Radar par **12 dry hours** ke baad storm end hota hai, aur jab **har site ko snowfall estimate** mil jaye toh close hota hai.
+   - **No Snow Fell:** **24 hours** baad end aur uske **24 hours baad** close (**72 hours maximum**).
+
+4. **Escalation Action Gate (`Work Orders Add` Right) & Practice Isolation:**
+   - Escalation close with reason ya usse Work Order create karna sirf **`Work Orders Add`** permission wale approvers kar sakte hain.
+   - Practice mode messages tab tak Sitefotos ke andar isolated rehti hain jab tak **`Switch real practice messages on`** toggle ON na kiya jaye (`200/day` limit).
+
+```mermaid
+flowchart TD
+    PREP["Before Season: Sites Setup (Snow Trade + Service Level + Contractor/Contacts + Managers + Clients + Approvers)"] --> SET["Account Owner: Storm Settings (Readiness Auto/Manual + Forecast Emails + 0.1-0.5in Min Snow + 12h/24h Billing Window)"]
+    SET --> PRAC{"Offseason?"}
+    PRAC -->|"Yes"| PM["Start Practice Storm (3-60 Sites) -> Messages Isolated Inside Sitefotos (200/day if Real On)"]
+    PRAC -->|"Storm Season"| ST["Storm Lifecycle on Desk (8 Stages)"]
+    ST --> D3["Up to 3d Ahead: Coming Weather + Forecast Email to Named Site Contacts (or <= 50 Contractor Contacts)"]
+    D3 --> D1["~1d Before: Auto-Open Storm + Readiness Request (Manual Storm Needs Send Readiness Request)"]
+    D1 --> REM["6h Before Reply-By: 1 Reminder -> Fix Bounced / Mark Answered by Phone"]
+    REM --> LIVE["During Snow: Sites Requiring Service (>= Min Snow) + Prioritize Sites + Radar + Escalations"]
+    LIVE --> END{"Did It Snow?"}
+    END -->|"Yes"| ES["Ends After 12 Dry Radar Hours -> Closes When All Sites Have Snow Estimate"]
+    END -->|"No"| EN["Ends After 24h -> Closes 24h Later (72h Max)"]
+    ES --> CLS["Closeout Report Saved -> Press Send to Client Contacts"]
+    EN --> CLS
+```
+
+---
+
+### 4. Practical Tips & Quick Troubleshooting
+- **Season se pehle Step 1 audit zaroor karein:** Zyadatar *"contractor ko email kyun nahi mili?"* sawalat site par missing contact ki wajah se aate hain.
+- **Dispatchers ke saath ek Practice Storm chalayein:** Pehle real storm se pehle Practice Walkthrough follow karein taake shift handoffs smooth rahein.
+- **Storm settings consistency:** Jab tak kisi contract mein alag shart na ho, **`Storm settings`** ko sab clients ke liye ek jaisa rakhein.
+- **Troubleshooting Quick Checks:**
+  - *SCC2 desk open nahi ho rahi?* → Account par abhi enable nahi hui — Sitefotos Support se contact karein.
+  - *Site kabhi storms mein join nahi hoti?* → Check karein ke site par **`Snow removal`** trade aur **`Snow service level`** assign hai.
+  - *Contractor ko readiness email nahi mili?* → Site par contractor aur named contacts verify karein, phir **`Callouts`** tab par **`Bounced`** check karein.
+  - *Storm settings edit nahi ho rahin?* → Yeh sirf **Account Owner** hi change kar sakta hai.
+  - *Practice callouts kisi ko bahar nahi gaye?* → Expected hai; practice messages tab tak Sitefotos ke andar rehti hain jab tak **`Switch real practice messages on`** ON na karein.
+- **Next Guide:** [Snow Command Center 2, Phase 2: Reading the Desk](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-2-reading-the-desk)
+
+---
+
+## 5. Resource Catalog: Creating and Managing Items
+- **Source:** [Resource Catalog: Creating and Managing Items](https://help.sitefotos.com/articles/resource-catalog-creating-and-managing-items)
+- **Last Updated:** December 28, 2026
+
+### Quick Summary (Urdglish)
+**Resource Catalog** (`Resources > Resource Catalog`) Sitefotos ki nayi unified library hai jo purani alag-alag **Services**, **Equipment**, aur **Material** libraries ko ek jagah jorti hai (aur **Labor** bhi add karti hai). Har item mein 2 alag naam hote hain jo alag kaam karte hain: **`Item Name`** (jo crew app/form par dekhta hai) aur **`Service Type`** (jis par Service History record hoti hai aur Pricing Contracts match hote hain!). Pehli dafa visit par **`Start Setup`** se one-time migration hoti hai, aur uske baad aap **`+ New Item`** (ya **`Autofill with AI`**), **`Import`**, ya **`QuickBooks`** se items manage kar sakte hain.
+
+---
+
+### 1. Step-by-Step Guide (Urdglish mein)
+
+#### A. Samajh Lein: `Item Name` vs. `Service Type` (Aur Equipment/Material Rule)
+- **`Item Name / Form Name`**: Yeh crew-facing naam hai jo app mein form par dikhta hai (e.g., `Plow Lots`, `Snow Plowing`).
+- **`Service Type`**: Yeh billing/reporting group hai — **Service History** isi par record karti hai aur **Pricing Contracts** rows isi par match hoti hain (e.g., `Push Lots`). Multiple items (e.g., `Plow Lots` aur `Snow Plowing`) ek hi **`Service Type`** (`Push Lots`) share kar sakte hain, taake contract ki ek hi row dono ko price kar de!
+- **T&M Equipment & Billed Materials Rule:**
+  - **`Equipment`** category organizing aur estimates ke liye achi hai, lekin agar aapko **T&M work** mein kisi equipment (jaise `Truck with V-Plow`) ya material ko bill/charge karna hai, toh use **`Service`** category ke andar sahi **`Service Type`** ke saath banayein. Sirf track karne wale materials ko **`Material`** category mein rehne dein.
+
+![Resource Catalog showing multiple Item Names sharing the Push Lots Service Type](./images/onboarding-guides/resource-catalog-service-type-connection.png)
+
+---
+
+#### B. Phase 1: Catalog Kholna aur One-Time Setup
+1. Left sidebar mein **`Resources`** expand karein aur **`Resource Catalog`** click karein.
+2. Pehli dafa `"Welcome — let's set up your Resource Catalog"` screen par blue **`Start Setup`** button click karein — yeh server par background migration chala kar aapki purani equipment, materials aur services ko unified catalog mein le aayega *(aap page close karke wapas bhi aa sakte hain)*.
+
+![One-time Resource Catalog setup screen with Start Setup button](./images/onboarding-guides/resource-catalog-welcome-setup.png)
+
+---
+
+#### C. Phase 2: View Customize Karna, Status Check Aur `Legacy` Tab
+- **Sort & Filter:** Kisi bhi column header (`Trade`, `Cost`, `Price`, etc.) se alphabetically/numerically sort karein ya header ke neeche dropdown/box se filter karein.
+- **Columns Toggle:** Toolbar ke right mein **checklist / columns icon** click karke columns (`Item ID`, `Category`, `Materials Supplier`, `Equipment Supplier`, `Sqft / Unit`, etc.) show/hide ya reorder karein.
+- **Status Badges:** **`Status`** column mein green **`Active`** ya grey **`Voided`** badge dikhta hai (saath **`Actions`** mein toggle, edit pencil, duplicate, delete hote hain).
+- **Missing Legacy Items (`Troubleshooting`):** Agar purane/historical items dhoond rahe hon toh top bar mein **`Current | Legacy`** switcher par **`Legacy`** tab check karein.
+
+![Resource Catalog Trade dropdown filter and sorting](./images/onboarding-guides/resource-catalog-sort-trade.png)
+
+![Column visibility checklist dropdown in Resource Catalog](./images/onboarding-guides/resource-catalog-columns.png)
+
+![Status badges Active and Voided alongside pricing columns](./images/onboarding-guides/resource-catalog-status-badges.png)
+
+![Current and Legacy tabs switcher at top of Resource Catalog](./images/onboarding-guides/resource-catalog-current-legacy.png)
+
+---
+
+#### D. Phase 3: Naya Catalog Item Banana (`+ New Item`)
+Top-left par blue **`+ New Item`** button click karein *(optional: modal ke top-right par **`Autofill with AI`** button bhi milta hai)*.
+
+![New Item modal with Trade, Service Type, Category, and Autofill with AI](./images/onboarding-guides/resource-catalog-new-item-ai.png)
+
+1. **`Trade *`**: Dropdown khol kar scroll karein ya type karna shuru karein (e.g., `"lan"` → `Landscaping`).
+2. **`Service Type *`**: Existing list se chunein ya apna **bilkul naya Service Type** type karke banayein *(aap **`Resources > Service Types`** se bhi library manage kar sakte hain — isne purani locked Internal Service library ko replace kar diya hai)*.
+3. **`Item Name / Form Name`**: Crew ko form/app mein dikhne wala clear naam likhein.
+4. **`Item ID`**: Blank chhodein (`Autofill if blank`) toh category ke **3-letter prefix + sequential number** (jaise `SRV-00001`, `EQP-00001`) khud banega, ya apna external custom ID daalein.
+5. **`Category *`**: Default `Service` hota hai — **`Service`**, **`Equipment`**, **`Material`**, ya **`Labor`** mein se sahi classification chunein.
+6. **`MATERIALS & EQUIPMENT SUPPLIER`**: Agar service ke saath specific materials ya equipment + unke suppliers link karne hon toh yahan select/enter karein.
+7. **`Pricing` (`Used in Estimates and Contracts`):**
+   - `Minimum` *(optional)*, `Unit *` *(e.g., `HR`, `BAG`)*, internal `Cost`, customer `Price *`, aur `Tax %` set karein.
+   - Optional filters: **`PRICING IS VALID FOR THESE DAYS`** (`Start Date *`, `Stop Date`) aur **`PRICING APPLIES ONLY TO`** (`Client`, `Site`) — kisi specific client/site ya season ke contract dates ke liye!
+   - **`Description / Scope of Work`** likhein aur **`QuickBooks Item`** dropdown se woh QuickBooks item choose karein jis par yeh service post hogi *(yeh us **service** par mojood har catalog item par apply hota hai — mazid dekhein [Resource Catalog: Choose the QuickBooks Item for Each Service](https://help.sitefotos.com/articles/resource-catalog-quickbooks-item))*, phir **`Save Item`** click karein.
+
+![Pricing section inside New Item modal showing Minimum, Unit, Cost, Price, Tax, Dates, and Client/Site](./images/onboarding-guides/resource-catalog-new-item-pricing.png)
+
+![New Item modal filled with scope of work, contract dates, and client/site pricing scope](./images/onboarding-guides/resource-catalog-new-item-details.png)
+
+![Edit Item window with the QuickBooks Item field and the note Applies to every catalog item on this service](./images/onboarding-guides/resource-catalog-item-qb-field.png)
+
+---
+
+### 2. How the System Actually Works (System Logic)
+
+1. **Unified 4-Category Architecture & Auto-ID Prefixing:**
+   - System char categories (**Service**, **Equipment**, **Material**, **Labor**) ko ek table mein store karta hai. Blank **`Item ID`** rakhne par category ke first 3 letters + sequential counter (`SRV-xxxxx`, `EQP-xxxxx`, etc.) auto-assign hota hai.
+   - Custom **`Service Types`** ne purani rigid Internal Service library ko replace kiya hai — ab har company apni unlimited custom groups bana sakti hai (`Resources > Service Types`).
+
+2. **Decoupled Crew UI vs. Contract Pricing Pipeline:**
+   - **Field View (`Item Name`):** Form Builder mein Service field jab mobile app par dikhta hai, toh worker **`Item Name`** pick karta hai.
+   - **Ledger & Billing Key (`Service Type`):** Submission par **`Service History`** record us item ki **`Service Type`** ke saath save hota hai, aur **Pricing Contract** us site par **Service Type** match karke rate uthata hai — is wajah se kai alag `Item Name` rows ek hi `Service Type` row par aggregate/price ho jati hain.
+
+3. **T&M Billing Rule (`Service` Category Required for Forms/Billing):**
+   - Sirf **`Service`** category items Form Builder ke **`Service`** fields aur billing flows mein us tarah flow hoti hain. Isliye T&M billing ke liye charge hone wali trucks/equipment aur billed materials ko **`Service`** category mein banana zaroori hai (pure `Equipment` / `Material` records catalog planning aur Estimates mein organize karne ke liye hoti hain).
+
+4. **Scoped Contract Pricing (`Client` / `Site` / `Dates`) & `Legacy` Separation:**
+   - Item par **`Start Date` / `Stop Date`** aur optional **`Client` / `Site`** scope lagane se aap seasonal ya customer-specific catalog prices rakh sakte hain (`Current` active items vs `Legacy` historical items alag tabs mein rehte hain).
+
+```mermaid
+flowchart TD
+    RC["Resources > Resource Catalog (One-Time Start Setup Migrates Legacy Data)"] --> NEW["+ New Item (or Autofill with AI / Import / QuickBooks)"]
+    NEW --> CAT{"Category"}
+    CAT -->|"Service (Used in Forms + T&M Billed Equip/Mat)"| ITM["Set Trade + Service Type + Item Name + Auto Item ID (SRV-...)"]
+    CAT -->|"Equipment / Material / Labor"| ORG["Organizing Resources, Tracking & Estimates"]
+    ITM --> PRC["Pricing Section: Minimum, Unit, Cost, Price, Tax% + Optional Dates & Client/Site"]
+    PRC --> QB["QuickBooks Item Field (Applies to Every Catalog Item on This Service)"]
+    QB --> FB["Form Builder > Service Field (Shows Item Name to Crew)"]
+    FB --> APP["Crew Ticks Item Name in Mobile App"]
+    APP --> SH["Service History Records Entry With Its Service Type"]
+    SH --> PC["Site Pricing Contract Matches on Service Type -> Calculates Price"]
+```
+
+---
+
+### 3. Practical Tips (Kaam Ki Baatein)
+- **T&M Equipment/Materials ko `Service` banayein:** Agar aap T&M jobs par loader, plow truck ya bulk salt charge karte hain, toh unhein **`Service`** category mein sahi **`Service Type`** ke saath create karein — warna crew form se unhein service billing mein report nahi kar payega.
+- **Ek `Service Type` par multiple `Item Name` group karein:** Agar crews field mein `"Snow Plowing"` aur `"Plow Lots"` alag buttons se report karte hain lekin client contract par dono ka ek hi rate hai, toh dono catalog items par same **`Service Type`** (`Push Lots`) rakhein — contract par sirf ek row banani padegi!
+- **Client/Site-Specific Seasonal Prices:** Kisi specific school district ya site ka seasonal contract rate catalog level par save karne ke liye **`Start Date` / `Stop Date`** aur **`Client` / `Site`** dropdowns use karein.
+- **Purani items gayab lagein toh `Legacy` tab dekhein:** Migration ke baad historical items **`Current`** ke bajaye **`Legacy`** tab mein mil jati hain.
+
+---
+
+## 6. Resource Catalog: Choose the QuickBooks Item for Each Service
+- **Source:** [Resource Catalog: Choose the QuickBooks Item for Each Service](https://help.sitefotos.com/articles/resource-catalog-quickbooks-item)  
+- **Category:** Onboarding Guides | **Last Updated:** December 28, 2026
+
+### 1. Quick Summary (Asaan Lafzon Mein)
+Ab aapke **`Resource Catalog`** ki har **service** (`Service Type`) ka apna **ek QuickBooks item** hota hai. Jab bhi us service se jura koi catalog item **save**, **import**, **invoice**, **bill**, ya **QuickBooks mein export** hota hai, Sitefotos wahi mapped QuickBooks item use karta hai. Is guide mein aap seekhenge ke **unlinked services (`No QuickBooks item` tile)** kaise dhoondhte hain, aur kisi ek catalog item ya kayi items par ek saath QuickBooks item kaise set karte hain.
+
+> **Sabse Zaroori Rule (Service-Level Ownership):**  
+> **QuickBooks item poori `service` par set hota hai, sirf ek catalog item par nahi!** Iska matlab agar aap ek catalog item par QuickBooks item change karte hain, toh **us same service ke saare catalog items par automatically change apply ho jata hai**. *(Agar 2 catalog items ko alag-alag QuickBooks items chahiye hon, toh unhein alag services par rakhna hoga.)*
+
+---
+
+### 2. Step-by-Step Guide (Urdglish)
+
+#### Before You Start (Shuru Karne Se Pehle)
+- Aapka Sitefotos account **QuickBooks** se connected ho, aur jo items aap link karna chahte hain woh **pehle se QuickBooks mein maujood** hon *(setup ke liye [QuickBooks and Sitefotos Sync](https://help.sitefotos.com/articles/quickbooks-and-sitefotos-sync) dekhein)*.
+- Aapke login ke paas **`Resource Catalog`** edit karne ki permission ho.
+- Aapko pehle se pata ho ke kaun si service kis QuickBooks item par post honi chahiye *(maslan salting services ke liye `"Salt"` item)*.
+
+---
+
+#### Part A: Baghair QuickBooks Item Wali Services Dhoondhna
+1. **`Resources > Resource Catalog`** par jayein.
+2. Page ke top par mojood summary tiles mein **`No QuickBooks item`** tile par click karein *(maslan count `98` dikhega)*.
+3. Ab list filter ho kar **sirf woh catalog items** dikhayegi jin ki service par abhi koi valid QuickBooks item set nahi hai.
+4. Filter clear karke poori list wapas dekhne ke liye **`Show all`** click karein.
+
+![Resource Catalog summary tiles with the No QuickBooks item tile selected and the list filtered to those items](./images/onboarding-guides/resource-catalog-no-qb-item-tile.png)
+
+---
+
+#### Part B: Kisi Ek Catalog Item Par QuickBooks Item Set Karna
+1. Matlooba catalog item ki row par **edit (pencil) icon** click karein.
+2. **`Edit Item`** window khulne par **`QuickBooks Item`** dropdown open karein aur sahi QuickBooks item chunein.  
+   *(Field ke bilkul niche warning note dikhega: **`Applies to every catalog item on this service`** — yaad dilane ke liye ke yeh poori service par apply hoga.)*
+3. **`Save Item`** par click karein.
+
+![Edit Item window with the QuickBooks Item field and the note Applies to every catalog item on this service](./images/onboarding-guides/resource-catalog-edit-qb-item.png)
+
+---
+
+#### Part C: Kayi Catalog Items Par Ek Saath Bulk QuickBooks Item Set Karna
+1. **`Resource Catalog`** list mein un tamam rows ke checkboxes tick karein jinhein update karna hai *(list mein `Item ID`, `Category`, `Trade`, `Service Type`, aur `Item Name` columns dikhte hain)*.
+2. Page ke top-right par **three dots (`...`) menu** kholein aur **`QuickBooks item (n)`** choose karein *(jahan `n` aapki ticked rows ki taadad hai — toolbar par bhi **`QuickBooks item`** action milta hai)*.
+3. **`QuickBooks item`** window mein sahi **`QuickBooks Item`** select karein. Window khud batayegi ke is change se kitne **selected items** aur kitni **services** update hongi.
+4. **`Set QuickBooks Item`** par click karein.
+
+![Resource Catalog list with rows selected and QuickBooks item bulk option in menu](./images/onboarding-guides/resource-catalog-select-rows-qb.png)
+
+![QuickBooks item window with the QuickBooks Item picker, the selected item count and the Set QuickBooks Item button](./images/onboarding-guides/resource-catalog-bulk-qb-item.png)
+
+#### Result (Nateeja)
+- In catalog items ki services ab aapke chune hue QuickBooks item par post hongi.
+- Ab se banne wali nayi **invoices**, **bills**, aur har **QuickBooks export** yahi mapped item use karegi.
+- Jaise-jaise aap har service fix karte jayenge, top par **`No QuickBooks item`** tile ka count kam hota jayega.
+
+---
+
+### 3. System Actually Kaise Kaam Karta Hai (Mapping, Warnings & Import Rules)
+
+| System Mechanism | Kaise Kaam Karta Hai | Practical Asar |
+| :--- | :--- | :--- |
+| **Service-Level QuickBooks Link** | QuickBooks Item catalog item ke bajaye uski **`Service`** par store hota hai | Ek service ke under jitne bhi items hon sab ek hi QB item share karte hain; **Single** ya **Bulk** edit sab par apply hota hai |
+| **Pre-Change Impact Warnings** | Sitefotos confirm karne se pehle warning dikhata hai agar change dusre catalog items ko affect kare ya **1 QB item kayi services** par lag raha ho | Confirm karne se pehle warning zaroor parhein taake unintentional bulk overwrite na ho |
+| **Strict Import Matching** | **`Import`** ab mojooda services ko **khud rename nahi karta** aur multiple matching services ke darmiyan **tukka (guess) nahi lagata** | Agar Excel/CSV import row 1 se zyada services se match kare toh import ruk jata hai — row theek karke dubara import karein *(dekhein [Resource Catalog: How to Import Data](https://help.sitefotos.com/articles/resource-catalog-how-to-import-data))* |
+| **Actionable Export Errors** | Agar QuickBooks export fail ho toh ab exact missing cheez batata hai (**QuickBooks item**, **customer**, ya **vendor**) | Guessing khatam — seedha missing mapping fix karke dubara export karein |
+
+```mermaid
+flowchart TD
+    A["Open Resources > Resource Catalog"] --> B["Click 'No QuickBooks item' Summary Tile (Filters Unmapped Services)"]
+    B --> C{"Update One or Many?"}
+    C -->|"Single Row"| D["Click Pencil (Edit Item) -> Pick QuickBooks Item -> Save Item"]
+    C -->|"Multiple Rows"| E["Tick Rows -> Menu (...) QuickBooks item (n) -> Pick Item -> Set QuickBooks Item"]
+    D --> F{"Affects Other Items or Duplicate QB Mapping?"}
+    E --> F
+    F -->|"Yes"| G["Review Warning Message & Confirm"]
+    F -->|"No"| H["Mapping Saved on the Service (Updates All Catalog Items on That Service)"]
+    G --> H
+    H --> I["'No QuickBooks item' Tile Count Drops -> Future Invoices, Bills & QB Exports Use Chosen Item"]
+```
+
+---
+
+### 4. Pro-Tips & Quick Troubleshooting
+- **Season Ki Pehli Invoice Run Se Pehle Check Karein:** Season ki first invoice run se pehle **`No QuickBooks item`** tile zero kar lein, taake kisi ek unlinked service ki wajah se poora QuickBooks export block na ho.
+- **Warnings Dhyan Se Parhein:** Jab Sitefotos warning de ke change baaki catalog items ko affect karega ya ek hi QuickBooks item multiple services par lag raha hai, toh **`Set QuickBooks Item` / `Save`** dabane se pehle verify zaroor karein.
+- **Troubleshooting — `Export to QuickBooks failed`:** Error message parhein — ab yeh exact batata hai ke **QuickBooks item**, **customer**, ya **vendor** mein se kya missing hai. Ya toh upar wale steps se service par QuickBooks item set karein, ya client/contractor/site ko QuickBooks customer/vendor se link karein, phir dubara export karein *(mazid dekhein [Resource Catalog: Creating and Managing Items](https://help.sitefotos.com/articles/resource-catalog-creating-and-managing-items))*.
+- **Troubleshooting — Required Item Dropdown Mein Nazar Nahi Aa Raha:** Pehle woh item **QuickBooks** mein banayein, phir **`Resource Catalog`** dubara khol kar dropdown se select karein.
+- **Troubleshooting — "Maine Ek Item Badla Aur Baaki Bhi Badal Gaye":** Yeh expected behavior hai kyunke QuickBooks item **service par set hota hai**. Agar 2 catalog items ko alag QuickBooks items par bhejna zaroori hai, toh dono ko **alag services** par rakhein.
+
+---
+
+## 7. API Integrations
 - **Article URL:** https://help.sitefotos.com/articles/api-integrations
 - **Last Updated:** December 20, 2026 (Article note: December 19, 2026)
 
@@ -139,8 +817,7 @@ flowchart TD
 
 ---
 
-## 2. Proposals, Templates and Revisions
-
+## 8. Proposals, Templates and Revisions
 - **Article URL:** https://help.sitefotos.com/articles/proposals-templates-revisions
 - **Last Updated:** December 20, 2026 (Article note: December 19, 2026)
 
@@ -228,8 +905,7 @@ flowchart TD
 
 ---
 
-## 3. Work Order Schedules and NTEs
-
+## 9. Work Order Schedules and NTEs
 - **Article URL:** https://help.sitefotos.com/articles/work-order-schedules-ntes
 - **Last Updated:** December 20, 2026 (Article note: December 19, 2026)
 
@@ -310,8 +986,7 @@ flowchart TD
 
 ---
 
-## 4. Conversations: Messages, Calls and Notes in One Place
-
+## 10. Conversations: Messages, Calls and Notes in One Place
 - **Article URL:** https://help.sitefotos.com/articles/conversations
 - **Last Updated:** December 20, 2026 (Article note: December 19, 2026)
 
@@ -386,8 +1061,7 @@ flowchart TD
 
 ---
 
-## 5. Creating Service Levels
-
+## 11. Creating Service Levels
 - **Article URL:** https://help.sitefotos.com/articles/creating-service-levels
 - **Last Updated:** December 20, 2026 (Article note: December 19, 2026)
 
@@ -451,8 +1125,7 @@ flowchart TD
 
 ---
 
-## 6. Service History for Basic Operations
-
+## 12. Service History for Basic Operations
 - **Article URL:** https://help.sitefotos.com/articles/service-history-basic-operations
 - **Last Updated:** December 20, 2026 (Article note: December 19, 2026)
 
@@ -538,8 +1211,7 @@ flowchart TD
 
 ---
 
-## 7. Service History Actions
-
+## 13. Service History Actions
 - **Article URL:** https://help.sitefotos.com/articles/service-history-actions
 - **Last Updated:** December 20, 2026 (Article note: December 19, 2026)
 
@@ -636,8 +1308,7 @@ flowchart TD
 
 ---
 
-## 8. Pricing Contracts
-
+## 14. Pricing Contracts
 - **Article URL:** https://help.sitefotos.com/articles/pricing-contracts
 - **Last Updated:** December 19, 2026
 
@@ -709,8 +1380,7 @@ flowchart TD
 
 ---
 
-## 9. Accounting — Invoices & Bills
-
+## 15. Accounting — Invoices & Bills
 - **Article URL:** https://help.sitefotos.com/articles/accounting-invoices-bills
 - **Last Updated:** December 19, 2026
 
@@ -800,8 +1470,7 @@ flowchart TD
 
 ---
 
-## 10. Time Tracking
-
+## 16. Time Tracking
 - **Article URL:** https://help.sitefotos.com/articles/time-tracking
 - **Last Updated:** December 19, 2026
 
@@ -888,8 +1557,7 @@ flowchart TD
 
 ---
 
-## 11. Reports
-
+## 17. Reports
 - **Article URL:** https://help.sitefotos.com/articles/reports
 - **Last Updated:** December 19, 2026
 
@@ -979,8 +1647,7 @@ flowchart TD
 
 ---
 
-## 12. Livemap: Keep Up With your Field Team
-
+## 18. Livemap: Keep Up With your Field Team
 - **Article URL:** https://help.sitefotos.com/articles/live-map
 - **Last Updated:** December 19, 2026
 
@@ -1063,8 +1730,7 @@ flowchart TD
 
 ---
 
-## 13. Routes
-
+## 19. Routes
 - **Article URL:** https://help.sitefotos.com/articles/routes
 - **Last Updated:** December 19, 2026
 
@@ -1149,8 +1815,7 @@ flowchart TD
 
 ---
 
-## 14. Employees: Roles & Permissions
-
+## 20. Employees: Roles & Permissions
 - **Article URL:** https://help.sitefotos.com/articles/employees-roles-permissions
 - **Last Updated:** December 19, 2026
 
@@ -1246,8 +1911,7 @@ flowchart TD
 
 ---
 
-## 15. Employees: Setup
-
+## 21. Employees: Setup
 - **Source:** [Employees: Setup](https://help.sitefotos.com/articles/employees-setup)
 - **Last Updated:** December 19, 2026
 
@@ -1384,8 +2048,7 @@ flowchart TD
 
 ---
 
-## 16. Maps & Snow Bidder
-
+## 22. Maps & Snow Bidder
 - **Source:** [Maps & Snow Bidder](https://help.sitefotos.com/articles/maps-estimates)
 - **Last Updated:** June 2026 *(Help article updated December 19, 2026)*
 
@@ -1522,8 +2185,7 @@ flowchart TD
 
 ---
 
-## 17. Estimates: Creating Estimates and Emailing Proposals
-
+## 23. Estimates: Creating Estimates and Emailing Proposals
 - **Source:** [Estimates: Creating Estimates and Emailing Proposals](https://help.sitefotos.com/articles/estimates-and-emailing-proposals)
 - **Last Updated:** December 19, 2026
 
@@ -1673,8 +2335,7 @@ flowchart TD
 
 ---
 
-## 18. Generating Work Orders from Estimates
-
+## 24. Generating Work Orders from Estimates
 - **Source:** [Generating Work Orders from Estimates](https://help.sitefotos.com/articles/generating-work-orders-from-estimates)
 - **Last Updated:** December 19, 2026
 
@@ -1797,8 +2458,7 @@ flowchart TD
 
 ---
 
-## 19. Resource Catalog: How to Import Data
-
+## 25. Resource Catalog: How to Import Data
 - **Source:** [Resource Catalog: How to Import Data](https://help.sitefotos.com/articles/resource-catalog-how-to-import-data)
 - **Last Updated:** December 19, 2026
 
@@ -1903,115 +2563,7 @@ flowchart TD
 
 ---
 
-## 20. Resource Catalog: Creating and Managing Items
-
-- **Source:** [Resource Catalog: Creating and Managing Items](https://help.sitefotos.com/articles/resource-catalog-creating-and-managing-items)
-- **Last Updated:** December 19, 2026
-
-### Quick Summary (Urdglish)
-**Resource Catalog** (`Resources > Resource Catalog`) Sitefotos ki nayi unified library hai jo purani alag-alag **Services**, **Equipment**, aur **Material** libraries ko ek jagah jorti hai (aur **Labor** bhi add karti hai). Har item mein 2 alag naam hote hain jo alag kaam karte hain: **`Item Name`** (jo crew app/form par dekhta hai) aur **`Service Type`** (jis par Service History record hoti hai aur Pricing Contracts match hote hain!). Pehli dafa visit par **`Start Setup`** se one-time migration hoti hai, aur uske baad aap **`+ New Item`** (ya **`Autofill with AI`**), **`Import`**, ya **`QuickBooks`** se items manage kar sakte hain.
-
----
-
-### 1. Step-by-Step Guide (Urdglish mein)
-
-#### A. Samajh Lein: `Item Name` vs. `Service Type` (Aur Equipment/Material Rule)
-- **`Item Name / Form Name`**: Yeh crew-facing naam hai jo app mein form par dikhta hai (e.g., `Plow Lots`, `Snow Plowing`).
-- **`Service Type`**: Yeh billing/reporting group hai — **Service History** isi par record karti hai aur **Pricing Contracts** rows isi par match hoti hain (e.g., `Push Lots`). Multiple items (e.g., `Plow Lots` aur `Snow Plowing`) ek hi **`Service Type`** (`Push Lots`) share kar sakte hain, taake contract ki ek hi row dono ko price kar de!
-- **T&M Equipment & Billed Materials Rule:**
-  - **`Equipment`** category organizing aur estimates ke liye achi hai, lekin agar aapko **T&M work** mein kisi equipment (jaise `Truck with V-Plow`) ya material ko bill/charge karna hai, toh use **`Service`** category ke andar sahi **`Service Type`** ke saath banayein. Sirf track karne wale materials ko **`Material`** category mein rehne dein.
-
-![Resource Catalog showing multiple Item Names sharing the Push Lots Service Type](./images/onboarding-guides/resource-catalog-service-type-connection.png)
-
----
-
-#### B. Phase 1: Catalog Kholna aur One-Time Setup
-1. Left sidebar mein **`Resources`** expand karein aur **`Resource Catalog`** click karein.
-2. Pehli dafa `"Welcome — let's set up your Resource Catalog"` screen par blue **`Start Setup`** button click karein — yeh server par background migration chala kar aapki purani equipment, materials aur services ko unified catalog mein le aayega *(aap page close karke wapas bhi aa sakte hain)*.
-
-![One-time Resource Catalog setup screen with Start Setup button](./images/onboarding-guides/resource-catalog-welcome-setup.png)
-
----
-
-#### C. Phase 2: View Customize Karna, Status Check Aur `Legacy` Tab
-- **Sort & Filter:** Kisi bhi column header (`Trade`, `Cost`, `Price`, etc.) se alphabetically/numerically sort karein ya header ke neeche dropdown/box se filter karein.
-- **Columns Toggle:** Toolbar ke right mein **checklist / columns icon** click karke columns (`Item ID`, `Category`, `Materials Supplier`, `Equipment Supplier`, `Sqft / Unit`, etc.) show/hide ya reorder karein.
-- **Status Badges:** **`Status`** column mein green **`Active`** ya grey **`Voided`** badge dikhta hai (saath **`Actions`** mein toggle, edit pencil, duplicate, delete hote hain).
-- **Missing Legacy Items (`Troubleshooting`):** Agar purane/historical items dhoond rahe hon toh top bar mein **`Current | Legacy`** switcher par **`Legacy`** tab check karein.
-
-![Resource Catalog Trade dropdown filter and sorting](./images/onboarding-guides/resource-catalog-sort-trade.png)
-
-![Column visibility checklist dropdown in Resource Catalog](./images/onboarding-guides/resource-catalog-columns.png)
-
-![Status badges Active and Voided alongside pricing columns](./images/onboarding-guides/resource-catalog-status-badges.png)
-
-![Current and Legacy tabs switcher at top of Resource Catalog](./images/onboarding-guides/resource-catalog-current-legacy.png)
-
----
-
-#### D. Phase 3: Naya Catalog Item Banana (`+ New Item`)
-Top-left par blue **`+ New Item`** button click karein *(optional: modal ke top-right par **`Autofill with AI`** button bhi milta hai)*.
-
-![New Item modal with Trade, Service Type, Category, and Autofill with AI](./images/onboarding-guides/resource-catalog-new-item-ai.png)
-
-1. **`Trade *`**: Dropdown khol kar scroll karein ya type karna shuru karein (e.g., `"lan"` → `Landscaping`).
-2. **`Service Type *`**: Existing list se chunein ya apna **bilkul naya Service Type** type karke banayein *(aap **`Resources > Service Types`** se bhi library manage kar sakte hain — isne purani locked Internal Service library ko replace kar diya hai)*.
-3. **`Item Name / Form Name`**: Crew ko form/app mein dikhne wala clear naam likhein.
-4. **`Item ID`**: Blank chhodein (`Autofill if blank`) toh category ke **3-letter prefix + sequential number** (jaise `SRV-00001`, `EQP-00001`) khud banega, ya apna external custom ID daalein.
-5. **`Category *`**: Default `Service` hota hai — **`Service`**, **`Equipment`**, **`Material`**, ya **`Labor`** mein se sahi classification chunein.
-6. **`MATERIALS & EQUIPMENT SUPPLIER`**: Agar service ke saath specific materials ya equipment + unke suppliers link karne hon toh yahan select/enter karein.
-7. **`Pricing` (`Used in Estimates and Contracts`):**
-   - `Minimum` *(optional)*, `Unit *` *(e.g., `HR`, `BAG`)*, internal `Cost`, customer `Price *`, aur `Tax %` set karein.
-   - Optional filters: **`PRICING IS VALID FOR THESE DAYS`** (`Start Date *`, `Stop Date`) aur **`PRICING APPLIES ONLY TO`** (`Client`, `Site`) — kisi specific client/site ya season ke contract dates ke liye!
-   - **`Description / Scope of Work`** likhein aur **`Save Item`** click karein.
-
-![Pricing section inside New Item modal showing Minimum, Unit, Cost, Price, Tax, Dates, and Client/Site](./images/onboarding-guides/resource-catalog-new-item-pricing.png)
-
-![New Item modal filled with scope of work, contract dates, and client/site pricing scope](./images/onboarding-guides/resource-catalog-new-item-details.png)
-
----
-
-### 2. How the System Actually Works (System Logic)
-
-1. **Unified 4-Category Architecture & Auto-ID Prefixing:**
-   - System char categories (**Service**, **Equipment**, **Material**, **Labor**) ko ek table mein store karta hai. Blank **`Item ID`** rakhne par category ke first 3 letters + sequential counter (`SRV-xxxxx`, `EQP-xxxxx`, etc.) auto-assign hota hai.
-   - Custom **`Service Types`** ne purani rigid Internal Service library ko replace kiya hai — ab har company apni unlimited custom groups bana sakti hai (`Resources > Service Types`).
-
-2. **Decoupled Crew UI vs. Contract Pricing Pipeline:**
-   - **Field View (`Item Name`):** Form Builder mein Service field jab mobile app par dikhta hai, toh worker **`Item Name`** pick karta hai.
-   - **Ledger & Billing Key (`Service Type`):** Submission par **`Service History`** record us item ki **`Service Type`** ke saath save hota hai, aur **Pricing Contract** us site par **Service Type** match karke rate uthata hai — is wajah se kai alag `Item Name` rows ek hi `Service Type` row par aggregate/price ho jati hain.
-
-3. **T&M Billing Rule (`Service` Category Required for Forms/Billing):**
-   - Sirf **`Service`** category items Form Builder ke **`Service`** fields aur billing flows mein us tarah flow hoti hain. Isliye T&M billing ke liye charge hone wali trucks/equipment aur billed materials ko **`Service`** category mein banana zaroori hai (pure `Equipment` / `Material` records catalog planning aur Estimates mein organize karne ke liye hoti hain).
-
-4. **Scoped Contract Pricing (`Client` / `Site` / `Dates`) & `Legacy` Separation:**
-   - Item par **`Start Date` / `Stop Date`** aur optional **`Client` / `Site`** scope lagane se aap seasonal ya customer-specific catalog prices rakh sakte hain (`Current` active items vs `Legacy` historical items alag tabs mein rehte hain).
-
-```mermaid
-flowchart TD
-    RC["Resources > Resource Catalog (One-Time Start Setup Migrates Legacy Data)"] --> NEW["+ New Item (or Autofill with AI / Import / QuickBooks)"]
-    NEW --> CAT{"Category"}
-    CAT -->|"Service (Used in Forms + T&M Billed Equip/Mat)"| ITM["Set Trade + Service Type + Item Name + Auto Item ID (SRV-...)"]
-    CAT -->|"Equipment / Material / Labor"| ORG["Organizing Resources, Tracking & Estimates"]
-    ITM --> PRC["Pricing Section: Minimum, Unit, Cost, Price, Tax% + Optional Dates & Client/Site"]
-    PRC --> FB["Form Builder > Service Field (Shows Item Name to Crew)"]
-    FB --> APP["Crew Ticks Item Name in Mobile App"]
-    APP --> SH["Service History Records Entry With Its Service Type"]
-    SH --> PC["Site Pricing Contract Matches on Service Type -> Calculates Price"]
-```
-
----
-
-### 3. Practical Tips (Kaam Ki Baatein)
-- **T&M Equipment/Materials ko `Service` banayein:** Agar aap T&M jobs par loader, plow truck ya bulk salt charge karte hain, toh unhein **`Service`** category mein sahi **`Service Type`** ke saath create karein — warna crew form se unhein service billing mein report nahi kar payega.
-- **Ek `Service Type` par multiple `Item Name` group karein:** Agar crews field mein `"Snow Plowing"` aur `"Plow Lots"` alag buttons se report karte hain lekin client contract par dono ka ek hi rate hai, toh dono catalog items par same **`Service Type`** (`Push Lots`) rakhein — contract par sirf ek row banani padegi!
-- **Client/Site-Specific Seasonal Prices:** Kisi specific school district ya site ka seasonal contract rate catalog level par save karne ke liye **`Start Date` / `Stop Date`** aur **`Client` / `Site`** dropdowns use karein.
-- **Purani items gayab lagein toh `Legacy` tab dekhein:** Migration ke baad historical items **`Current`** ke bajaye **`Legacy`** tab mein mil jati hain.
-
----
-
-## 21. Service Forms and T&M Forms, Step by Step
-
+## 26. Service Forms and T&M Forms, Step by Step
 - **Source:** [Service Forms and T&M Forms, Step by Step](https://help.sitefotos.com/articles/service-and-tm-forms)
 - **Last Updated:** December 19, 2026
 
@@ -2113,8 +2665,7 @@ flowchart TD
 
 ---
 
-## 22. Internal vs External Contractors
-
+## 27. Internal vs External Contractors
 - **Source:** [Internal vs External Contractors](https://help.sitefotos.com/articles/internal-vs-external-contractors)
 - **Last Updated:** December 19, 2026
 
@@ -2212,8 +2763,7 @@ flowchart TD
 
 ---
 
-## 23. Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking
-
+## 28. Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking
 - **Source:** [Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-5)
 - **Last Updated:** December 19, 2026 *(Article updated December 11, 2026)*
 
@@ -2288,98 +2838,98 @@ flowchart TD
 
 ---
 
-## 24. Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing
+## 29. Pricing, Invoicing and Billing, Phase 3: Approve, Invoice and Bill
+- **Source:** [Pricing, Invoicing and Billing, Phase 3: Approve, Invoice and Bill](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-3)
+- **Category:** Onboarding Guides | **Last Updated:** December 19, 2026 *(Article updated December 18, 2026)*
 
-- **Source:** [Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-4)
-- **Last Updated:** December 28, 2026 *(Original guide date: December 11, 2026)*
-
-### Quick Summary (Urdglish)
-Yeh *Pricing, Invoicing and Billing* series ka **Phase 4 of 5** hai! **`Per Month`** aur **`Per Season`** fixed fees crew ki reported services se bill **nahi** hotin — woh apne **Installments schedule** par bill hoti hain. Agar **`Automatic fee billing`** ON ho, toh har installment date par system Client Contract se ek **unsent invoice** aur Contractor Contract se ek **`Unbilled` bill** khud bana kar **`Accounting`** mein rakh deta hai (bina notification bheje!). Har monthly/seasonal fee ke liye apni **single-service `Service Type`** (e.g., `Seasonal Monthly Billing`) banana zaroori hai taake invoice par ghalt service naam (e.g., `Plow Lots`) na chhape!
+### 1. Quick Summary (Asaan Lafzon Mein)
+Yeh **Pricing, Invoicing and Billing** series ka **Phase 3 (5 mein se)** hai. **`Service History`** mein statuses **`Logged`**, **`Approved`**, **`Invoiced`**, aur **`Billed`** hote hain; **`Locked`** accounting ke liye approved service ko freeze karta hai; aur **`Invoiced & Billed`** final status hai *(jabke **`Rejected`** service par koi price nahi rehti)*. Client **Invoices** aur contractor **Bills** bilkul **unhi same approved lines** se bante hain, taake bill hamesha usi kaam se match kare jo client ko invoice hua hai.
 
 ---
 
-### 1. Step-by-Step Guide (Urdglish mein)
+### 2. Step-by-Step Guide (Urdglish mein)
 
 #### Before You Start
-- Complete [Phase 1: Pricing Contracts and How Services Are Priced](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1), aur site par **Client Contract** (aur subcontracted ho toh **Contractor Contract**) mein **`Per Month`** ya **`Per Season`** row ho.
+- **Phase 1** complete karein ([Pricing Contracts and How Services Are Priced](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1)).
+- Aapke role ke paas **`Service History`** aur **`Accounting`** ka access hona chahiye.
+- **`Accounting Settings > Payment Terms`** mein default payment terms set kar lein taake woh khud fill hon ([Payment Terms](https://help.sitefotos.com/articles/payment-terms)).
 
-#### Step 1: Automatic Fee Billing ON Karein
-1. **`Account Settings > Accounting Settings > Automatic fee billing`** par jayein.
-2. **`Create fee invoices and bills automatically`** toggle ON karein. Screen khud batati hai: *"When on, fees are created as unsent invoices and bills when they come due. When off, nothing is created."* *(Yeh setting by default OFF hoti hai — OFF rehne par system kuch create nahi karta aur aapko invoices/bills khud banani padti hain).*
+#### Steps: Approve Se Unsent Invoice & Bill Tak
+1. **`Service History` Filter Karein:** Apne billing period aur sites ke mutabiq filter lagayein. Check karein ke har line par **client price** aur *(agar kaam subcontracted ho)* **contractor price** maujood ho.
+2. **Services Approve Karein:** Lines select karein aur **`Actions > Approve services`** chunein. Confirmation message aayega *(jaise `"33 service(s) updated successfully"`)* — sirf **`Approved`** ya **`Locked`** service hi invoice/bill par ja sakti hai.
+3. **Invoice Banayein (`Actions > Add to invoice`):**
+   - Approved lines select karke **`Actions > Add to invoice`** chunein.
+   - **`By Company`** ya **`By Site`** grouping chunein, aur **`Payment Terms`** check karein *(yeh contract → client → account default se pre-selected hoti hain aur note source dikhata hai; is batch ke liye badal bhi sakte hain)*.
+   - **`Select Invoice Grouping Method`** window mein **`Create ... Invoice`** dabayein. Invoice numbers **`INV-2026-92`** jaise bante hain.
+4. **Bill Banayein (`Actions > Add to bill`):**
+   - Wahi lines select rakh kar **`Actions > Add to bill`** chunein, **`By Contractor`** ya **`By Site`** aur **`Payment Terms`** check karke bills banayein (`BILL-2026-58` jaise numbers bante hain).
+5. **Accounting Mein Review Karein:** **`Accounting > Invoices`** aur **`Accounting > Bills`** kholein — har row par number, financial status, client/contractor, site, date, payment terms, due date, overdue status, amount, balance, email status aur QuickBooks export status dikhta hai.
+6. **Send Ya Export Karein:** Document khol kar lines (`service`, `description`, `service date`, `site`, `internal work order`, `quantity`, `unit price`, `amount`) check karein aur tayyar hone par **`Export To PDF`**, **`Send Email`**, ya **`Export To QB`** use karein. *(Saare naye banne wale documents **unsent** state mein create hote hain.)*
 
-![Automatic fee billing setting in Account Settings > Accounting Settings](./images/onboarding-guides/pricing-phase-4-auto-fee-setting.png)
+![Service History with lines selected and the Actions menu showing Approve services, Add to invoice and Add to bill](./images/onboarding-guides/billing-phase3-service-history-actions.png)
 
-#### Step 2: Fee Row, `$0.00` Rows aur Installments Set Karein
-1. Fee ko kisi aisi **`Service Type`** par rakhein jisme Resource Catalog mein **sirf ek active service** ho (for example, **`Seasonal Monthly Billing`**).
-2. Site par crews jo baaki services report karengi, un har service ke liye contract mein **`$0.00`** row add karein *(yeh Service History mein `$0.00 "Covered by the seasonal fee"` dikhengi taake dobara charge na hon)*.
-3. **`Per Month`** ya **`Per Season`** row par **`Installments Details`** (schedule icon) kholein:
-   - Dates aur amounts enter karein *(saari installments ka sum row ki total price ke barabar hona zaroori hai)*.
-   - **`Generate invoice before due date`** ko **`Same day (0 days)`** ya pehle (earlier) set karein.
-   - **`Save`** click karein.
+![Select Invoice Grouping Method window with By Company, By Site and the pre-selected Payment Terms note](./images/onboarding-guides/billing-phase3-invoice-grouping.png)
 
-> **Date Cutoff & Toggle-Off Warnings (Zaroori):**
-> - Jo installment date row create karte waqt **pehle hi guzar chuki ho**, woh automatic bill **nahi** hoti.
-> - **`January 1, 2027`** se pehle wali dates ke installments bhi automatically create **nahi** hote — unhein khud banana padta hai.
-> - Agar automatic fee billing **OFF** ho, toh **Installments dialog** khud warn karta hai ke in installments ke liye koi invoice ya bill nahi banegi — **Account Owner** isay `Accounting Settings` mein ON kar sakta hai.
-
-![Installments window opened from Per Season row with dates, amounts, and Generate invoice before due date](./images/onboarding-guides/pricing-phase-4-installments-details.png)
-
-#### Step 3: Accounting Mein Review, Send aur Export Karein
-- Har installment due date par Sitefotos:
-  - Client contract se **1 unsent invoice** banata hai (`due date` = installment date), aur
-  - Contractor contract se **1 bill** banata hai (status = **`Unbilled`**).
-- Example: Dec 1 ki **`$6,000` / `$4,200`** seasonal installment se **`$6,000`** ki invoice aur **`$4,200`** ka bill banta hai.
-- **No Notification Rule:** Sitefotos invoice/bill banne par email/alert **nahi** bhejta — installment dates par khud **`Accounting`** khol kar review, send ya export karein.
+#### Result (Nateeja)
+Unsent client invoices aur contractor bills **`Accounting`** mein tayyar milte hain, approved lines se priced, taake review ke baad send ya QuickBooks export kiya ja sake.
 
 ---
 
-### 2. How the System Actually Works (System Logic)
+### 3. Essential Billing Rules, Payment Settlement & Unbilled Status
 
-1. **Why a Single-Service `Service Type` Is Required (`QB / Oldest` Fallback Logic):**
-   - Generated invoice line par us **catalog service ka naam** print hota hai jis ke neeche fee bill hui hai.
-   - Agar fee wali `Service Type` mein Resource Catalog ke andar:
-     - **0 active services** hon → Fee bill **nahi** hoti aur contract row error deti hai (`"Installment needs attention. Open installment details for the reason."`).
-     - **2+ services** hon → System pehle **QuickBooks Online se mapped** service chunta hai, ya agar koi QBO-mapped na ho toh **sabse purani (oldest)** service chunta hai! *(Isliye purane contracts mein `Push Lots` par fee lagane se invoice par **`Plow Lots`** chhap jata tha!)*
-     - **Exact 1 active service** ho (e.g., `Seasonal Monthly Billing`) → Invoice line par hamesha clean, sahi fee name chhapta hai.
+| Rule / Feature | Kaise Kaam Karta Hai | Operational Impact |
+| :--- | :--- | :--- |
+| **`$0` Needs a `$0` Row** | Sitefotos sirf tab invoice/bill banata hai jab matching rate mile. Non-chargeable service ke liye contract par **`$0.00`** row add karein | Rate na ho toh invoice creation fail hoti hai (`I Can't Create an Invoice or Bill for a $0 Service`) |
+| **`Locked` Transitions Normally** | `Locked` sirf freeze karta hai; invoice/bill banne par status **`Invoiced` / `Billed`** *(final: **`Invoiced & Billed`**)* ho jata hai | Unlock karke dubara `Approved` karne ke liye alag role permission chahiye |
+| **Required Payment Terms & Per-Batch Rule** | Har invoice aur bill par payment term lazmi hai; alag terms wali lines **alag batches** mein process karein | Defaults set hone se har batch mein auto-fill milta hai |
+| **Fee-Covered & Duplicate Prevention** | Monthly/seasonal fee wali lines add nahi hotin (woh Phase 4 installment schedule par bill hoti hain); pehle se billed line dobara offer nahi hoti aur edit nahi ho sakti | Double charging aur double billing block rehti hai |
+| **Work Order vs. Contract Lines** | Ek hi site ki WO + contract lines ek saath select hon toh **ek invoice** par aati hain; alag invoices chahiye toh alag batches chalayein | Client formatting requirements aasaani se match hoti hain |
+| **Saving Changes Nothing & Locked Document Rows** | Sitefotos-created invoice/bill dobara save karne par quantities/totals nahi badalti; document par chadh chuki line document se hatane tak edit/reject nahi ho sakti | Audit consistency protected rehti hai |
+| **`$0.00 Charged with service #...`** | Jo line kisi doosri service ke package charge ka hissa ho, usay bills se bahar rakhein *(alag bill karne par `$0.00` bill banta hai)* | Contractor bills clean rehte hain |
+| **Totals & Margin %** | Invoice total = client prices sum; Bill total = contractor prices sum. E.g., `$6,795` invoice vs `$4,756.50` bill = **`$2,038.50 (30.00% Margin)`**. Manual doc par `$200 + 7% tax = $214`, `10% discount = $180` | Real-time profit margin tracking |
+| **Contractor Summary Email Rule** | Contractor summary email bhejne ya bill/pay-sheet email karne se **`Approved`** services ka status change nahi hota *(sirf unapproved `Logged`/`Pending` rows `Sent` banti hain)* — aur contractor approved rows par notes edit nahi kar sakta | Approval audit lock safe rehta hai |
+| **`Payment Settlement` (Optional)** | **`Accounting > Invoices/Bills > Actions > Payment Settlement`** se partial ya full payment Sitefotos mein record kar sakte hain *(2-way QuickBooks sync ON ho toh QB aur Sitefotos dono update hote hain; har payment step history mein rehti hai)* | QuickBooks ya Sitefotos dono synced reh sakte hain |
+| **`Unbilled` Financial Status** | Agar `$0` test bill ya ghalti se bane document par mazeed action nahi chahiye, toh **`Financial Status = Unbilled`** set karein | Yeh QuickBooks export list mein nahi jata |
 
-2. **Idempotent Installment Engine (Missed vs. Duplicate Protection):**
-   - Har installment sirf **ek hi dafa** invoice + bill generate karta hai (never billed twice). Agar kisi wajah se scheduled run miss ho jaye, toh missed installment agli billing run par ban jata hai — shart yeh hai ke date valid ho (not passed at row creation and `>= Jan 1, 2027`).
+![Bills list with the Payment Settlement button in the Actions column](./images/onboarding-guides/billing-phase3-payment-settlement.png)
 
-3. **Zero-Dollar Coverage Suppression (`$0.00` Rows):**
-   - Jab baaki site services `$0.00` rows par hoti hain, toh crew app mein report kar sakta hai aur records Service History mein `"Covered by the seasonal fee"` (`$0.00`) ke saath track hoti hain bina double billing ke.
+---
+
+### 4. How the System Actually Works (Approve -> Invoice/Bill Pipeline)
 
 ```mermaid
 flowchart TD
-    SET{"Automatic Fee Billing Toggle ON & Save?"} -->|"OFF"| MAN["Kuch auto create nahi hoga — Manual creation"]
-    SET -->|"ON"| CAT{"Fee Service Type has how many Catalog Services?"}
-    CAT -->|"0 Active Services"| ERR["Blocked: Installment needs attention!"]
-    CAT -->|"2+ Services"| AMB["Picks QBO-mapped OR Oldest Service (e.g. Plow Lots on invoice!)"]
-    CAT -->|"1 Dedicated Service (Recommended)"| DAT{"Installment Date Valid? (>= Jan 1, 2027 AND not past at creation)"}
-    DAT -->|"No (Past / Pre-2027)"| SKP["Not Auto-Created — Create Manually"]
-    DAT -->|"Yes"| GEN["On Generate Date (0+ days before Due Date)"]
-    GEN --> INV["Creates 1 Unsent Client Invoice (Due Date = Installment Date)"]
-    GEN --> BIL["Creates 1 Contractor Bill (Status: Unbilled)"]
-    INV --> CHK["Silent Creation (No Notification) — Review in Accounting"]
-    BIL --> CHK
+    SH["Service History: Filter Period & Sites (Logged Services)"] --> CHK{"Client & Contractor Rates Matched?"}
+    CHK -->|"Missing Rate"| ADD0["Add Rate or $0.00 Row on Pricing Contract"]
+    CHK -->|"Valid Rates"| APP["Actions > Approve services (or Locked)"]
+    ADD0 --> APP
+    APP --> INV["Actions > Add to invoice (By Company / By Site + Payment Terms)"]
+    APP --> BILL["Actions > Add to bill (By Contractor / By Site + Payment Terms)"]
+    INV --> DOCS["Accounting > Invoices & Bills (Created Unsent, Margin % Calculated)"]
+    BILL --> DOCS
+    DOCS --> ACT{"Next Accounting Action"}
+    ACT -->|"Send & Sync"| SEND["Export PDF / Send Email / Export To QB"]
+    ACT -->|"Record Payment"| PAY["Payment Settlement (Updates Sitefotos + 2-Way QB Sync)"]
+    ACT -->|"No QB Action Needed"| UNB["Set Financial Status: Unbilled"]
 ```
 
 ---
 
-### 3. Practical Tips & Troubleshooting (Kaam Ki Baatein)
-- **Dedicated Fee `Service Type` banayein:** **`Seasonal Monthly Billing`** (ya aisi hi ek single-service type) Resource Catalog mein banayein aur har site ki monthly/seasonal fee usi par shift karein; site ki doosri crew services ke liye `$0.00` rows add karein.
-- **First Installment Date se Pehle Row Banayein:** Agar contract row tab banayi jab pehli date guzar chuki thi, toh woh past installment auto create nahi hoga.
-- **Har Mahine ki 1st ko Accounting Check Karein:** Kyunki creation par notification nahi aati, calendar reminder rakh kar **`Accounting`** mein nayi unsent invoices check karke bhejein.
-- **Quick Troubleshooting:**
-  - *`"Installment needs attention..."`?* → **`Installments Details`** kholein; aksar service type mein active service missing hoti hai ya past installment date hoti hai.
-  - *Invoice par ghalt service naam aa raha hai?* → Fee wali `Service Type` mein 1 se zyada services hain; usko single-service type par shift karein.
-  - *Services par `$0.00 "Covered by the seasonal fee"` dikh raha hai?* → Yeh bilkul sahi hai — fee installment se bill hoti hai taake services dubara charge na hon.
-  - *Koi fee invoice nahi bani?* → Check karein: toggle ON hai, installment row creation par past nahi thi, aur date **`January 1, 2027`** ya uske baad ki hai.
-- **Next Guide:** [Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-5)
+### 5. Pro-Tips & Quick Troubleshooting
+- **Pro-Tips:**
+  - Approve karne se pehle **period aur site** filter lagayein taake har batch review karna aasaan ho.
+  - **`Accounting`** mein **`Not Sent`** aur **`Not Exported`** summary tiles se pending docs ek click mein pakrein.
+  - Delivery verify ya bounce check karne ke liye **`Reports > Email Delivery Report`** run karein *(aksar list ki aakhri report hoti hai)*.
+- **Troubleshooting:**
+  - *Line invoice par add nahi ho rahi / `"nothing to bill"`?* → Ya toh pehle hi billed/monthly fee covered hai, ya service ka rate missing hai *(agar free hai toh contract par `$0.00` row dalein)*.
+  - *Invoice/bill banane ke baad bhi status `Locked` hai?* → Page refresh karein; ab bhi `Locked` rahe toh site, date aur INV/BILL number ke saath support se rabta karein.
+  - *Email send nahi hui aur PDF error aaya?* → Automatic PDF create na hone par Sitefotos bina PDF email nahi bhejta — 1 minute wait karke dobara send karein; zyada attachments/recipients par limit error aaye toh chhote batches bhejein.
+  - *Invoice/bill delete nahi ho rahi?* → Ab error exact reason dikhata hai *(jaise attached payment)* — pehle woh dependency clear karke delete karein.
+- **Next Guide:** [Pricing, Invoicing and Billing, Phase 4: Automatic Fee Billing](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-4)
 
 ---
 
-## 25. Pricing, Invoicing and Billing, Phase 2: Estimates and Work Orders
-
+## 30. Pricing, Invoicing and Billing, Phase 2: Estimates and Work Orders
 - **Source:** [Pricing, Invoicing and Billing, Phase 2: Estimates and Work Orders](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-2)
 - **Last Updated:** December 19, 2026 *(Article updated December 11, 2026)*
 
@@ -2475,8 +3025,7 @@ flowchart TD
 
 ---
 
-## 26. Pricing, Invoicing and Billing, Phase 1: Pricing Contracts and How Services Are Priced
-
+## 31. Pricing, Invoicing and Billing, Phase 1: Pricing Contracts and How Services Are Priced
 - **Source:** [Pricing, Invoicing and Billing, Phase 1: Pricing Contracts and How Services Are Priced](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1)
 - **Last Updated:** December 19, 2026 *(Article updated December 18, 2026)*
 
@@ -2594,8 +3143,7 @@ flowchart TD
 
 ---
 
-## 27. Parent and Child Work Orders
-
+## 32. Parent and Child Work Orders
 - **Source:** [Parent and Child Work Orders](https://help.sitefotos.com/articles/parent-child-work-orders)
 - **Last Updated:** December 2026 *(Help article updated December 19, 2026)*
 
@@ -2693,8 +3241,7 @@ flowchart TD
 
 ---
 
-## 28. Employees: Give Several Employees a Website Login at Once
-
+## 33. Employees: Give Several Employees a Website Login at Once
 - **Source:** [Employees: Give Several Employees a Website Login at Once](https://help.sitefotos.com/articles/employees-bulk-assign-login-role)
 - **Last Updated:** December 19, 2026 *(Article updated December 18, 2026)*
 
@@ -2769,8 +3316,7 @@ flowchart TD
 
 ---
 
-## 29. Routes: Plan a Route with Drive Times
-
+## 34. Routes: Plan a Route with Drive Times
 - **Source:** [Routes: Plan a Route with Drive Times](https://help.sitefotos.com/articles/routes-drive-times)
 - **Last Updated:** December 19, 2026 *(Article updated December 18, 2026)*
 
@@ -2848,144 +3394,7 @@ flowchart TD
 
 ---
 
-## 30. Snow Command Center 2, Phase 1: Getting Ready
-
-- **Source:** [Snow Command Center 2, Phase 1: Getting Ready](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-1-getting-ready)
-- **Last Updated:** December 2026 *(Help article updated December 28, 2026)*
-
-### Quick Summary (Urdglish)
-Yeh vendor accounts ke liye **Snow Command Center 2 (SCC2)** training ka **Phase 1 of 4** hai *(client accounts ke liye alag guides hain: Snow Command Center 2 for Clients, Parts 1 and 2)*. Jab account mein **Snow Command Center 2** enable hota hai, toh left menu ke **`Snow Command Center 2`** se poora account desk khol sakta hai (`Overview`, `Weather`, `Sites`, `Escalations`, `Callouts`, `Communication`, `Reports`). Is guide mein samjhaya gaya hai ke ek storm **8 automated + manual stages** mein kaise chalta hai, Quick Reference se har kaam kahan milta hai, season se pehle har site par kya check karna hai, **`Storm settings`** (`Readiness requests`, `Forecast emails`, `Minimum snow for service`, `12h` pre-storm / `24h` post-storm) kaise kaam karti hain, aur offseason **Practice storm** se rehearsal kaise karein!
-
----
-
-### 1. Big Picture: How a Storm Runs on the Desk (8 Stages)
-
-| Stage / Timing | System (Desk) Khud Kya Karta Hai | Aap (Dispatcher) Kya Karte Hain | Desk Tab |
-|---|---|---|---|
-| **1. Up to 3 Days Ahead** | Forecast area dikhata hai aur un sites ke contractors ko forecast email karta hai. | Area padhein aur check karein kaunsi sites cover ho rahi hain. | `Weather` (`Coming Weather`) — Phase 3 |
-| **2. About 1 Day Before Snow** | Storm khud open karta hai aur **readiness request** bhejta hai. | Storm card kholein *(yaad: **`Send readiness request`** sirf tab dabayein jab storm aapne khud manually start kiya ho)*. | `Weather` (`Running`), `Callouts` — Phase 3 |
-| **3. Before Reply-By Time** | Reply-by time se **6 hours pehle** ek reminder bhejta hai. | Unanswered logon ko phone karein, **`Mark answered by phone`** lagayein, aur **`Bounced`** email fix karein. | `Callouts` — Phase 3 |
-| **4. While It Snows** | Snowfall update karta hai aur reported services ko har site se match karta hai. | **`Sites that require service now`** dekhein, **`Prioritize sites`** kholein aur **`Service Level Status`** check karein. | `Overview`, `Sites`, Map + `Radar` — Phase 2 |
-| **5. When Something Goes Wrong** | `"Not ready"` answer ya client request par **Escalation** khud uthata hai. | **`+ New escalation`** se khud escalation banayein, assign karein, contractor side likhein aur calls log karein. | `Escalations` — Phase 4 |
-| **6. At Each Shift Change** | Kuch khud nahi karta. | **`Daily briefing`** run karein aur PDF download ya email draft karein. | `Reports` — Phase 4 |
-| **7. After the Snow** | Agar baraf pari: radar par **12 dry hours** baad storm end hota hai aur har site ko snowfall estimate milne par close hota hai. Agar baraf na pari: **24 hours** baad end aur **24 hours** baad close (**72h max**). | **`End storm`** sirf tab dabayein jab card aapse decision maange. | `Weather` (`Running`) — Phase 3 |
-| **8. After the Close** | Closeout report exactly jaise bheja gaya waise save rakhta hai. | Report review karein aur **`Send to client contacts`** dabayein. | `Weather` (`Closed`), `Reports` — Phase 3 |
-
-![Snow Command Center 2 Desk showing Overview cards, Active Runs, and Site Details drawer](./images/onboarding-guides/scc2-phase1-desk-overview.png)
-
-#### Quick Reference (Kaun Sa Kaam Kahan Milta Hai)
-| Task | Where to Go | Guide |
-| :--- | :--- | :--- |
-| **Find or filter sites** | **Find a site** on the map aur map ke upar **Filters** | Phase 2 |
-| **Open one site's details** | Site marker click karein, ya **`Sites`** tab par uski row click karein | Phase 2 |
-| **Narrow the desk to one storm** | **`Weather`** tab → **`Running`** → storm card par **`Show on desk`** | Phase 3 |
-| **Write a callout** | Storm ka **Callout page** → **`Write a callout`** | Phase 3 |
-| **Close an escalation** | Escalation page: **`Client confirmed fixed`** ya **`Close with a reason`** | Phase 4 |
-| **Message contractor, client ya employee** | **`Communication`** tab, ya left menu mein **`Conversations`** | Phase 4 |
-| **Set billing hours around a storm** | Map ke upar **`Storm settings`** | Phase 1 *(below)* |
-| **Rehearse a storm** | **`Practice mode`** → **`Start practice storm`** | Phase 1 *(below)* |
-
----
-
-### 2. Step-by-Step Getting Ready Setup (3 Steps)
-
-#### Step 1: Har Snow Site Ka Setup Check Karein (`Sites` Page)
-Desk tabhi smoothly chalti hai jab har site par yeh **7 cheezein** set hon *(kami baad mein missing email ya `Unknown` ki shakal mein dikhti hai)*:
-1. **`Snow removal` trade + `Snow service level`:** Site storm mein tabhi join hoti hai jab forecast uske trigger tak pahunche.
-2. **Contractor + Named Contacts:** Forecast aur readiness emails site par **named contacts** ko jati hain *(agar koi contact named na ho toh contractor company ke max **50 active contacts** ko email jati hai; self-performed sites par jahan koi contractor nahi, wahan contractor emails nahi jatin)*.
-3. **Site Managers:** Contractor replies site ke **Managers** ko jati hain.
-4. **Client Contacts (ek client company se):** Client-side escalation emails aur storm reports site ke **Client contacts** ko jate hain.
-5. **Users With `Work Orders Add` Right:** Escalation se Work Order banana ya escalation close with reason sirf wahi user kar sakta hai jiske paas **Work Orders Add** permission ho.
-6. **Working Contact Emails:** Kharab email **`Bounced`** dikhata hai *(Phase 3)*.
-7. **Storm Settings:** Pre-storm clock aur post-storm buffer tay karte hain ke billing ke liye kaun si services storm mein count hongi *(Step 2)*.
-
-> **Bulk Shortcut:** Kai sites par ek saath Service Level, Managers ya Clients lagane ke liye **`Sites`** page par unhein select karke **`Bulk Actions`** use karein — warna single site par **Save** dabayein.
-
----
-
-#### Step 2: `Storm settings` Review Karein *(Account Owner Only)*
-**Storm settings** poore account par apply hoti hain aur **sirf Account Owner** inhein badal sakta hai. Yeh control karti hain ke forecast par contractors ko kya milega, kitni baraf ke baad site par service required show hogi, aur kaun si services storm par bill hongi.
-
-1. Map ke upar **`Storm settings`** (settings icon) par click karein:
-   - **`Readiness requests to contractors`:** **`Send automatically`** chunein *(forecast storm open hote hi aur nayi sites join hone par auto requests bhejta hai)* ya **`Manual only`** chunein *(jab tak aap `Callouts` tab par `Send readiness request` click na karein kuch nahi jaata)*.
-   - **`Forecast emails to contractors`:** Choose karein **`Send to every contractor in the forecast area`**, **`Only after a readiness request`**, ya **`Do not send`**.
-   - **`Minimum snow for service`:** **`0.1 to 0.5 in`** ke darmiyan set karein aur **`Save`** click karein. Is se kam snowfall par koi site **`Behind`** ya service-required show nahi hoti, aur trace (**`under 0.1 in`**) kabhi count nahi hota. *(Aapke clients ki apni screens change nahi hotin.)*
-2. **`Pre-storm clock and post-storm buffer`** section mein:
-   - **`Applies to`**: `All your clients` ya kisi ek specific client ko chunein.
-   - **`Pre-storm clock (hours)` (Default: `12`):** Storm start (ya site ke storm join hone) se itne ghante **pehle** ki services billing ke liye is storm mein count hongi.
-   - **`Post-storm buffer (hours)` (Default: `24`):** Storm end hone ke itne ghante **baad** tak ki services storm mein count hongi.
-   - Agar kuch change kiya ho toh **`Save`** click karein, phir **`Close`**.
-
-![Storm settings modal showing Applies to, Pre-storm clock 12.0h, and Post-storm buffer 24.0h](./images/onboarding-guides/scc2-phase1-storm-settings.jpg)
-
----
-
-#### Step 3: Practice Storm Se Rehearsal Karein *(Offseason Only)*
-> **Note:** Practice mode sirf **offseason** mein active hota hai!
-
-1. **`Start practice storm`** click karein — ek brown band dikhega: **`PRACTICE · EMAILS STAY INSIDE SITEFOTOS.`** (jis par `Start practice storm`, `Practice settings`, aur `Back to real work` hote hain) aur panel par **`PRACTICE`** watermark dikhega. Practice storm wahi 7 real tabs use karta hai.
-2. **3-Step Setup:** **3 se 60 sites** chunein (click, Shift+click, ya **`Select on map`**) → **Who gets contacted** select karein → Storm start karein.
-3. **`Practice settings`** mein tools milte hain:
-   - **`Past Practice`** (purane practice runs aur unki site counts) aur **`Practice walkthrough`** (8 stages: Pick sites → Review the forecast → Send a Callout → Check answers → Work escalations → Record conversations → Review services → Finish Practice).
-   - **`Age the storm` (`1h`, `6h`, ya `12h`):** Storm ko aage badhata hai *(date change nahi hoti; agle weather update par storm ka next stage dikhta hai)*.
-   - **`Real practice messages`:** Default par practice messages kahin bahar nahi jatin jab tak aap **`Switch real practice messages on`** click na karein *(window aaj bheje gaye messages ki count dikhati hai — **200/day max**)*.
-   - **`Clear all Practice work`:** Tamam practice sessions, callouts, conversations, aur escalations permanently delete kar deta hai.
-4. Kaam mukammal hone par **`Back to real work`** dabayein.
-
----
-
-### 3. How the System Actually Works (System Logic)
-
-1. **Named Site Contact -> 50-Contact Contractor Fallback -> Self-Performed Bypass:**
-   - Forecast aur Readiness emails ke liye system sabse pehle **site par named contractor contacts** dekhta hai. Agar site par specific contacts named na hon, toh system contractor company ke **up to 50 active contacts** ko email bhejta hai. Agar site par koi contractor assigned hi na ho (**self-performed**), toh koi contractor email nahi jati.
-
-2. **Dispatch Triggers vs. Billing Attribution Window:**
-   - **`Minimum snow for service`** (`0.1–0.5 in`; trace `< 0.1 in` ignored) vendor desk par decide karta hai ke site kab **`Behind`** ya service-required dikhegi (client screen unchanged rehti hai).
-   - **`Pre-storm clock`** (`12h` default) aur **`Post-storm buffer`** (`24h` default) **sirf billing attribution** control karte hain — yeh storm ke asli weather start/end timestamps ko bilkul change **nahi** karte! Account Owner isay all clients ya per-client set kar sakta hai.
-
-3. **Dry-Radar vs. No-Snow Auto-Close Timers:**
-   - **Snow Fell:** Radar par **12 dry hours** ke baad storm end hota hai, aur jab **har site ko snowfall estimate** mil jaye toh close hota hai.
-   - **No Snow Fell:** **24 hours** baad end aur uske **24 hours baad** close (**72 hours maximum**).
-
-4. **Escalation Action Gate (`Work Orders Add` Right) & Practice Isolation:**
-   - Escalation close with reason ya usse Work Order create karna sirf **`Work Orders Add`** permission wale approvers kar sakte hain.
-   - Practice mode messages tab tak Sitefotos ke andar isolated rehti hain jab tak **`Switch real practice messages on`** toggle ON na kiya jaye (`200/day` limit).
-
-```mermaid
-flowchart TD
-    PREP["Before Season: Sites Setup (Snow Trade + Service Level + Contractor/Contacts + Managers + Clients + Approvers)"] --> SET["Account Owner: Storm Settings (Readiness Auto/Manual + Forecast Emails + 0.1-0.5in Min Snow + 12h/24h Billing Window)"]
-    SET --> PRAC{"Offseason?"}
-    PRAC -->|"Yes"| PM["Start Practice Storm (3-60 Sites) -> Messages Isolated Inside Sitefotos (200/day if Real On)"]
-    PRAC -->|"Storm Season"| ST["Storm Lifecycle on Desk (8 Stages)"]
-    ST --> D3["Up to 3d Ahead: Coming Weather + Forecast Email to Named Site Contacts (or <= 50 Contractor Contacts)"]
-    D3 --> D1["~1d Before: Auto-Open Storm + Readiness Request (Manual Storm Needs Send Readiness Request)"]
-    D1 --> REM["6h Before Reply-By: 1 Reminder -> Fix Bounced / Mark Answered by Phone"]
-    REM --> LIVE["During Snow: Sites Requiring Service (>= Min Snow) + Prioritize Sites + Radar + Escalations"]
-    LIVE --> END{"Did It Snow?"}
-    END -->|"Yes"| ES["Ends After 12 Dry Radar Hours -> Closes When All Sites Have Snow Estimate"]
-    END -->|"No"| EN["Ends After 24h -> Closes 24h Later (72h Max)"]
-    ES --> CLS["Closeout Report Saved -> Press Send to Client Contacts"]
-    EN --> CLS
-```
-
----
-
-### 4. Practical Tips & Quick Troubleshooting
-- **Season se pehle Step 1 audit zaroor karein:** Zyadatar *"contractor ko email kyun nahi mili?"* sawalat site par missing contact ki wajah se aate hain.
-- **Dispatchers ke saath ek Practice Storm chalayein:** Pehle real storm se pehle Practice Walkthrough follow karein taake shift handoffs smooth rahein.
-- **Storm settings consistency:** Jab tak kisi contract mein alag shart na ho, **`Storm settings`** ko sab clients ke liye ek jaisa rakhein.
-- **Troubleshooting Quick Checks:**
-  - *SCC2 desk open nahi ho rahi?* → Account par abhi enable nahi hui — Sitefotos Support se contact karein.
-  - *Site kabhi storms mein join nahi hoti?* → Check karein ke site par **`Snow removal`** trade aur **`Snow service level`** assign hai.
-  - *Contractor ko readiness email nahi mili?* → Site par contractor aur named contacts verify karein, phir **`Callouts`** tab par **`Bounced`** check karein.
-  - *Storm settings edit nahi ho rahin?* → Yeh sirf **Account Owner** hi change kar sakta hai.
-  - *Practice callouts kisi ko bahar nahi gaye?* → Expected hai; practice messages tab tak Sitefotos ke andar rehti hain jab tak **`Switch real practice messages on`** ON na karein.
-- **Next Guide:** [Snow Command Center 2, Phase 2: Reading the Desk](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-2-reading-the-desk)
-
----
-
-## 31. Snow Command Center 2, Phase 4: Escalations, Communication and Reports
-
+## 35. Snow Command Center 2, Phase 4: Escalations, Communication and Reports
 - **Source:** [Snow Command Center 2, Phase 4: Escalations, Communication and Reports](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-4-escalations-communication-and-reports)
 - **Last Updated:** December 2026 *(Help article updated December 19, 2026)*
 
@@ -3107,143 +3516,7 @@ flowchart TD
 
 ---
 
-## 32. Snow Command Center 2, Phase 3: Running a Storm
-
-- **Source:** [Snow Command Center 2, Phase 3: Running a Storm](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-3-running-a-storm)
-- **Last Updated:** December 2026 *(Help article updated December 28, 2026)*
-
-### Quick Summary (Urdglish)
-Yeh **Snow Command Center 2 (SCC2)** training ka **Phase 3 of 4** hai, jo storm lifecycle chalane wale 2 main tabs cover karta hai:
-1. **`Weather` Tab** (`Running`, `Closed`, `Coming Weather`, `Suggested`): Yahan storms open, monitor aur close hoti hain, aur closeout reports milti hain *(yaad: **`Send to client contacts`** dabane tak koi closeout report client ko nahi jati!)*.
-2. **`Callouts` Tab**: Yahan aap contractors, clients aur employees se readiness confirmations track aur collect karte hain — is mein phone answers (`Mark all sites ready`), follow-up notices, aur storm call-off ke liye **`Cancel callouts` / `Send stand-down notice`** tools bhi shamil hain *(manual storms ya `Manual only` setting par **`Send readiness request`** khud dabana padta hai)*.
-
----
-
-### 1. Part A — `Weather` Tab (4 Sub-Tabs)
-
-#### 1. `Running` Sub-Tab (Live Storm Cards & Buttons)
-Live storm card par naam (area + dates, e.g., `Butte area · Nov 17–18`), time zone, started time, cities (`Carson City, Reno · 2 sites`), **`Snow so far (radar estimate)`**, **`Additional forecast snow`**, aur **`Readiness`** counts (`ready`, `not ready`, `unanswered`, `open escalations`) dikhte hain *(weather data stale ho toh dono snow figures `"not available"` dikhti hain)*.
-
-![Running storm card on the Weather tab showing radar estimate, forecast snow, readiness, and actions](./images/onboarding-guides/scc2-phase3-running-storm-card.png)
-
-- **Action Buttons on Card:**
-  - **`Show on desk`**: Poori desk ko isi storm par filter karke `Sites` tab kholta hai (`Show all` se filter hatta hai).
-  - **`Storm report (Excel)`** aur **`Reports`**: Excel workbook aur PDF versions deta hai.
-  - **`History`** aur **`Briefing`**: Kis ne storm kab aur kitni sites ke saath start ki + city-by-city snow aur NWS advisory breakdown *(Draft storyline ke liye complete forecast run chahiye)*.
-  - **`End storm` & `Dismiss`**: Yeh sirf tab dikhte hain jab card kahe `"The forecast and radar cannot decide whether this storm happened."` — baraf pari ho toh **`End storm`**, aur storm bilkul na aaya ho toh **`Dismiss`**.
-
-![Briefing view for a running storm showing forecast model, city snow so far, and NWS advisories](./images/onboarding-guides/scc2-phase3-storm-briefing.png)
-
-#### 2. `Closed` Storms & Closeout Reports
-- Closed storms **Month** ya **Year** ke hisaab se group hoti hain count ke saath (`"Closed out. Its report is kept as it was sent."`).
-- Card par **`Reports`** dabane se har closeout report version dikhta hai (e.g., `Version 2 · replaces version 1`) **`Download PDF`**, **`Send to client contacts`**, aur **`Details`** ke saath.
-- **Important Send Rule:** Jab tak koi **`Send to client contacts`** press na kare tab tak kuch email nahi hota; **ek baar send karne ke baad future revised versions unhi logon ko khud chale jaate hain!**
-- *`"no forecast area issued for this storm's sites"` kyun likha aata hai?* → Kyunki forecast area sirf tab banta hai jab kisi site par lagataar 2 forecast runs mein 24h snowfall >= `1 inch` ho — iska matlab "no snow" nahi hota!
-
-![Closed storms list grouped by month with closed storm cards](./images/onboarding-guides/scc2-phase3-closed-storms.png)
-
-![Closed storm report versions dialog showing Download PDF and Send to client contacts](./images/onboarding-guides/scc2-phase3-closeout-versions.png)
-
-#### 3. `Coming Weather` & `Suggested` Sub-Tabs
-- **`Coming Weather`**: Sites ko touch karne wale forecast areas cards par aate hain expected range, snow start time aur **`Start storm now`** button ke saath *(contractors ko forecast emails khud jati hain; koi area na ho toh `"No forecast area touches your sites right now."` likha aata hai)*. Storm tab auto-open hota hai jab **lagataar 2 forecast runs** snow start **24 hours ke andar** aur area mein **kam az kam 1 inch** forecast dikhayein *(dekhein [Why Hasn't My Storm Started?](https://help.sitefotos.com/articles/why-hasnt-my-storm-started))*.
-- **`Suggested`**: Storms ke bahar record hui baraf dhoondhta hai — `Dates` aur `At least (in)` set karke matching sites par **`Close out as a storm`** click kar sakte hain *(match na mile toh `"No snow is recorded at sites outside your storms for these dates."` dikhta hai)*.
-
----
-
-### 2. Part B — `Callouts` Tab (Readiness Queue, Phone Answers & Standing Down)
-
-Queue ke upar har running storm ki status line hoti hai:
-- **`"Readiness sent..."`**: Auto-opened storm par desk khud bhej chuki hai — dobara na bhejein, neeche queue work karein.
-- **`"No readiness request has gone out for this storm."`**: Yeh tab hota hai jab storm aapne **manually** start kiya ho (ya `Storm settings` **`Manual only`** par ho) — **`Send readiness request`** click karein.
-
-![Callouts tab showing running storm line and queue with Urgent chips and Mark answered by phone](./images/onboarding-guides/scc2-phase3-callouts-tab.png)
-
-1. **Work the Queue (`Callouts` Table):**
-   - Har contractor ki **ek row per storm** dikhti hai unke **phone number** ke saath (`Person`, `Company`, `Storm`, `Sites` e.g. `0 answered · 1 unanswered`, `Reply by`, `Delivery`, `Last response`).
-   - Chips: **`Urgent`** = snow within **6 hours**; **`Warning`** = snow within **12 hours**.
-   - Row Actions:
-     - **`Mark answered by phone`**: `Yes they can` ya `No they cannot` + kisse baat hui, unka role, kya kaha likhein. Fast shortcut ke liye **`Mark all sites ready`** ek saath saari sites ready set kar deta hai — **lekin jab tak aap `Record it` click nahi karte kuch save nahi hota!**
-     - **`Resend`** (unanswered logon ko) aur **`Conversation`** *(Phase 4 timeline)*.
-   - Contractors emailed link se **bina login** `Ready` ya `Not ready` (reason lazmi → escalation banti hai) jawab dete hain. Reply-by deadline se **6 hours pehle** 1 automatic reminder jata hai.
-
-2. **Cancel Callouts & Stand-Down Notices (Storm Call Off Karna):**
-   - Agar storm call off karna ho, toh **`Cancel callouts`** se storm ki **tamam active callouts** cancel karein, ya kisi ek batch ke liye **`Cancel this callout`** dabayein.
-   - **Cancel Effect:** Reminders foran ruk jate hain, aur jo contractors email link kholein unhein dikhta hai ke **callout cancel ho chuki hai**.
-   - Cancel ke baad **`Send stand-down notice`** click karke un sites ke liye pre-written stand-down notice bhejein.
-   - *(Rule: Follow-up emails hamesha **callout** ke andar se bheji jati hain, contractor ki table row se nahi!)*
-
-3. **Read a Callout (`Edit / new callout > Who has not answered`):**
-   - Storm line par **`Edit / new callout`** khol kar kisi callout par click karein toh **`Who has not answered`** list dikhti hai (`Silent` duration, phone/email, delivery status, aur sites).
-   - Yahin se **`Send a follow-up Callout`** use karein (purane silent logon ko dobara poochne ke liye), ya **`Write another callout`**.
-   - Agar `Delivery` **`Bounced`** dikhaye, toh email kabhi nahi pahunchi — contact ka email theek karein!
-
-![Who has not answered view showing Silent timers, Delivered state, and Send a follow-up Callout](./images/onboarding-guides/scc2-phase3-who-not-answered.png)
-
-4. **Write a Callout (`Edit / new callout > Write a callout`):**
-   - **Audience Choose Karein:**
-     - **`The contractors on these sites`**: `Ready` / `Not ready` (+ reason) jawab dete hain.
-     - **`The clients whose sites these are`**: `No change`, `Site closed`, ya `Special instructions` jawab dete hain.
-     - **`Your employees`**: Sites par assigned managers se shuru hote hain.
-   - **`Subject`** aur **`Message`** edit karein tokens ke saath: `{{recipient_name}}`, `{{company}}`, `{{vendor_name}}`, `{{storm_name}}`, `{{site_list}}`, `{{site_count}}`, `{{deadline}}`, `{{link}}`.
-   - **`Ask for a yes or no`** ON rakhein aur **`Reply by`** deadline set karein *(review screen par deadline lock/fix ho jati hai)*.
-   - **`Who gets this callout`**: `Every site on this storm` ya `Only sites forecast at or above 0.5"` (saath `Map selection` ya `Warning zones` se sites add karein; har recipient ko **sirf apni sites** dikhti hain) → **`Review recipients`** → Send! *(Missing forecast par warning aati hai: `"Sites with no data are unknown - never assume zero."`)*
-
-![Write a callout screen with audience radio options, merge variables, deadline, and site filter](./images/onboarding-guides/scc2-phase3-write-callout.png)
-
----
-
-### 3. How the System Actually Works (System Logic)
-
-1. **Two-Run Forecast Auto-Open Gate vs. Manual Storm Start:**
-   - Storm automatically tabhi open hota hai jab **lagataar 2 forecast runs** dono snow start ko **24 hours ke andar** aur area mein **>= 1 inch** snowfall dikhayein.
-   - Auto-open par (agar `Storm settings` `Send automatically` par hon) **readiness request** khud bhej di jati hai; **manually (`Start storm now`)** start karne par ya `Manual only` par system readiness khud **nahi** bhejta (`Send readiness request` dabana parta hai).
-   - Isi tarah agar radar/forecast conflict ho (`"The forecast and radar cannot decide whether this storm happened"`), toh manual **`End storm`** vs **`Dismiss`** decide karna hota hai.
-
-2. **Cancellation, Stand-Down & Commit Rules:**
-   - **`Mark answered by phone`** mein **`Mark all sites ready`** sirf form toggle hai — **`Record it`** dabane tak DB write nahi hota.
-   - **`Cancel callouts`** / **`Cancel this callout`** reminders rok kar live email links ko cancelled state dikhata hai, aur **`Send stand-down notice`** pre-written cancellation notice bhejta hai.
-
-3. **One-Shot Client Send Activation (`Closed` Closeout Reports):**
-   - System automatic closeout report generate karke **`Closed > Reports`** mein version save karta hai, lekin client ko auto-email **nahi** karta jab tak pehli dafa **`Send to client contacts`** click na ho. Uske baad koi revised `Version 2`, `3` aaye toh unhi selected client contacts ko automatically send hota hai.
-
-4. **Multi-Audience No-Login Link & Auto-Escalation Hook:**
-   - Callout recipients bina login ke apni unique **`{{link}}`** se jawab dete hain (har banda sirf apni sites dekhta hai). Contractor ke **`Not ready`** answer par reason mandatory hota hai aur system automatically ek **Escalation** raise kar deta hai.
-
-```mermaid
-flowchart TD
-    CW["Coming Weather: 2 Consecutive Runs Within 24h & >= 1 in?"] -->|"Yes (Auto-Open)"| RUN["Running Storm + Auto Readiness Request"]
-    CW -->|"Manual Click: Start storm now"| MAN["Running Storm (No Auto Callout -> Press Send readiness request)"]
-    MAN --> CAL["Callouts Tab (1 Row/Contractor/Storm, Urgent < 6h, Warning < 12h, Reminder -6h)"]
-    RUN --> CAL
-    CAL --> RSP{"Contractor Answer via Emailed Link or Phone"}
-    RSP -->|"Ready (or Mark all sites ready -> Record it)"| RDY["Site Marked Ready"]
-    RSP -->|"Not Ready (Reason Required)"| ESC["Auto-Raises Escalation!"]
-    CAL -->|"Call Off Storm"| CAN["Cancel callouts / Cancel this callout -> Send stand-down notice"]
-    CAL -->|"Bounced Delivery"| FIX["Fix Contact Email -> Follow-Up From Callout"]
-    RUN -->|"Ambiguous Forecast & Radar"| DEC{"Press End storm (Snowed) OR Dismiss (No Snow)"}
-    DEC -->|"End storm"| CLS["Closed Out -> Reports Tab"]
-    CLS -->|"First Manual Send"| SND["Send to client contacts -> Subsequent Revised Versions Auto-Send"]
-    SUG["Suggested Sub-Tab (Snow Outside Storms)"] -->|"Close out as a storm"| CLS
-```
-
----
-
-### 4. Practical Tips & Quick Troubleshooting
-- **Storm Open Hote Hi `Callouts` Check Karein:** Deadline se pehle silent contractors ko call karein aur phone answers foran **`Mark answered by phone`** par record karein; unanswered chase karne ke liye row ki bajaye **`Who has not answered > Send a follow-up Callout`** use karein.
-- **Closeout Report Review Pehle Karein:** Pehli dafa **`Send to client contacts`** dabane se pehle report ko dhyan se review karein, kyunki uske baad revised versions unhi contacts ko auto-send honge.
-- **Troubleshooting Quick Checks:**
-  - *Storm open hua lekin readiness nahi gayi?* → Storm manually start hua tha ya **`Storm settings`** **`Manual only`** par hai — **`Callouts`** tab par **`Send readiness request`** dabayein.
-  - *Contractor ko email nahi mili?* → `Delivery` column mein **`Bounced`** aur site contacts check karein.
-  - *Forecast baraf dikha raha hai lekin storm open nahi hua?* → Lagataar 2 forecast runs within 24h chahiye; **`Coming Weather`** card dekhein ya khud start karein (ya [Why Hasn't My Storm Started?](https://help.sitefotos.com/articles/why-hasnt-my-storm-started) parhein).
-  - *Storm card par **`End storm`** aur **`Dismiss`** dikh rahe hain?* → Forecast aur radar faisla nahi kar pa rahe; baraf pari ho toh **`End storm`** dabayein.
-  - *`Snow so far` `"not available"` dikha raha hai?* → Weather data stale hai — agle update ke baad check karein.
-  - *Baraf giri lekin koi storm open nahi hua?* → **`Weather > Suggested`** par `Dates` + `At least (in)` laga kar **`Close out as a storm`** use karein.
-- **Next Guide:** [Snow Command Center 2, Phase 4: Escalations, Communication and Reports](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-4-escalations-communication-and-reports)
-
----
-
-## 33. Snow Command Center 2, Phase 2: Reading the Desk
-
+## 36. Snow Command Center 2, Phase 2: Reading the Desk
 - **Source:** [Snow Command Center 2, Phase 2: Reading the Desk](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-2-reading-the-desk)
 - **Last Updated:** December 2026 *(Help article updated December 19, 2026)*
 
@@ -3376,8 +3649,7 @@ flowchart TD
 
 ---
 
-## 34. Employees: Resend Login Emails to Several Users at Once
-
+## 37. Employees: Resend Login Emails to Several Users at Once
 - **Source:** [Employees: Resend Login Emails to Several Users at Once](https://help.sitefotos.com/articles/new-release-resend-login-emails)
 - **Last Updated:** December 19, 2026 *(Article updated December 18, 2026)*
 
@@ -3447,8 +3719,7 @@ flowchart TD
 
 ---
 
-## 35. Limit Which Sites an Employee Can See (Mobile App and Website)
-
+## 38. Limit Which Sites an Employee Can See (Mobile App and Website)
 - **Source:** [Limit Which Sites an Employee Can See (Mobile App and Website)](https://help.sitefotos.com/articles/limit-employee-site-access)
 - **Last Updated:** December 19, 2026 *(Article updated November 2026)*
 
@@ -3530,8 +3801,7 @@ flowchart TD
 
 ---
 
-## 36. Form Builder: Minimum Photos, Inspection Field and Gallery Uploads
-
+## 39. Form Builder: Minimum Photos, Inspection Field and Gallery Uploads
 **Source:** [Form Builder: Minimum Photos, Inspection Field and Gallery Uploads](https://help.sitefotos.com/articles/form-builder-minimum-photos-inspection-field-and-gallery-uploads)  
 **Category:** Onboarding Guides | **Last Updated:** December 19, 2026
 
@@ -3615,8 +3885,7 @@ flowchart TD
 
 ---
 
-## 37. Site Observations: Review and Act on Field Issues
-
+## 40. Site Observations: Review and Act on Field Issues
 **Source:** [Site Observations: Review and Act on Field Issues](https://help.sitefotos.com/articles/site-observations)  
 **Category:** Onboarding Guides | **Last Updated:** December 19, 2026
 
@@ -3704,8 +3973,7 @@ flowchart TD
 
 ---
 
-## 38. Contractors & Compliance
-
+## 41. Contractors & Compliance
 **Source:** [Contractors & Compliance](https://help.sitefotos.com/articles/contractors-compliance)  
 **Category:** Onboarding Guides | **Last Updated:** December 19, 2026
 
@@ -3795,8 +4063,7 @@ flowchart TD
 
 ---
 
-## 39. Working with Tables: Summary Tiles, Filters and Saved Views
-
+## 42. Working with Tables: Summary Tiles, Filters and Saved Views
 **Source:** [Working with Tables: Summary Tiles, Filters and Saved Views](https://help.sitefotos.com/articles/working-with-tables)  
 **Category:** Onboarding Guides | **Last Updated:** December 13, 2026
 
@@ -3892,8 +4159,7 @@ flowchart TD
 
 ---
 
-## 40. Sites: Map View and Site Preview
-
+## 43. Sites: Map View and Site Preview
 **Source:** [Sites: Map View and Site Preview](https://help.sitefotos.com/articles/sites-map-view)  
 **Category:** Onboarding Guides | **Last Updated:** December 13, 2026
 
@@ -3975,8 +4241,7 @@ flowchart TD
 
 ---
 
-## 41. Payment Terms: Set Defaults and Know Which Terms Apply
-
+## 44. Payment Terms: Set Defaults and Know Which Terms Apply
 **Source:** [Payment Terms: Set Defaults and Know Which Terms Apply](https://help.sitefotos.com/articles/payment-terms)  
 **Category:** Onboarding Guides | **Last Updated:** December 12, 2026
 
@@ -4073,122 +4338,7 @@ flowchart TD
 
 ---
 
-## 42. QuickBooks and Sitefotos Sync
-
-**Source:** [QuickBooks and Sitefotos Sync](https://help.sitefotos.com/articles/quickbooks-and-sitefotos-sync)  
-**Category:** Onboarding Guides | **Last Updated:** December 28, 2026 *(Original guide date: December 11, 2026)*
-
-### 1. Quick Summary (Asaan Lafzon Mein)
-Sitefotos ko **QuickBooks Online (QBO)** se connect karne par aap ki **services**, **clients**, aur **contractors** QuickBooks records ke saath sync rehte hain, aur aap ke **invoices** aur **bills** sahi customer/vendor, line descriptions, invoice numbering, aur payment terms ke saath seedha QuickBooks mein export hote hain.
-
-| Library / Record | Linking Method | Extra Required Step |
-| :--- | :--- | :--- |
-| **Services (`Resource Catalog`)** | QuickBooks Import Wizard | Har item ka **`Trade`** aur **`Service Type`** verify/set karein |
-| **Clients** | QuickBooks Import Wizard | **`Default Payment Terms`** check karein |
-| **Contractors** | QuickBooks Import Wizard | Agar mobile app use karte hain toh un ka Sitefotos account link karein |
-| **Sites** | Manually (by hand), ek site ek waqt mein | Har site par **`Quickbooks Customer`** select kar ke save karein |
-
-> **Prerequisites:**
-> - Jis company ko connect karna hai us ka **QuickBooks Online login** hona chahiye.
-> - **`API Integrations`** aur **`Account Settings`** ka access hona chahiye.
-
----
-
-### 2. Step-by-Step Guide (Urdglish)
-
-#### Step 1: QuickBooks Connect Karna
-1. Left menu mein **`API Integrations`** kholein.
-2. **`Sales & Workorder Systems`** ke neeche **`QuickBooks`** card par **`Connect`** click karein.
-3. QuickBooks Online mein sign in kar ke company choose karein.
-4. Sitefotos par wapas aa kar verify karein ke card **`Connected`** show kar raha hai *(agar connection drop ho toh **`Reconnect`** dabayein)*.
-
-![QuickBooks card in API Integrations under Sales and Workorder Systems showing Connected status and Reconnect button](./images/onboarding-guides/quickbooks-api-connected.jpg)
-
-#### Step 2: Services, Clients Aur Contractors Import Karna
-1. **`Resources > Resource Catalog`**, **`CRM > Clients`**, ya **`CRM > Contractors`** open karein aur toolbar par **`QuickBooks`** button click karein.
-2. Pehli baar wizard list khali hogi — **`Sync From QuickBooks`** click karein taake QBO se records load hon.
-3. Har row par status dikhta hai: **`New`** (Sitefotos mein abhi nahi hai) ya **`Updated`** (pehle import ho chuka tha aur QBO mein change hua hai).
-4. Zaroori rows select karein (ek ek ya sab) aur **`Import Selected`** dabayein. *(Note: Wizard khud update nahi hota — jab bhi QBO mein naya data dalna ho toh dubara **`Sync From QuickBooks`** click karein.)*
-
-![Resource Catalog toolbar featuring the QuickBooks import button](./images/onboarding-guides/quickbooks-catalog-button.jpg)
-
-![QuickBooks Services Integration wizard showing Sync From QuickBooks, New and Updated statuses, and Import Selected button](./images/onboarding-guides/quickbooks-import-wizard.jpg)
-
-##### Import Ke Baad Teeno Libraries Ka Setup:
-- **Services:** Sitefotos service ko **`Service Type`** ke zariye price karta hai *(crew form par item tap karti hai -> item Service Type se jurta hai -> site pricing contract mein us Service Type ka rate lagta hai)*. Imported service jab tak **`Resource Catalog`** mein sahi **`Trade`** aur **`Service Type`** na rakhe, pricing contract us par price nahi uthayega — har imported item check/edit karein *(dekhein [Pricing, Invoicing and Billing, Phase 1](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1))*.
-  - **QuickBooks Item per Service (`No QuickBooks item` tile):** Resource Catalog mein har service ka **ek QuickBooks item** hota hai jo invoices, bills, imports aur exports sab use karte hain. Unlinked services dhoondhne ke liye **`No QuickBooks item`** tile use karein *(dekhein Onboarding Guides `#48` — **Resource Catalog: Choose the QuickBooks Item for Each Service**)*.
-- **Clients:** Record par **`API Integrations > Quickbooks Customer`** auto-link hota hai aur **`Default Payment Terms`** import hoti hain (baad mein QBO mein terms badlein toh import wizard mein update dikhta hai jahan aap apply karna choose kar sakte hain).
-- **Contractors:** Record par **`API Integrations > Quickbooks Vendor`** auto-link hota hai taake bills sahi vendor ko jayein. Agar contractor Sitefotos mobile app bhi use karega toh **`Sitefotos Account`** section mein un ki Contractor ID se link karein ya account create karein *(dekhein [How to Link an Existing Contractor Account](https://help.sitefotos.com/articles/how-to-link-an-existing-contractor-account))*.
-
-#### Step 3: Har Site Ko QuickBooks Customer Se Link Karna
-Kyunke Sitefotos mein sab kuch site ke hisaab se organize hota hai, har site par us ka QuickBooks customer manually link karna hota hai:
-1. **`Sites`** mein ja kar site open karein.
-2. Neeche **`API Integrations`** section par scroll karein.
-3. **`Quickbooks Customer`** dropdown se QuickBooks customer choose karein aur **`Save`** click karein.
-
-![Site API Integrations section with Quickbooks Customer selector](./images/onboarding-guides/quickbooks-site-customer.jpg)
-
-#### Step 4: Configure Karna Ke Sitefotos QuickBooks Ko Kya Bhejega
-Top-right avatar -> **`Settings > Accounting Settings`** open karein. QuickBooks area mein **4 tabs** hote hain (header mein connected company name aur `Fields last read` time show hota hai):
-
-1. **`Invoice fields` & `Bill fields` (Field Linking):**
-   - Har field ke liye 3 options mein se ek chunein: **`SiteFotos field`** (Sitefotos value bhejo), **`QuickBooks fills`** (QBO khud fill kare), ya **`Off`** (mat bhejo).
-   - Jab tak **`Save field links`** click nahi hota tab tak standard QB export chalta rehta hai. Naye QBO fields parhne ke liye **`Refresh from QuickBooks`** dabayein. Apne Sitefotos invoice numbers bhejne ke liye pehle QuickBooks mein **custom transaction numbers** ON karein.
-
-![Field Linking on the Invoice fields tab showing SiteFotos field, QuickBooks fills, Off selectors and Save field links](./images/onboarding-guides/quickbooks-invoice-field-linking.jpg)
-
-2. **`QuickBooks Settings` (Line Descriptions & Export Toggles):**
-   - **`Invoice Descriptions` & `Bill Descriptions`:** Click kar ke fields add karein aur drag kar ke order set karein: `Date/Time`, `Site Name`, `Description`, `Service ID`, `Event`, `Lo(in) - Hi(in)`, `Internal Work Order`, `External Work Order`, `Check-in`, aur `Check-out` — saath **`Live Preview`** dikhta hai.
-   - **`Invoice Export Settings` & `Bill Export Settings`:** Choose karein `Export Payment Terms`, `Sync SiteFotos to QuickBooks`, `Sync QuickBooks to SiteFotos`, `Sync Tax and Price from QuickBooks`, aur `Export SiteFotos invoice number` (ya bill number).
-   - **`Save QuickBooks Settings`** dabayein — descriptions aur export settings ek saath save ho kar har export par apply hote hain.
-
-![QuickBooks Settings tab showing Invoice Descriptions, Bill Descriptions field chips, and Save QuickBooks Settings](./images/onboarding-guides/quickbooks-settings-tab.jpg)
-
-3. **`Payment Terms`:** QuickBooks se aayi terms list hoti hain aur default invoice/bill terms set hoti hain *(dekhein [Payment Terms: Set Defaults and Know Which Terms Apply](https://help.sitefotos.com/articles/payment-terms))*.
-
-#### Step 5: Invoices Aur Bills Export Karna
-1. **`Service History`** mein approved services se invoices aur bills create karein.
-2. **`Accounting > Invoices`** (ya **`Bills`**) mein document open kar ke **`Export To QB`** click karein, aur list mein export status column check karein. *(Emailed PDFs Sitefotos preview se match karti hain.)*
-3. **Important Email Rule:** Sitefotos se invoice ko QuickBooks mein **`Export To QB`** karne par **client ko kabhi auto-email nahi jati** — jab aap ready hon toh invoice **QuickBooks ke andar se** send karein.
-
----
-
-### 3. System Actually Kaise Kaam Karta Hai (Under the Hood)
-
-| Mechanism / Rule | System Behavior |
-| :--- | :--- |
-| **Manual Pull Wizard (`Sync From QuickBooks`)** | Import wizard background auto-import nahi karta; jab tak user **`Sync From QuickBooks`** click na kare tab tak `New`/`Updated` records pull nahi hote — is se account data user control mein rehta hai. |
-| **Pricing Resolution Bridge (`Item` -> `Service Type`)** | QB se aaya service item sirf naam lata hai; crew app mein item tap karta hai -> item apni **`Service Type`** se jorta hai -> site pricing contract mein us **`Service Type`** ka rate lagta hai. Is liye imported services par **`Trade`** aur **`Service Type`** set karna mandatory hai. |
-| **Site-Level Customer Anchor** | Client record QB Customer se linked hone ke bawajood har **Site** par bhi **`Quickbooks Customer`** link hona zaroori hai — bina us ke site-level invoice export fail/wrong customer par ja sakti hai. |
-| **Staged Field Linking Activation** | **`Invoice fields` / `Bill fields`** mein changes turant live nahi hote; jab tak **`Save field links`** nahi dabta tab tak system standard QuickBooks export profile use karta hai. |
-| **Unified Export Settings Commit** | **`Invoice/Bill Descriptions`** aur **`Invoice/Bill Export Settings`** dono ek saath **`Save QuickBooks Settings`** par commit ho kar har future **`Export To QB`** action par enforce hote hain. |
-
-```mermaid
-flowchart TD
-    A["API Integrations -> Connect QuickBooks Online"] --> B["Sync From QuickBooks in Resource Catalog, Clients & Contractors"]
-    B --> C["Catalog Items: Verify Trade & Service Type for Pricing Contracts"]
-    B --> D["Clients / Contractors: Verify Payment Terms & QB Customer/Vendor Link"]
-    D --> E["Sites: Manually Set Quickbooks Customer & Save"]
-    E --> F["Accounting Settings: Save Field Links, QuickBooks Settings & Payment Terms"]
-    F --> G["Service History Approved -> Create Invoice/Bill -> Export To QB"]
-    C --> G
-```
-
----
-
-### 4. Practical Tips & Quick Troubleshooting
-- **Pro-Tip (Order of Operations):** Pricing contracts banane se *pehle* QuickBooks se sync & import karein taake contracts seedha QBO-linked services use karein; har nayi site banate waqt **`Quickbooks Customer`** zaroor link karein; aur pehle export se pehle **`Invoice fields` / `Bill fields`** review kar ke **`Save field links`** dabayein.
-- **Import wizard khali hai / naya QB record nahi dikh raha?** **`Sync From QuickBooks`** click karein — wizard auto-refresh nahi hota.
-- **Imported service par price $0 / missing aa raha hai?** **`Resource Catalog`** mein us item ka **`Trade`** aur **`Service Type`** check karein, aur verify karein ke site ke pricing contract mein us **`Service Type`** ki row mojood hai.
-- **Export galat customer par chala gaya?** Site record aur Client record dono ke **`API Integrations > Quickbooks Customer`** check karein.
-- **Mere Sitefotos invoice numbers QuickBooks mein use nahi ho rahe?** Pehle QuickBooks mein **custom transaction numbers** ON karein, phir Sitefotos **`QuickBooks Settings`** mein **`Export SiteFotos invoice number`** enable karein.
-- **Exports ruk gaye / fail ho rahe hain?** **`API Integrations`** mein ja kar QuickBooks card par **`Reconnect`** click karein.
-- **Maine invoice sirf export ki thi lekin client ko email mil gayi?** Sitefotos export karte waqt client ko email **nahi** bhejta. Apni **QuickBooks settings** check karein aur tasalli karein ke QuickBooks khud customers ko auto-send par set na ho — agar wahan bhi off ho toh **Support** se contact karein.
-
----
-
-## 43. Summary Tiles in Accounting and Time Tracking
-
+## 45. Summary Tiles in Accounting and Time Tracking
 **Source:** [Summary Tiles in Accounting and Time Tracking](https://help.sitefotos.com/articles/summary-tiles-in-accounting-and-time-tracking)  
 **Category:** Onboarding Guides | **Last Updated:** December 4, 2026
 
@@ -4286,8 +4436,7 @@ flowchart TD
 
 ---
 
-## 44. Photo Sources and Web Form Uploads
-
+## 46. Photo Sources and Web Form Uploads
 **Source:** [Photo Sources and Web Form Uploads](https://help.sitefotos.com/articles/photo-sources-and-web-form-uploads)  
 **Category:** Onboarding Guides | **Last Updated:** December 4, 2026
 
@@ -4384,8 +4533,7 @@ flowchart TD
 
 ---
 
-## 45. New User Onboarding Guide
-
+## 47. New User Onboarding Guide
 **Source:** [New User Onboarding Guide](https://help.sitefotos.com/articles/onboarding-guide) *(Watch Video: [YouTube Walkthrough](https://www.youtube.com/watch?v=NMZ5VGk3cJg))*  
 **Category:** Onboarding Guides | **Last Updated:** August 16, 2026
 
@@ -4472,8 +4620,7 @@ flowchart TD
 
 ---
 
-## 46. Photos: How to Manage Your Dashboard
-
+## 48. Photos: How to Manage Your Dashboard
 **Source:** [Photos: How to Manage Your Dashboard](https://help.sitefotos.com/articles/photos-management)  
 **Category:** Onboarding Guides | **Last Updated:** August 16, 2026
 
@@ -4560,8 +4707,7 @@ flowchart TD
 
 ---
 
-## 47. Site Leads: How are They Different from Sites?
-
+## 49. Site Leads: How are They Different from Sites?
 **Source:** [Site Leads: How are They Different from Sites?](https://help.sitefotos.com/articles/site-leads-how-are-they-different-from-sites)  
 **Category:** Onboarding Guides | **Last Updated:** August 16, 2026
 
@@ -4627,88 +4773,3 @@ flowchart TD
 - **Pro-Tip (Prospect Stage Par Hi Geofence Lagayein):** Lead banate waqt hi address search kar ke geofence set kar lein — deal won hone par wahi coordinates aur data seedha active Site par carry over ho jate hain.
 - **Activities Log Rakhna Mat Bhoolein:** Har prospect call/email **`CRM → Activities`** mein log karein taake team members bina pooche pipeline history samajh sakein.
 - **Confusion Door Karein (`CRM` vs Main List):** Active billing/servicing wali properties **`Sites`** mein hoti hain; jin properties se abhi deal finalize nahi hui woh **`CRM > Site Leads`** mein rehti hain taake crews ke mobile app ya routes mein ghalti se na aa jayein.
-
----
-
-## 48. Resource Catalog: Choose the QuickBooks Item for Each Service
-
-**Source:** [Resource Catalog: Choose the QuickBooks Item for Each Service](https://help.sitefotos.com/categories/onboarding)  
-**Category:** Onboarding Guides | **Last Updated:** December 28, 2026
-
-### 1. Quick Summary (Asaan Lafzon Mein)
-Ab aapke **`Resource Catalog`** ki har **service** (`Service Type`) ka apna **ek QuickBooks item** hota hai. Jab bhi us service se jura koi catalog item **save**, **import**, **invoice**, **bill**, ya **QuickBooks mein export** hota hai, Sitefotos wahi mapped QuickBooks item use karta hai. Is guide mein aap seekhenge ke **unlinked services (`No QuickBooks item` tile)** kaise dhoondhte hain, aur kisi ek catalog item ya kayi items par ek saath QuickBooks item kaise set karte hain.
-
-> **Sabse Zaroori Rule (Service-Level Ownership):**  
-> **QuickBooks item poori `service` par set hota hai, sirf ek catalog item par nahi!** Iska matlab agar aap ek catalog item par QuickBooks item change karte hain, toh **us same service ke saare catalog items par automatically change apply ho jata hai**. *(Agar 2 catalog items ko alag-alag QuickBooks items chahiye hon, toh unhein alag services par rakhna hoga.)*
-
----
-
-### 2. Step-by-Step Guide (Urdglish)
-
-#### Before You Start (Shuru Karne Se Pehle)
-- Aapka Sitefotos account **QuickBooks** se connected ho, aur jo items aap link karna chahte hain woh **pehle se QuickBooks mein maujood** hon *(setup ke liye [QuickBooks and Sitefotos Sync](https://help.sitefotos.com/articles/quickbooks-and-sitefotos-sync) dekhein)*.
-- Aapke login ke paas **`Resource Catalog`** edit karne ki permission ho.
-- Aapko pehle se pata ho ke kaun si service kis QuickBooks item par post honi chahiye *(maslan salting services ke liye `"Salt"` item)*.
-
----
-
-#### Part A: Baghair QuickBooks Item Wali Services Dhoondhna
-1. **`Resources > Resource Catalog`** par jayein.
-2. Page ke top par mojood summary tiles mein **`No QuickBooks item`** tile par click karein *(maslan count `98` dikhega)*.
-3. Ab list filter ho kar **sirf woh catalog items** dikhayegi jin ki service par abhi koi valid QuickBooks item set nahi hai.
-4. Filter clear karke poori list wapas dekhne ke liye **`Show all`** click karein.
-
----
-
-#### Part B: Kisi Ek Catalog Item Par QuickBooks Item Set Karna
-1. Matlooba catalog item ki row par **edit (pencil) icon** click karein.
-2. **`Edit Item`** window khulne par **`QuickBooks Item`** dropdown open karein aur sahi QuickBooks item chunein.  
-   *(Field ke bilkul niche warning note dikhega: **`Applies to every catalog item on this service`** — yaad dilane ke liye ke yeh poori service par apply hoga.)*
-3. **`Save Item`** par click karein.
-
----
-
-#### Part C: Kayi Catalog Items Par Ek Saath Bulk QuickBooks Item Set Karna
-1. **`Resource Catalog`** list mein un tamam rows ke checkboxes tick karein jinhein update karna hai *(list mein `Item ID`, `Category`, `Trade`, `Service Type`, aur `Item Name` columns dikhte hain)*.
-2. Page ke top-right par **three dots (`...`) menu** kholein aur **`QuickBooks item (n)`** choose karein *(jahan `n` aapki ticked rows ki taadad hai — toolbar par bhi **`QuickBooks item`** action milta hai)*.
-3. **`QuickBooks item`** window mein sahi **`QuickBooks Item`** select karein. Window khud batayegi ke is change se kitne **selected items** aur kitni **services** update hongi.
-4. **`Set QuickBooks Item`** par click karein.
-
-#### Result (Nateeja)
-- In catalog items ki services ab aapke chune hue QuickBooks item par post hongi.
-- Ab se banne wali nayi **invoices**, **bills**, aur har **QuickBooks export** yahi mapped item use karegi.
-- Jaise-jaise aap har service fix karte jayenge, top par **`No QuickBooks item`** tile ka count kam hota jayega.
-
----
-
-### 3. System Actually Kaise Kaam Karta Hai (Mapping, Warnings & Import Rules)
-
-| System Mechanism | Kaise Kaam Karta Hai | Practical Asar |
-| :--- | :--- | :--- |
-| **Service-Level QuickBooks Link** | QuickBooks Item catalog item ke bajaye uski **`Service`** par store hota hai | Ek service ke under jitne bhi items hon sab ek hi QB item share karte hain; **Single** ya **Bulk** edit sab par apply hota hai |
-| **Pre-Change Impact Warnings** | Sitefotos confirm karne se pehle warning dikhata hai agar change dusre catalog items ko affect kare ya **1 QB item kayi services** par lag raha ho | Confirm karne se pehle warning zaroor parhein taake unintentional bulk overwrite na ho |
-| **Strict Import Matching** | **`Import`** ab mojooda services ko **khud rename nahi karta** aur multiple matching services ke darmiyan **tukka (guess) nahi lagata** | Agar Excel/CSV import row 1 se zyada services se match kare toh import ruk jata hai — row theek karke dubara import karein *(dekhein [Resource Catalog: How to Import Data](https://help.sitefotos.com/articles/resource-catalog-how-to-import-data))* |
-| **Actionable Export Errors** | Agar QuickBooks export fail ho toh ab exact missing cheez batata hai (**QuickBooks item**, **customer**, ya **vendor**) | Guessing khatam — seedha missing mapping fix karke dubara export karein |
-
-```mermaid
-flowchart TD
-    A["Open Resources > Resource Catalog"] --> B["Click 'No QuickBooks item' Summary Tile (Filters Unmapped Services)"]
-    B --> C{"Update One or Many?"}
-    C -->|"Single Row"| D["Click Pencil (Edit Item) -> Pick QuickBooks Item -> Save Item"]
-    C -->|"Multiple Rows"| E["Tick Rows -> Menu (...) QuickBooks item (n) -> Pick Item -> Set QuickBooks Item"]
-    D --> F{"Affects Other Items or Duplicate QB Mapping?"}
-    E --> F
-    F -->|"Yes"| G["Review Warning Message & Confirm"]
-    F -->|"No"| H["Mapping Saved on the Service (Updates All Catalog Items on That Service)"]
-    G --> H
-    H --> I["'No QuickBooks item' Tile Count Drops -> Future Invoices, Bills & QB Exports Use Chosen Item"]
-```
-
----
-
-### 4. Pro-Tips & Quick Troubleshooting
-- **Season Ki Pehli Invoice Run Se Pehle Check Karein:** Season ki first invoice run se pehle **`No QuickBooks item`** tile zero kar lein, taake kisi ek unlinked service ki wajah se poora QuickBooks export block na ho.
-- **Warnings Dhyan Se Parhein:** Jab Sitefotos warning de ke change baaki catalog items ko affect karega ya ek hi QuickBooks item multiple services par lag raha hai, toh **`Set QuickBooks Item` / `Save`** dabane se pehle verify zaroor karein.
-- **Troubleshooting — `Export to QuickBooks failed`:** Error message parhein — ab yeh exact batata hai ke **QuickBooks item**, **customer**, ya **vendor** mein se kya missing hai. Ya toh upar wale steps se service par QuickBooks item set karein, ya client/contractor/site ko QuickBooks customer/vendor se link karein, phir dubara export karein *(mazid dekhein [Resource Catalog: Creating and Managing Items](https://help.sitefotos.com/articles/resource-catalog-creating-and-managing-items))*.
-- **Troubleshooting — Required Item Dropdown Mein Nazar Nahi Aa Raha:** Pehle woh item **QuickBooks** mein banayein, phir **`Resource Catalog`** dubara khol kar dropdown se select karein.
-- **Troubleshooting — "Maine Ek Item Badla Aur Baaki Bhi Badal Gaye":** Yeh expected behavior hai kyunke QuickBooks item **service par set hota hai**. Agar 2 catalog items ko alag QuickBooks items par bhejna zaroori hai, toh dono ko **alag services** par rakhein.

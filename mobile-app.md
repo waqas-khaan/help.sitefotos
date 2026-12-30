@@ -4,18 +4,79 @@
 > **Guide Language:** Urdglish (Roman Urdu + English)
 
 ## Items Index
-1. [Mobile App FAQ](#1-mobile-app-faq)
-2. [Clearing Out of a Form or Site You Are Checked Into](#2-clearing-out-of-a-form-or-site-you-are-checked-into)
-3. [Field Users Can't Create a New Site from the Mobile App](#3-field-users-cant-create-new-site-from-the-mobile-app)
-4. [Camera Not Working in the Mobile App](#4-camera-not-working-in-the-mobile-app)
-5. [Checking in, Completing forms, and Adding Photos On Site](#5-checking-in-completing-forms-and-adding-photos-on-site)
-6. [Why is a Site or Form Not Showing in the Mobile App?](#6-why-is-a-site-or-form-not-showing-in-the-mobile-app)
+1. [Clearing Out of a Form or Site You Are Checked Into](#1-clearing-out-of-a-form-or-site-you-are-checked-into)
+2. [Mobile App FAQ](#2-mobile-app-faq)
+3. [Why is a Site or Form Not Showing in the Mobile App?](#3-why-is-a-site-or-form-not-showing-in-the-mobile-app)
+4. [Field Users Can't Create a New Site from the Mobile App](#4-field-users-cant-create-a-new-site-from-the-mobile-app)
+5. [Camera Not Working in the Mobile App](#5-camera-not-working-in-the-mobile-app)
+6. [Checking in, Completing forms, and Adding Photos On Site](#6-checking-in-completing-forms-and-adding-photos-on-site)
 7. [Signing in to the Sitefotos Mobile App](#7-signing-in-to-the-sitefotos-mobile-app)
 
 ---
 
-## 1. Mobile App FAQ
+## 1. Clearing Out of a Form or Site You Are Checked Into
+- **Article URL:** https://help.sitefotos.com/articles/clear-out-of-a-form
+- **Last Updated:** December 28, 2026
 
+### Quick Summary (Asaan Lafzon Mein)
+Sitefotos mobile app aapko **ek waqt mein sirf ek form par checked-in** rehne deti hai. Agar aap ghalti se galat site par check in ho jayein ya koi form complete na kar pa rahe hon, toh aap naya kaam shuru nahi kar sakte. **Clear Out** sirf **active check-in** ke dauran bina form submit kiye aapka check-in release kar deta hai *(ek baar form submit ho jaye toh check-in/out app ya website se delete nahi ho sakta)*.
+
+![Mobile app screen showing checked-in item in orange and red Clear button after swiping left](./images/mobile-app/clear-out-swipe-left.png)
+
+---
+
+### 1. Urdglish Guide (Steps & Rules)
+
+#### A. Checked-In Form Se Clear Out Karne Ke Steps
+1. Form ke upar left corner mein **`Back`** tap karein taake aap **Sites** list par wapas aa jayein.
+2. Jis site/form par aap checked in hain usay dhoondein — woh list mein **orange** color mein dikhta hai.
+3. Us row par **left swipe** karein.
+4. Red **`Clear`** button par tap karein.
+5. **Confirm** karein — app aapko warn karegi ke clear karne se check-in cancel hoga aur aapke **device par saved form data delete** ho jayega.
+6. Confirm karte hi aap sahi site ya form par check in karne ke liye free ho jate hain.
+
+#### B. Clear Karne Se Kya Hota Hai Aur Kya Nahi Hota?
+- **Kya Delete / Cancel Hota Hai:**
+  - Check-in **cancel** ho jata hai.
+  - Unsubmitted form data (device par mojood) **delete/discard** ho jata hai.
+  - Us form se **koi service record nahi hoti**.
+- **Kya Safe Rehta Hai:**
+  - Jo **photos aap pehle hi khinch chuke hain** woh **delete nahi hotin** — woh phir bhi aapki company ke account mein **upload** hoti hain!
+- **Active-Only Limit (`After Submission` Rule):**
+  - Clear Out **sirf tab kaam karta hai jab check-in abhi active ho**. Ek baar agar form **submit** ho jaye, toh uska **check-in aur check-out** na mobile app se hataya ja sakta hai aur na website se! Agar kisi submitted visit ko remove karwana ho toh **Sitefotos Support** se contact karein.
+
+---
+
+### 2. How the System Actually Works (Single Active Check-In Lock, Photo Independence & Submit Gate)
+
+```mermaid
+flowchart TD
+    LOK["Single Active Check-In Lock (1 Form at a Time)"] -->|"While Still Active (Unsubmitted)"| STUCK["Checked Into Wrong Site or Unfinishable Form"]
+    STUCK -->|"Swipe Left on Orange Row -> Red Clear -> Confirm"| CLR["Clear Out Action"]
+    CLR -->|"Device Draft + Lock"| REL["Cancels Check-In + Deletes Local Unsubmitted Form + Records 0 Services"]
+    CLR -->|"Already Taken Photos"| PHO["Photos Unaffected -> Still Upload to Company Account"]
+    LOK -->|"Form Already Submitted"| SUB["Check-In & Check-Out Cannot Be Removed in App or Website -> Contact Support"]
+    WORK["Normal Completed Work"] -->|"Always Check Out Normally"| REC["Records Services + Time On Site"]
+```
+
+#### System Architecture & Rules:
+1. **Single Active Check-In Lock:**
+   - App ek time par sirf **1 active check-in** rakhti hai. Jab tak active (orange) check-in clear ya submit na ho, user kisi doosri site ya form par check in nahi kar sakta.
+2. **Form Draft vs Already-Taken Photos:**
+   - Clear karne par local unsubmitted **form data** delete hota hai aur **check-in cancel** hota hai (koi service record nahi hoti), jabke **pehle se li gayi photos unaffected rehti hain** aur phir bhi company ke account mein **upload** ho jati hain.
+3. **Post-Submission Irreversibility Gate:**
+   - Clear Out sirf pre-submit active state mein allowed hai — form **submit** hone ke baad check-in/check-out records app aur backoffice website dono se remove nahi kiye ja sakte; cleanup ke liye **Support** ki madad chahiye hoti hai.
+
+---
+
+### 3. Practical Tips (Kaam Ki Baatein)
+- **Clear Out sirf tab use karein** jab check-in **ghalti** se hua ho ya visit **complete na ho sakti ho** — aur **submit karne se pehle** karein!
+- Agar kaam waqai complete hua hai toh **kabhi Clear Out na karein** — hamesha **normal Check Out** karein taake aapki **services** aur **time on site** properly record ho sakein!
+- Ghalat form ghalti se **submit** ho gaya ho? Ab app ya web se clear nahi hoga — seedha **Support** ko visit details bhejein.
+
+---
+
+## 2. Mobile App FAQ
 - **Article URL:** https://help.sitefotos.com/articles/mobile-app-faq
 - **Last Updated:** December 28, 2026 *(Article note: December 16, 2026)*
 
@@ -94,71 +155,87 @@ flowchart TD
 
 ---
 
-## 2. Clearing Out of a Form or Site You Are Checked Into
-
-- **Article URL:** https://help.sitefotos.com/articles/clear-out-of-a-form
+## 3. Why is a Site or Form Not Showing in the Mobile App?
+- **Article URL:** https://help.sitefotos.com/articles/site-or-form-not-showing
 - **Last Updated:** December 28, 2026
 
 ### Quick Summary (Asaan Lafzon Mein)
-Sitefotos mobile app aapko **ek waqt mein sirf ek form par checked-in** rehne deti hai. Agar aap ghalti se galat site par check in ho jayein ya koi form complete na kar pa rahe hon, toh aap naya kaam shuru nahi kar sakte. **Clear Out** sirf **active check-in** ke dauran bina form submit kiye aapka check-in release kar deta hai *(ek baar form submit ho jaye toh check-in/out app ya website se delete nahi ho sakta)*.
+Agar koi site ya form mobile app mein nahi dikh raha, toh yeh almost always phone ki kharabi nahi balke **account ke visibility rules** ka masla hota hai. App sirf wahi sites aur forms dikhati hai jo signed-in user ko dekhne ki ijazat ho — aur **kisi site ko app mein dikhne ke liye kam az kam ek active, shared form hona bhi zaroori hai**!
 
-![Mobile app screen showing checked-in item in orange and red Clear button after swiping left](./images/mobile-app/clear-out-swipe-left.png)
-
----
-
-### 1. Urdglish Guide (Steps & Rules)
-
-#### A. Checked-In Form Se Clear Out Karne Ke Steps
-1. Form ke upar left corner mein **`Back`** tap karein taake aap **Sites** list par wapas aa jayein.
-2. Jis site/form par aap checked in hain usay dhoondein — woh list mein **orange** color mein dikhta hai.
-3. Us row par **left swipe** karein.
-4. Red **`Clear`** button par tap karein.
-5. **Confirm** karein — app aapko warn karegi ke clear karne se check-in cancel hoga aur aapke **device par saved form data delete** ho jayega.
-6. Confirm karte hi aap sahi site ya form par check in karne ke liye free ho jate hain.
-
-#### B. Clear Karne Se Kya Hota Hai Aur Kya Nahi Hota?
-- **Kya Delete / Cancel Hota Hai:**
-  - Check-in **cancel** ho jata hai.
-  - Unsubmitted form data (device par mojood) **delete/discard** ho jata hai.
-  - Us form se **koi service record nahi hoti**.
-- **Kya Safe Rehta Hai:**
-  - Jo **photos aap pehle hi khinch chuke hain** woh **delete nahi hotin** — woh phir bhi aapki company ke account mein **upload** hoti hain!
-- **Active-Only Limit (`After Submission` Rule):**
-  - Clear Out **sirf tab kaam karta hai jab check-in abhi active ho**. Ek baar agar form **submit** ho jaye, toh uska **check-in aur check-out** na mobile app se hataya ja sakta hai aur na website se! Agar kisi submitted visit ko remove karwana ho toh **Sitefotos Support** se contact karein.
+![The mobile app Sites list showing the sites the signed-in user can see with distances](./images/mobile-app/site-or-form-visibility-sites-list.png)
+*The app only lists the sites the signed-in user is allowed to see.*
 
 ---
 
-### 2. How the System Actually Works (Single Active Check-In Lock, Photo Independence & Submit Gate)
+### 1. Urdglish Guide (Phone Checks → Admin Checks)
+
+#### A. Pehle Phone Par 2 Quick Checks
+1. **Sign-In Confirm Karein:** Dekhein ke app kis **email address** aur **Company ID** se signed in hai. Agar admin ke set kiye hue email se alag email use ho raha hai, toh visibility bhi alag hogi.
+2. **App Refresh Karein:** App close karke dubara open karein taake fresh data pull ho. Agar phir bhi na aaye toh **Sign out** karke dobara **Sign in** karein (agar is se dikh jaye toh sirf stale data tha).
+
+#### B. Administrators Ke Liye 5 Ordered Checks (Jahan Gap Mile Wahin Ruk Jayein)
+1. **Kya Site Active Aur Assigned Hai?** `Sites` mein ja kar dekhein ke site **active** hai aur user ki **company** us site par **assigned** hai. *(Contractor ko sirf wahi sites dikhti hain jin par unki company assigned ho.)*
+2. **Kahin Route Ne Hide Toh Nahi Kiya?** Agar aapka account **Routes** use karta hai, toh app raw site list ki bajaye **sirf active routes mein maujood sites** dikhati hai! Site kisi **active route** mein honi chahiye, aur agar route specific people par limited hai toh user ka us route ki list mein hona zaroori hai.
+3. **Kya Form User Ke Saath Shared Hai? (`Key Rule: At Least 1 Active Shared Form Needed`)**  
+   - **Important:** App kisi **site** ko bhi tabhi list karti hai jab us site par **kam az kam ek active form** ho jisay woh user chala sakta ho! Sharing **`everyone`**, **`employees only`**, **`contractors only`**, ya **`specific contacts`** ho sakti hai.
+   - **Exact Fix Steps:** **`Form Builder`** mein form kholein → **`Permissions`** ke niche **`Who can use this form`** click karein → **`Everyone with my company code`** tick karein *(ya specific people / contractors select karein)* → **`Submit`** click karein → **`Save`** click karein → phir crew se app **refresh ya reopen** karne ko kahein!
+4. **Kya Form Site Se Attached Hai?** Har form ki apni site list hoti hai — woh site form ki site list mein add honi chahiye.
+5. **Kya Form Abhi Active Hai?** **Archived ya deactivated** forms app mein **kabhi show nahi hote**, chahe sharing aur site list bilkul theek hon — agar zaroori ho toh form **reactivate** karein.
+
+![Form Builder settings with Who can use this form under Permissions](./images/mobile-app/site-or-form-visibility-permissions.png)
+
+#### C. Contractors & Work Orders + Teammate Difference
+- Work order assign karne se contractor ko **site access nahi milta** — contractor ko **dono** chahiye:
+  1. Unki company **site** par assigned ho.
+  2. **Work order** unhein assigned ho.
+  *(Agar sirf work order banaya ho toh app mein kuch nahi dikhega.)*
+- Agar ek user ko site dikh rahi hai aur teammate ko nahi, toh **dono ke sign-in emails compare karein** — alag contacts par alag **route lists** aur **form sharing rules** apply ho sakte hain, isliye saath-saath rakhe 2 phones par alag cheezein dikhna bilkul normal ho sakta hai.
+
+#### D. Still Stuck? (Support Ko 4 Details Bhejein)
+Yeh 4 details bhejne se support visibility rules direct trace karke solve kar deti hai:
+1. App mein use hone wala **email address**
+2. **Company ID**
+3. Exact **site name**
+4. Exact **form name**
+
+---
+
+### 2. How the System Actually Works (5-Layer Visibility Filter Chain)
 
 ```mermaid
 flowchart TD
-    LOK["Single Active Check-In Lock (1 Form at a Time)"] -->|"While Still Active (Unsubmitted)"| STUCK["Checked Into Wrong Site or Unfinishable Form"]
-    STUCK -->|"Swipe Left on Orange Row -> Red Clear -> Confirm"| CLR["Clear Out Action"]
-    CLR -->|"Device Draft + Lock"| REL["Cancels Check-In + Deletes Local Unsubmitted Form + Records 0 Services"]
-    CLR -->|"Already Taken Photos"| PHO["Photos Unaffected -> Still Upload to Company Account"]
-    LOK -->|"Form Already Submitted"| SUB["Check-In & Check-Out Cannot Be Removed in App or Website -> Contact Support"]
-    WORK["Normal Completed Work"] -->|"Always Check Out Normally"| REC["Records Services + Time On Site"]
+    USR["Mobile App Login (Email + Company ID)"] --> STALE{"Fresh Data Synced? (Reopen / Sign Out & In)"}
+    STALE -->|"Site Check 1"| ACT{"Site Active & User's Company Assigned?"}
+    ACT -->|"No"| HIDE["Hidden From App"]
+    ACT -->|"Yes"| RTE{"Does Account Use Routes?"}
+    RTE -->|"Yes"| INRTE{"Site in Active Route & User on Route List?"}
+    INRTE -->|"No (Routes Filter Raw List)"| HIDE
+    INRTE -->|"Yes"| FRM
+    RTE -->|"No"| FRM{"At Least 1 Active Form Shared With User + Attached to Site?"}
+    FRM -->|"Missing Sharing / Archived / No Form on Site"| HIDS["Both Form AND Site Hidden in Mobile App!"]
+    FRM -->|"Form Builder: Who Can Use -> Submit -> Save"| SHOW["Site & Form Visible in Mobile App"]
 ```
 
 #### System Architecture & Rules:
-1. **Single Active Check-In Lock:**
-   - App ek time par sirf **1 active check-in** rakhti hai. Jab tak active (orange) check-in clear ya submit na ho, user kisi doosri site ya form par check in nahi kar sakta.
-2. **Form Draft vs Already-Taken Photos:**
-   - Clear karne par local unsubmitted **form data** delete hota hai aur **check-in cancel** hota hai (koi service record nahi hoti), jabke **pehle se li gayi photos unaffected rehti hain** aur phir bhi company ke account mein **upload** ho jati hain.
-3. **Post-Submission Irreversibility Gate:**
-   - Clear Out sirf pre-submit active state mein allowed hai — form **submit** hone ke baad check-in/check-out records app aur backoffice website dono se remove nahi kiye ja sakte; cleanup ke liye **Support** ki madad chahiye hoti hai.
+1. **Strict `AND` Visibility Pipeline (Sab Layers Pass Honi Chahiye):**
+   - **Device layer:** Correct `Email + Company ID` + non-stale local cache.
+   - **Site layer:** Site `Active` + Company assigned to site.
+   - **Routes layer (Agar Enabled Ho):** Routes active hone par app raw site list **filter** karke sirf **active routes** ki sites dikhati hai (aur agar route person-restricted ho toh user route list mein hona lazmi hai).
+   - **Form-Gated Site Visibility (`Key Rule`):** Site app mein tabhi list hoti hai jab us par kam az kam ek **`Active`** form ho **+** `Attached to Site` **+** **`Permissions > Who can use this form`** (`Everyone with my company code` / specific contacts) + **`Submit` -> `Save`** done ho!
+2. **Two-Key Contractor Rule:**
+   - Work Order assignment sirf job assign karta hai, **Site access grant nahi karta** — contractor ke liye site assignment hamesha zaroori hai.
 
 ---
 
 ### 3. Practical Tips (Kaam Ki Baatein)
-- **Clear Out sirf tab use karein** jab check-in **ghalti** se hua ho ya visit **complete na ho sakti ho** — aur **submit karne se pehle** karein!
-- Agar kaam waqai complete hua hai toh **kabhi Clear Out na karein** — hamesha **normal Check Out** karein taake aapki **services** aur **time on site** properly record ho sakein!
-- Ghalat form ghalti se **submit** ho gaya ho? Ab app ya web se clear nahi hoga — seedha **Support** ko visit details bhejein.
+- Jab 2 field users ke phones par alag cheezein dikhein, toh sab se pehle dono ke **signed-in email addresses** check karein.
+- Agar nayi site banayi hai lekin app mein nazar nahi aa rahi, toh check karein ke us par **kam az kam ek Active, Shared Form** attached hai (`Form Builder > Permissions > Who can use this form > Submit -> Save`).
+- Agar account mein **Routes** feature use ho raha hai toh ensure karein ke site kisi **active route** mein add hui hai.
+- Purane forms recreate karne se pehle check karein ke kahin form **deactivated/archived** toh nahi ho gaya.
 
 ---
 
-## 3. Field Users Can't Create a New Site from the Mobile App
-
+## 4. Field Users Can't Create a New Site from the Mobile App
 - **Article URL:** https://help.sitefotos.com/articles/cant-create-new-site-mobile-app
 - **Last Updated:** December 19, 2026 (Article note: November 2026)
 
@@ -224,8 +301,7 @@ flowchart TD
 
 ---
 
-## 4. Camera Not Working in the Mobile App
-
+## 5. Camera Not Working in the Mobile App
 - **Article URL:** https://help.sitefotos.com/articles/camera-not-working
 - **Last Updated:** December 19, 2026
 
@@ -295,8 +371,7 @@ flowchart TD
 
 ---
 
-## 5. Checking in, Completing forms, and Adding Photos On Site
-
+## 6. Checking in, Completing forms, and Adding Photos On Site
 - **Article URL:** https://help.sitefotos.com/articles/complete-a-form-on-site
 - **Last Updated:** August 16, 2026
 
@@ -370,87 +445,7 @@ flowchart TD
 
 ---
 
-## 6. Why is a Site or Form Not Showing in the Mobile App?
-
-- **Article URL:** https://help.sitefotos.com/articles/site-or-form-not-showing
-- **Last Updated:** December 28, 2026
-
-### Quick Summary (Asaan Lafzon Mein)
-Agar koi site ya form mobile app mein nahi dikh raha, toh yeh almost always phone ki kharabi nahi balke **account ke visibility rules** ka masla hota hai. App sirf wahi sites aur forms dikhati hai jo signed-in user ko dekhne ki ijazat ho — aur **kisi site ko app mein dikhne ke liye kam az kam ek active, shared form hona bhi zaroori hai**!
-
-![The mobile app Sites list showing the sites the signed-in user can see with distances](./images/mobile-app/site-or-form-visibility-sites-list.png)
-*The app only lists the sites the signed-in user is allowed to see.*
-
----
-
-### 1. Urdglish Guide (Phone Checks → Admin Checks)
-
-#### A. Pehle Phone Par 2 Quick Checks
-1. **Sign-In Confirm Karein:** Dekhein ke app kis **email address** aur **Company ID** se signed in hai. Agar admin ke set kiye hue email se alag email use ho raha hai, toh visibility bhi alag hogi.
-2. **App Refresh Karein:** App close karke dubara open karein taake fresh data pull ho. Agar phir bhi na aaye toh **Sign out** karke dobara **Sign in** karein (agar is se dikh jaye toh sirf stale data tha).
-
-#### B. Administrators Ke Liye 5 Ordered Checks (Jahan Gap Mile Wahin Ruk Jayein)
-1. **Kya Site Active Aur Assigned Hai?** `Sites` mein ja kar dekhein ke site **active** hai aur user ki **company** us site par **assigned** hai. *(Contractor ko sirf wahi sites dikhti hain jin par unki company assigned ho.)*
-2. **Kahin Route Ne Hide Toh Nahi Kiya?** Agar aapka account **Routes** use karta hai, toh app raw site list ki bajaye **sirf active routes mein maujood sites** dikhati hai! Site kisi **active route** mein honi chahiye, aur agar route specific people par limited hai toh user ka us route ki list mein hona zaroori hai.
-3. **Kya Form User Ke Saath Shared Hai? (`Key Rule: At Least 1 Active Shared Form Needed`)**  
-   - **Important:** App kisi **site** ko bhi tabhi list karti hai jab us site par **kam az kam ek active form** ho jisay woh user chala sakta ho! Sharing **`everyone`**, **`employees only`**, **`contractors only`**, ya **`specific contacts`** ho sakti hai.
-   - **Exact Fix Steps:** **`Form Builder`** mein form kholein → **`Permissions`** ke niche **`Who can use this form`** click karein → **`Everyone with my company code`** tick karein *(ya specific people / contractors select karein)* → **`Submit`** click karein → **`Save`** click karein → phir crew se app **refresh ya reopen** karne ko kahein!
-4. **Kya Form Site Se Attached Hai?** Har form ki apni site list hoti hai — woh site form ki site list mein add honi chahiye.
-5. **Kya Form Abhi Active Hai?** **Archived ya deactivated** forms app mein **kabhi show nahi hote**, chahe sharing aur site list bilkul theek hon — agar zaroori ho toh form **reactivate** karein.
-
-#### C. Contractors & Work Orders + Teammate Difference
-- Work order assign karne se contractor ko **site access nahi milta** — contractor ko **dono** chahiye:
-  1. Unki company **site** par assigned ho.
-  2. **Work order** unhein assigned ho.
-  *(Agar sirf work order banaya ho toh app mein kuch nahi dikhega.)*
-- Agar ek user ko site dikh rahi hai aur teammate ko nahi, toh **dono ke sign-in emails compare karein** — alag contacts par alag **route lists** aur **form sharing rules** apply ho sakte hain, isliye saath-saath rakhe 2 phones par alag cheezein dikhna bilkul normal ho sakta hai.
-
-#### D. Still Stuck? (Support Ko 4 Details Bhejein)
-Yeh 4 details bhejne se support visibility rules direct trace karke solve kar deti hai:
-1. App mein use hone wala **email address**
-2. **Company ID**
-3. Exact **site name**
-4. Exact **form name**
-
----
-
-### 2. How the System Actually Works (5-Layer Visibility Filter Chain)
-
-```mermaid
-flowchart TD
-    USR["Mobile App Login (Email + Company ID)"] --> STALE{"Fresh Data Synced? (Reopen / Sign Out & In)"}
-    STALE -->|"Site Check 1"| ACT{"Site Active & User's Company Assigned?"}
-    ACT -->|"No"| HIDE["Hidden From App"]
-    ACT -->|"Yes"| RTE{"Does Account Use Routes?"}
-    RTE -->|"Yes"| INRTE{"Site in Active Route & User on Route List?"}
-    INRTE -->|"No (Routes Filter Raw List)"| HIDE
-    INRTE -->|"Yes"| FRM
-    RTE -->|"No"| FRM{"At Least 1 Active Form Shared With User + Attached to Site?"}
-    FRM -->|"Missing Sharing / Archived / No Form on Site"| HIDS["Both Form AND Site Hidden in Mobile App!"]
-    FRM -->|"Form Builder: Who Can Use -> Submit -> Save"| SHOW["Site & Form Visible in Mobile App"]
-```
-
-#### System Architecture & Rules:
-1. **Strict `AND` Visibility Pipeline (Sab Layers Pass Honi Chahiye):**
-   - **Device layer:** Correct `Email + Company ID` + non-stale local cache.
-   - **Site layer:** Site `Active` + Company assigned to site.
-   - **Routes layer (Agar Enabled Ho):** Routes active hone par app raw site list **filter** karke sirf **active routes** ki sites dikhati hai (aur agar route person-restricted ho toh user route list mein hona lazmi hai).
-   - **Form-Gated Site Visibility (`Key Rule`):** Site app mein tabhi list hoti hai jab us par kam az kam ek **`Active`** form ho **+** `Attached to Site` **+** **`Permissions > Who can use this form`** (`Everyone with my company code` / specific contacts) + **`Submit` -> `Save`** done ho!
-2. **Two-Key Contractor Rule:**
-   - Work Order assignment sirf job assign karta hai, **Site access grant nahi karta** — contractor ke liye site assignment hamesha zaroori hai.
-
----
-
-### 3. Practical Tips (Kaam Ki Baatein)
-- Jab 2 field users ke phones par alag cheezein dikhein, toh sab se pehle dono ke **signed-in email addresses** check karein.
-- Agar nayi site banayi hai lekin app mein nazar nahi aa rahi, toh check karein ke us par **kam az kam ek Active, Shared Form** attached hai (`Form Builder > Permissions > Who can use this form > Submit -> Save`).
-- Agar account mein **Routes** feature use ho raha hai toh ensure karein ke site kisi **active route** mein add hui hai.
-- Purane forms recreate karne se pehle check karein ke kahin form **deactivated/archived** toh nahi ho gaya.
-
----
-
 ## 7. Signing in to the Sitefotos Mobile App
-
 - **Article URL:** https://help.sitefotos.com/articles/mobile-app-sign-in
 - **Last Updated:** August 16, 2026
 
@@ -522,4 +517,3 @@ flowchart TD
 - Field users ko Company ID WhatsApp ya text par type karke bhejne ki bajaye **`Settings > Profile`** ke copy button se copy-paste karke dein (taake case mismatch na ho), ya asani ke liye **Short ID** dein.
 - Agar welcome email abhi-abhi bheji thi aur phir resend ki lekin nahi aayi, toh **1 ghante** ki rate limit ka dhyan rakhein.
 - Contractor ke setup par hamesha pehle **contractor access code** assign karein, phir welcome email bhejein.
-
