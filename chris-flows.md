@@ -2,7 +2,7 @@
 
 > **Flow Series:** Sitefotos Onboarding Flow Blueprints (Scope 1 · Scope 2 · Scope 3)  
 > **Reference Portal:** https://help.sitefotos.com  
-> **Included Formats:** Urdglish Guide + Interactive Mermaid Workflows + Official v2 PDFs  
+> **Included Formats:** Exact Urdglish PDF Walkthrough + Downloadable / Embedded Official v2 PDFs  
 > **Guide Language:** Urdglish (Roman Urdu + English)
 
 ## Items Index
@@ -18,141 +18,82 @@
 - **PDF:** [Sitefotos Onboarding Flow 1 · Basic Operations (v2 PDF)](./pdfs/chris-flows/Sitefotos_Onboarding_Flow_1_Basic_Operations_v2.pdf)
 - **Last Updated:** Version 2 · Last verified December 19, 2026
 
-### 1. Quick Summary (Asaan Lafzon Mein)
-**Scope 1 of 3 (`Basic Operations`)** un teams ke liye hai jo chahti hain ke unki crews aur contractors field se **photos**, **check-ins**, aur **completed forms** bhej sakein — taake har kaam ka pakka **proof of service** record ho. Is scope mein abhi kisi cheez ki **pricing nahi hoti** (na pay rates, na pricing contracts, na invoices). Har step pichle step par build karta hai, isliye **Step 1 se Step 7 tak bilkul tarteeb (order) mein follow karein**.
+### Overview: Basic Operations (Scope 1 of 3)
+**Set up an account for field reporting and proof of service** *(Version 2 · Last verified Dec 19, 2026)*
 
-#### 3 Onboarding Scopes Comparison
-| Scope | Kya Shamil Hai | Kab Use Karein |
+| 1 · Basic Operations *(Current)* | 2 · Pricing Modules | 3 · Full Suite |
 | :--- | :--- | :--- |
-| **1 · Basic Operations** | **Sites**, **people**, **forms**, **routes**, **mobile app**, **reporting** | Jab sirf field reporting, photos aur forms proof chahiye (no billing yet) |
-| **2 · Pricing Modules** | Adds **estimates**, **contracts**, **work orders**, **time tracking**, **accounting** | Jab jobs price karni hon, client invoices aur contractor bills banane hon |
-| **3 · Full Suite** | Adds **Snow Command Center 2**, **Site Observations**, **API integrations** | Jab storm desk, pinned inspection issues, aur external software sync chahiye |
+| Sites, people, forms, routes, mobile app, reporting | Adds estimates, contracts, work orders, accounting | Adds Snow Command Center 2, observations, integrations |
+
+- **Who this is for:** Un teams ke liye jo chahti hain ke unki crews aur contractors field se reports bhejein — photos, check-ins aur completed forms ke saath proof of service ke tor par. Is scope mein abhi kisi cheez ki pricing nahi hoti: na pay rates, na pricing contracts, na invoices. Har step pichle step par build karta hai, isliye inhein tarteeb (order) mein follow karein.
+- **How to use this guide:** Har step samjhata hai ke kya set up karna hai aur kyun, screen par dikhne wali terms define karta hai, aur `help.sitefotos.com` par mojood step-by-step help articles se link karta hai. Aakhri page par ek one-page overview summary mojood hai *(aur poora original PDF document upar **`Official PDF`** tab ya **`Download`** se dekh sakte hain)*.
+
+> **Gather this before you start.**
+> - **Site list:** har location ka name, street address, city, state aur zip.
+> - **Office users:** website kis ko chahiye, aur har banda kya dekh ya kar sake.
+> - **Field crew:** har person ka first name, last name aur email.
+> - **Contractors:** kaun se aapki payroll par hain aur kaun outside companies hain, saath hi koi mojooda Sitefotos Company ID.
+> - **Clients:** woh company aur contact log jinhein aap report karte hain.
+> - **Current paperwork:** jo services aap perform karte hain aur jo forms ya checklists crews aaj use karti hain.
 
 ---
 
-### 2. Visual Workflow (Basic Operations at a Glance)
-Steps `1` se `5` website par sirf ek baar set up hote hain. Step `6` field mein Mobile App par hota hai, aur Step `7` par aap office mein results review karte hain.
+### 1. Create your sites
+Sitefotos mein **har cheez ek site se jurti hai**. Forms, people, maps aur reports sab us ke saath attach hote hain.
 
-```mermaid
-flowchart TD
-    subgraph WEB["SET UP IN THE WEBSITE (Steps 1-5)"]
-        S1["1. Sites: One at a time, Bulk upload, Bulk Actions"]
-        S2["2. People: Roles first, then records"]
-        S3["3. Resource Catalog: Items your forms will show"]
-        S4["4. Forms: Last setup step — no form, no site in app"]
-        S5["5. Routes: Optional — limits what each person sees"]
-        S1 --> S2 --> S3 --> S4 --> S5
-    end
-
-    subgraph FIELD["IN THE FIELD (Step 6)"]
-        S6["6. Mobile App: Email + Company ID, no password"]
-    end
-
-    subgraph REVIEW["REVIEW (Step 7)"]
-        S7["7. Reporting: Three views of every submission"]
-    end
-
-    S5 --> S6 --> S7
-
-    S1 --> D1A["Geofence and Site Detail"]
-    S1 --> D1B["Internal Managers - up to 3"]
-
-    S2 --> D2A["Employees: field crew and web users + roles"]
-    S2 --> D2B["Companies: organizations people belong to"]
-    S2 --> D2C["Contractors: internal your Company ID or external"]
-    S2 --> D2D["Clients: up to 3 per site"]
-
-    S3 --> D3A["Item Name: what the crew sees"]
-    S3 --> D3B["Service Type: links the service to pricing"]
-
-    S4 --> D4A["Service and Material fields -> Service History"]
-    S4 --> D4B["Text, checklist and photo fields -> Reports"]
-    S4 --> D4C["Who can use it, which sites, check in/out"]
-    S4 --> D4D["Email Recipients get a copy"]
-
-    S5 --> D5A["Employees and internal contractors only"]
-    S5 --> D5B["No routes: all sites within 30 miles"]
-
-    S6 --> D6A["Check in -> complete form -> photos -> submit"]
-
-    S7 --> D7A["Service History: approve, reject, manage"]
-    S7 --> D7B["Reports: Forms Report, Forms to Table"]
-    S7 --> D7C["Livemap: activity up to the past week"]
-```
-
----
-
-### 3. Gather This Before You Start (Shuru Karne Se Pehle Taiyari)
-Setup start karne se pehle yeh `6` cheezein ikathi kar lein taake onboarding rukawat ke baghair complete ho:
-
-| Item | Kya Ikatha Karna Hai |
+| Screen Term | Exact Urdglish Meaning |
 | :--- | :--- |
-| **Site list** | Har location ka **name**, **street address**, **city**, **state**, aur **zip**. |
-| **Office users** | Website login kis kis ko chahiye, aur har banda kya dekh ya change kar sakta hai. |
-| **Field crew** | Har field bande ka **first name**, **last name**, aur **email**. |
-| **Contractors** | Kaun se contractors aapki **payroll (1099 / internal)** par hain aur kaun **outside companies (external)** hain + unka existing **Sitefotos Company ID** (agar pehle se account hai). |
-| **Clients** | Jin client companies aur contact logon ko aap reports bhejte hain. |
-| **Current paperwork** | Jo services aap perform karte hain aur jo forms/checklists crews aaj kal use karti hain. |
+| **Site** | Ek physical location jahan aapki team kaam karti hai, photos leti hai aur forms submit karti hai. |
+| **Geofence** | Site ke gird draw ki gayi boundary. Crews sirf iske **andar** se hi check in kar sakti hain. |
+| **Site Detail** | Woh page jo site ke naam par click karne se khulta hai. Is mein `Site Information`, `Client Information` aur `Internal Managers`, `Contractors`, `Maps`, `Files/Docs` aur `Activity` rehta hai. |
+| **Internal Managers** | Aapki team ke **zyada se zyada teen (3) log** jo site ke zimmedar hain. |
 
----
+#### Three ways to add sites
+1. **One at a time:** `Sites` page par **`New Site`** click karein, address suggestion chunein, geofence adjust karein aur save karein.
+2. **Bulk upload:** `Sites` page se spreadsheet upload karein. Required columns **`Name`**, **`Address`**, **`City`**, **`State`** aur **`Zip`** hain.
+3. **Bulk Actions:** Kayi sites select karke **`Bulk Actions`** unlock karein, phir sab par ek saath managers, clients, contractors, service levels ya forms assign karein.
 
-### 4. Step 1: Create Your Sites (Apni Sites Banayein)
-Sitefotos mein **har cheez ek Site se jurti hai**. Forms, log (people), maps, aur reports sab site ke saath attach hote hain.
+> **Tip:** Clients aur contractors **Step 2** mein sites par assign kiye jaate hain. Jab woh ban jayein, har site alag kholne ke bajaye wapas **`Bulk Actions`** par aayein.
 
-| Screen Term | Asaan Matlab (Urdglish) |
-| :--- | :--- |
-| **Site** | Woh physical property/location jahan aapki team kaam karti hai, photos leti hai, aur forms submit karti hai. |
-| **Geofence** | Site ke gird draw ki gayi boundary. Crews sirf is boundary ke **andar** aane par hi check in kar sakti hain. |
-| **Site Detail** | Site ke naam par click karne se khulne wala page. Yahan `Site Information`, `Client Information` aur `Internal Managers`, `Contractors`, `Maps`, `Files/Docs`, aur `Activity` milte hain. |
-| **Internal Managers** | Aapki team ke **zyada se zyada 3 log** jo is site ke zimmedar hain. |
-
-#### Sites Add Karne Ke 3 Tareeqay
-1. **One at a time:** `Sites` page par **`New Site`** click karein, address suggestion select karein, **geofence** adjust karein, aur save karein.
-2. **Bulk upload:** `Sites` page se spreadsheet upload karein. Required columns hain: **`Name`**, **`Address`**, **`City`**, **`State`**, aur **`Zip`**.
-3. **Bulk Actions:** Kayi sites tick/select karne par **`Bulk Actions`** unlock hota hai — is se aap ek saath sab par **managers**, **clients**, **contractors**, **service levels**, ya **forms** assign kar sakte hain.
-
-> **Tip:** Clients aur contractors **Step 2** mein bante hain. Jab woh ban jayein toh har site ko alag kholne ke bajaye wapas **`Bulk Actions`** par aa kar sab ko ek saath assign karein.
-
-**Linked Guides:**
+**GUIDES:**
 - [Adding Sites and Managing Site Details](https://help.sitefotos.com/articles/adding-sites)
 - [Site Leads: How are They Different from Sites?](https://help.sitefotos.com/articles/site-leads-how-are-they-different-from-sites)
 
 ---
 
-### 5. Step 2: Create Your People (Employees, Companies, Contractors & Clients)
-Yahan **4 qisam ke records** bante hain: **Employees**, **Companies**, **Contractors**, aur **Clients**. Yahi records decide karte hain ke kaun kya dekh aur kar sakta hai.
+### 2. Create your people
+Yahan **char (4) qisam ke records** bante hain: employees, companies, contractors aur clients. Har ek control karta hai ke kaun kya dekh aur kar sakta hai.
 
-#### 2a · Employees, Roles aur Permissions
-- **Field employees:** Sirf **first name**, **last name**, aur **email** chahiye (`CRM > Employees > New Employee`).
-- **Website users:** Inhein employee ke **Website Login Permissions** card mein **`User Role`** aur **`Default Page`** bhi chahiye hota hai.
-- **Roles pehle set karein:** Apni profile picture se **`Settings`** kholein → **`Roles`** tab par jayein → existing roles edit karein ya naye banayein. Har role decide karta hai ke banda kaun se modules dekhega aur kya change kar sakega. Iske baad wapas har employee par aa kar role assign karein.
-- **Web user ko specific sites tak mehdood karna:** **`Settings > Permissions`** tab par **`Restrict user to assigned sites`** tick karein. Ab woh user sirf wohi sites dekhega jahan woh **Internal Manager** hai.
-- **Mobile App Settings:** Har employee record par mojood Mobile App Settings control karti hain ke app mein **time tracking** ho gi ya nahi, woh app se **nayi site create** kar sakta hai ya nahi, aur kya usay **Camera tab** dikhega.
+#### 2a · Employees, roles and permissions
+- **Field employees** ko sirf first name, last name aur email chahiye hota hai (`CRM > Employees > New Employee`).
+- **Website users** ko employee ke **Website Login Permissions** card mein ek **`User Role`** aur **`Default Page`** bhi chahiye hota hai.
+- **Pehle roles set karein:** Apni profile picture se **`Settings`** kholein, **`Roles`** tab par jayein aur mojooda roles edit karein ya naye banayein. Har role decide karta hai ke banda kaun se modules dekhta hai aur kya change kar sakta hai. Phir wapas har employee par aa kar sahi role assign karein.
+- **Ek web user ko kuch specific sites tak mehdood karna:** **`Settings > Permissions`** tab par **`Restrict user to assigned sites`** check karein. Uske baad woh user sirf wohi sites dekhta hai jahan woh **Internal Manager** hai.
+- **Mobile App Settings** har employee par yeh control karti hain ke app mein time tracking ho gi ya nahi, woh app se sites bana sakega ya nahi, aur kya usay **Camera tab** dikhega.
 
 #### 2b · Companies
-Contractors aur clients individual log hote hain, aur har banda kisi **organization** se belong karta hai — woh organization **`Company`** kehlati hai. Companies aap **`CRM > Companies`** se banate hain, ya kisi contractor/client ko create karte waqt on the fly bana sakte hain.
+Contractors aur clients individual log hote hain, aur har banda kisi organization se belong karta hai. Woh organization ek **`Company`** hoti hai. Companies **`CRM > Companies`** mein banayein, ya kisi contractor ya client ko banate waqt on the fly create karein.
 
-#### 2c · Contractors (Internal vs External)
-| Point | Internal Contractor | External Contractor |
+#### 2c · Contractors
+| Comparison | Internal contractor | External contractor |
 | :--- | :--- | :--- |
-| **Who** | Aapki payroll par log, maslan **1099 workers** | Outside companies jinhein aap subcontract dete hain |
-| **Sitefotos Account** | Zaroori **nahi**. Yeh **aapki Company ID** se sign in karte hain | **Zaroori hai.** **`Create Sitefotos Account`** click karein, ya unka mojooda account unki **Company ID** se link karein |
-| **Routes (Step 5)** | Inhein routes assign **ho sakte** hain | Inhein routes assign **nahi ho sakte** |
+| **Who** | Aapki payroll par log, jaise **1099 workers** | Outside companies jinhein aap subcontract karte hain |
+| **Sitefotos account** | Zaroori nahi. Yeh **aapki Company ID** se sign in karte hain | **Zaroori hai.** **`Create Sitefotos Account`** click karein, ya unka mojooda account unki **Company ID** se link karein |
+| **Routes (step 5)** | Inhein routes assign ho sakte hain | Inhein routes assign nahi ho sakte |
 
-- Contractor ke profile ya **Site Detail** se sites assign karein. Ek contractor ko **sirf wohi sites** nazar aati hain jo usay assigned hon aur un par lage forms.
-- **`Contractor Compliance`** use karein **W-9s** aur **insurance certificates** collect aur track karne ke liye.
+Contractor ke profile se ya **Site Detail** se sites assign karein. Ek contractor sirf wohi sites dekhta hai jo usay assigned hain aur jo forms un sites par lage hue hain. W-9s aur insurance certificates collect aur track karne ke liye **`Contractor Compliance`** use karein.
 
 #### 2d · Clients
-Clients woh log hain jin ke saath aap service records aur (baad mein) invoices share karte hain. Inhein **`CRM > Clients`** mein banayein, unki **Company** select karein, aur phir har site par **`Client Information`** ke niche **zyada se zyada 3 clients** assign karein.
+Clients woh log hain jin ke saath aap service records aur, baad mein, invoices share karte hain. Inhein **`CRM > Clients`** mein banayein, unki **Company** select karein, phir har site par **`Client Information`** ke niche **teen (3) clients tak** assign karein.
 
-> **Tip:** Har site par abhi se ek client add kar dein, chahe aap abhi invoicing na bhi kar rahe hon. **Scope 2 (Pricing Modules)** mein invoice banane ke liye site par client hona zaroori hota hai.
+> **Tip:** Har site par abhi se ek client add karein, chahe aap abhi invoicing na bhi kar rahe hon. **Pricing Modules** scope mein invoices ko site par client chahiye hota hai.
 
-**Linked Guides:**
+**GUIDES:**
 - [Employees: Setup](https://help.sitefotos.com/articles/employees-setup)
 - [Employees: Roles & Permissions](https://help.sitefotos.com/articles/employees-roles-permissions)
-- [Employees: Give Several Employees a Website Login at Once](https://help.sitefotos.com/articles/employees-bulk-assign-login-role)
-- [Limit Which Sites an Employee Can See (Mobile App and Website)](https://help.sitefotos.com/articles/limit-employee-site-access)
-- [New User Onboarding Guide](https://help.sitefotos.com/articles/onboarding-guide)
+- [Employees: Bulk Assign Login Role](https://help.sitefotos.com/articles/employees-bulk-assign-login-role)
+- [Limit Which Sites an Employee Can See](https://help.sitefotos.com/articles/limit-employee-site-access)
+- [New User Onboarding Guide (Companies, Clients, Sites)](https://help.sitefotos.com/articles/onboarding-guide)
 - [Contractors & Compliance](https://help.sitefotos.com/articles/contractors-compliance)
 - [How to Link an Existing Contractor Account](https://help.sitefotos.com/articles/how-to-link-an-existing-contractor-account)
 - [Giving a Contractor Access to the Mobile App](https://help.sitefotos.com/articles/contractor-mobile-app-access)
@@ -160,112 +101,109 @@ Clients woh log hain jin ke saath aap service records aur (baad mein) invoices s
 
 ---
 
-### 6. Step 3: Set Up Your Resource Catalog
-**Forms resource items se bante hain**, isliye Resource Catalog forms se pehle aata hai. Naye account par yeh **khali (empty)** start hota hai.
+### 3. Set up your Resource Catalog
+Forms resource items se bante hain, isliye catalog forms se pehle aata hai. Naye account par yeh **khali (empty)** shuru hota hai.
 
-| Catalog Term | Asaan Matlab (Urdglish) |
+| Term | Exact Urdglish Meaning |
 | :--- | :--- |
-| **Resource Catalog** | **`Resources > Resource Catalog`** par ek hi unified library — jahan aapki crews jo kaam ya samaan use karti hain woh save hota hai. Har item **`Service`**, **`Equipment`**, **`Material`**, ya **`Labor`** hota hai. |
-| **Item Name** | Jo naam aapki crew ko Mobile App mein form par dikhta hai — maslan **`PLOW LOTS`**. |
-| **Service Type** | Pehle **`Internal Services`** kehlata tha. Yeh woh category hai jo field mein report hui service ko pricing se jorti hai — maslan **`Push Lots`**. Aap jitni chahein bana sakte hain. |
+| **Resource Catalog** | Ek library (`Resources > Resource Catalog`) jo kuch aapki crews karti ya use karti hain us sab ke liye. Har item ek **Service**, **Equipment**, **Material** ya **Labor** hota hai. |
+| **Item Name** | Jo aapki crew mobile app mein form par dekhti hai, jaise **`PLOW LOTS`**. |
+| **Service Type** | Pehle **`Internal Services`** kehlata tha. Woh category jo field mein report hui service ko wapas pricing se jorti hai, jaise **`Push Lots`**. Aap jitni chahein bana sakte hain. |
 
-- Basic Operations ke liye sirf wohi items add karein jo aapke forms par dikhne hain.
-- Har item ki **`Service Type`** dhyan se choose karein: abhi iska koi extra kharcha nahi hai, lekin agar aap baad mein **Pricing Modules (Scope 2)** add karenge toh yahi matching pricing ko automatic chalayegi.
+Basic Operations ke liye aapko sirf wohi items chahiye jo aapke forms dikhayenge. Har item ki **`Service Type`** dhyan se chunein: abhi iska koi kharcha nahi lagta, aur agar aap baad mein Pricing Modules add karenge toh yahi cheez pricing ko automatic chalati hai.
 
-> **Example:** Crew form par **`PLOW LOTS`** (Item Name) tap karti hai. Sitefotos isay **`Push Lots`** (Service Type) ke tor par record karta hai. Baad mein pricing contract us site par har `Push Lots` service ko automatic price kar deta hai.
+> **Example:** crews form par **`PLOW LOTS`** (Item Name) tap karti hain. Sitefotos isay **`Push Lots`** (Service Type) ke tor par record karta hai. Ek pricing contract baad mein us site par har `Push Lots` service ko price karta hai.
 
-> **Tip:** Agar aapko **`Resources`** ke niche **`Service Types`** nazar na aaye, toh apne account admin se role mein isay enable karwayein.
+> **Tip:** agar aapko `Resources` ke niche `Service Types` nazar na aaye, toh apne account admin se kahein ke aapke role mein isay enable kar dein.
 
-**Linked Guides:**
+**GUIDES:**
 - [Resource Catalog: Creating and Managing Items](https://help.sitefotos.com/articles/resource-catalog-creating-and-managing-items)
 - [Resource Catalog: How to Import Data](https://help.sitefotos.com/articles/resource-catalog-how-to-import-data)
 
 ---
 
-### 7. Step 4: Build and Assign Forms
-Yeh aakhri setup step hai. **Jab tak kisi site par kam az kam ek form assign na ho, woh site Mobile App mein nazar nahi aati.**
+### 4. Build and assign forms
+Yeh aakhri setup step hai. **Jab tak kisi site par ek form assign na ho, woh site mobile app mein nazar nahi aati.**
 
-Form Builder **3 stages** mein kaam karta hai: phone preview par fields drag karein → unhein arrange aur customize karein → save and assign karein.
+Form Builder teen stages mein kaam karta hai: phone preview par fields drag karein, unhein arrange aur customize karein, phir save aur assign karein.
 
-#### Which Fields Go Where (Kaun Si Field Kahan Jaati Hai)
-| Field Type | Yeh Kya Record Karta Hai | Results Kahan Nazar Aate Hain |
+#### Which fields go where
+| Field type | What it records | Where results appear |
 | :--- | :--- | :--- |
-| **Service** | Mukammal shuda service — checkbox ke tor par ya **people and hours** (kitne logon ne kitni der kaam kiya) | **Service History**, aur **Reports** |
-| **Material / Multiple Materials** | Use hone wala material aur uski **quantities** | **Service History**, aur **Reports** |
-| **Text, Number, Checkboxes, Select** | Answers, notes, aur checklist items | Sirf **Reports** mein |
+| **Service** | Ek complete hui service — checkbox ke tor par ya **people and hours** ke tor par (kitne logon ne kitni der kaam kiya) | **Service History**, aur **Reports** |
+| **Material / Multiple Materials** | Istemaal hue materials aur unki quantities | **Service History**, aur **Reports** |
+| **Text, Number, Checkboxes, Select** | Answers, notes aur checklist items | Sirf **Reports** |
 | **Photo, Signature, Sketch** | Site par capture kiya gaya proof | **Photos** aur **Reports** |
-| **Crew / Crew Lead** | Crew mein kaun-kaun shamil tha | Logged **services ke saath** |
-| **Site Info** | App mein site notes, hours aur site map dikhata hai | **Crew ke phone** par |
+| **Crew / Crew Lead** | Crew mein kaun-kaun tha | Logged services ke saath |
+| **Site Info** | App mein site notes, hours aur site map dikhata hai | Crew ke phone par |
 
-> **Two Common Forms:**
-> 1. **Standard Service Form:** Before photo → har service ke liye `Service` fields → After photo.
-> 2. **Time & Material (T&M) Form:** `Crew Lead` → `Service` fields (people & hours par set) → `Material` fields quantities ke saath.
+> **Two common forms:** ek **standard service form** (before photo, har service ke liye `Service` fields, after photo) aur ek **time and material form** (`Crew Lead`, people aur hours par set `Service` fields, aur quantities ke saath `Material` fields).
 
-#### Save and Assign Settings (Zaroori Settings)
-- **Who can use this form:** **`everyone`**, **`employees only`**, **`contractors only`**, ya **`specific people`**.
-- **Form applies to these sites:** Woh sites jahan yeh form app mein dikhega.
-- **Compliance:** **`Require Check In / Out`** lagane se users ko start par Check In aur end par Check Out karna lazmi ho jata hai; zyada der check-in rehne par alert lagayein, ya phone ki **gallery se photo uploads block** karein.
-- **Email Recipients:** Har submitted form ki copy kis ko milegi — app user, assigned contractor, **Managers 1–3**, **Clients 1–3**, aur koi bhi additional email jo aap type karein.
+#### Save and assign settings
+- **Who can use this form:** everyone, employees only, contractors only, ya specific people.
+- **Form applies to these sites:** woh sites jahan yeh app mein dikhta hai.
+- **Compliance:** **`Require Check In / Out`** users se shuru mein check in aur end par check out karwata hai; agar koi zyada der checked in rahe toh alert lagayein, ya phone ki gallery se photo uploads block karein.
+- **Email Recipients:** woh log jinhein har submitted form ki copy milti hai: app user, assigned contractor, **Managers 1–3**, **Clients 1–3**, aur koi bhi aur email jo aap type karein.
 
-> **Show a site map in the app:** Form mein **`Site Info`** field daalein, site ko map assign karein, aur **`Site Detail`** page par mobile sharing ON karein (**phone icon green ho jata hai**). Yeh **ek-ek site** par alag se hota hai.
+> **Show a site map in the app:** form mein ek **`Site Info`** field add karein, site par ek map assign karein, phir **Site Detail** page par mobile sharing ON karein (**phone icon green ho jata hai**). Yeh **ek waqt mein ek site** par hota hai.
 
-> **Tip:** Agar form ko specific logon tak mehdood karna ho, toh pakka karein ke **`everyone`** option selected **na** ho — warna woh aapke chune hue logon ko override kar dega!
+> **Tip:** kisi form ko specific logon tak limit karne ke liye pakka karein ke **`"everyone"`** option selected na ho. Warna woh aapke chune hue logon ko override kar deta hai.
 
-**Linked Guides:**
+**GUIDES:**
 - [Form Builder Field Types Explained](https://help.sitefotos.com/articles/form-builder-field-types)
 - [Form Report Links you Receive by Email](https://help.sitefotos.com/articles/form-report-links)
-- [Adding Sites and Managing Site Details](https://help.sitefotos.com/articles/adding-sites)
+- [Adding Sites (Maps and mobile sharing)](https://help.sitefotos.com/articles/adding-sites)
 - [Service Forms and T&M Forms, Step by Step](https://help.sitefotos.com/articles/service-and-tm-forms)
-- [Forms FAQ](https://help.sitefotos.com/articles/forms-faq)
+- [Forms FAQ (Check In / Out)](https://help.sitefotos.com/articles/forms-faq)
 - [Form Emails Aren't Reaching a Shared Mailbox](https://help.sitefotos.com/articles/form-emails-not-reaching-shared-mailbox)
 
 ---
 
-### 8. Step 5: Group Sites With Routes
-**Routes** decide karte hain ke app mein har banda kaun si sites dekhega. Yeh optional hain, lekin jin teams ke paas chand se zyada sites hon woh taqreeban sab routes use karti hain.
+### 5. Group sites with routes
+Routes control karte hain ke har banda app mein kaun si sites dekhta hai. Yeh optional hain, lekin chand sites se zyada rakhne wali taqreeban har team inhein use karti hai.
 
-- **Without routes:** Field users **30 miles** ke andar ki har site dekhte hain aur site ke **geofence** ke andar aate hi check in ya service log kar sakte hain.
-- **With routes:** Ek banda **sirf wohi sites** dekhta hai jo usay assigned routes par mojood hon.
-- **Setup:** Route banayein, naam aur category dein (maslan **`Snow Route`**), uski sites add karein, aur assign karein — ya toh **`Routes`** page se ya **employee profile** se.
-- **Eligibility Rule:** Routes sirf **employees** aur **internal contractors** ko mil sakte hain. **External contractors ko routes nahi mil sakte** kyunke woh apne Sitefotos accounts mein kaam karte hain.
-- **Default Site List:** Employee profile ke **Routes** section mein checkbox: checked rakhein toh assigned routes **plus** nearby site list dono dikhengi; uncheck karein toh **sirf assigned routes** dikhengi.
+- **Without routes:** field users **30 miles** ke andar ki har site dekhte hain aur site ke geofence ke andar aane par check in ya service log kar sakte hain.
+- **With routes:** ek banda sirf wohi sites dekhta hai jo usay assigned routes par hon.
+- Ek route banayein, usay ek naam aur category dein (maslan **`Snow Route`**), uski sites add karein aur assign karein. Assign ya toh **Routes** page se karein ya employee ke profile se.
+- Routes **employees aur internal contractors** ko ja sakte hain. Yeh **external contractors ko nahi ja sakte**, jo apne khud ke Sitefotos accounts mein kaam karte hain.
+- **Default Site List** *(employee ke profile ke Routes section mein mojood checkbox)*: assigned routes plus nearby site list dikhane ke liye checked chhor dein; sirf assigned routes dikhane ke liye uncheck karein.
 
-**Linked Guides:**
+**GUIDES:**
 - [Routes](https://help.sitefotos.com/articles/routes)
 - [Routes: Drive Times](https://help.sitefotos.com/articles/routes-drive-times)
-- [Limit Which Sites an Employee Can See (Mobile App and Website)](https://help.sitefotos.com/articles/limit-employee-site-access)
+- [Limit Which Sites an Employee Can See](https://help.sitefotos.com/articles/limit-employee-site-access)
 
 ---
 
-### 9. Step 6: Get Your Team on the Mobile App
-**Mobile App mein koi password nahi hota.** Har banda apne **email address** aur aapki **Company ID** se sign in karta hai.
+### 6. Get your team on the mobile app
+**App mein koi passwords nahi hote.** Har koi apne email address aur aapki **Company ID** se sign in karta hai.
 
-- Aapki **Company ID** (aur chhoti **Short ID**) **`Settings > Profile`** par copy button ke saath milti hai — poori team ke liye yeh **ek hi ID** hoti hai.
-- Ek shared email kaam kar sakta hai, lekin best yeh hai ke **har bande ka apna employee record** banayein aur woh apni email se sign in kare — is se har check-in, photo, aur service sahi bande se tag hoti hai.
-- Password sirf **website** ke liye hota hai.
-- **Field flow:** App mein site kholein → **Check in** → photos ke saath form complete karein → **Submit**.
+- Aapki **Company ID** *(aur chhoti **Short ID**)* **`Settings > Profile`** par copy button ke saath milti hai. Yeh aapki poori team ke liye ek hi hoti hai.
+- Ek shared email kaam kar sakta hai, lekin har bande ka apna employee record banayein aur unhein us email se sign in karwayein. Phir har check-in, photo aur service sahi bande se juri rehti hai.
+- Sirf website ek password use karti hai.
+- Field mein: ek site kholein, check in karein, photos ke saath form complete karein, aur submit karein.
 
-**Linked Guides:**
+**GUIDES:**
 - [Signing in to the Sitefotos Mobile App](https://help.sitefotos.com/articles/mobile-app-sign-in)
-- [Checking in, Completing forms, and Adding Photos On Site](https://help.sitefotos.com/articles/complete-a-form-on-site)
+- [Checking in, Completing Forms, and Adding Photos On Site](https://help.sitefotos.com/articles/complete-a-form-on-site)
 - [Clearing Out of a Form or Site You Are Checked Into](https://help.sitefotos.com/articles/clear-out-of-a-form)
 - [Why is a Site or Form Not Showing in the Mobile App?](https://help.sitefotos.com/articles/site-or-form-not-showing)
 - [Camera Not Working in the Mobile App](https://help.sitefotos.com/articles/camera-not-working)
 
 ---
 
-### 10. Step 7: Review What Comes Back
-Field se aane wali har submission **3 jagahon** par milti hai, aur har jagah ek alag sawal ka jawab deti hai:
+### 7. Review what comes back
+Har submission **teen (3) jagahon** par available hoti hai, aur har jagah ek alag sawal ka jawab deti hai:
 
-| Where | Yeh Kya Jawab Deta Hai | Aap Yahan Kya Kar Sakte Hain |
+| Where | What it answers | What you can do |
 | :--- | :--- | :--- |
-| **Service History** | Kaun si services huin, kahan huin, kis ne aur kab kein | Service rows ko **approve**, **reject**, aur manage karein. Office staff web se bhi photos ke saath services submit kar sakti hai. |
-| **Reports** | Field se submit hua sab kuch table ki shakal mein | **`Forms Report`:** date range ke andar har submitted form aur uski **PDF**.<br>**`Forms to Table`:** har form field ek column ban jaati hai; ticked items **`COMPLETED`** aur unticked **`NOT COMPLETED`** dikhati hain. |
-| **Livemap** | Is waqt field mein kya ho raha hai | Pichle **1 hafte** tak ki field aur office activity dekhein, filters aur map layers ke saath. |
+| **Service History** | Kaun si services huin, kahan, kis ne aur kab kein | Service rows ko approve, reject aur manage karein. Office staff web se bhi services submit kar sakti hai, photos ke saath. |
+| **Reports** | Field se jo kuch submit hua, table format mein | **`Forms Report`:** date range mein submit hone wala har form, har ek ki PDF ke saath. **`Forms to Table`:** har form field ek column ban jaati hai; checked items **`COMPLETED`** aur unchecked **`NOT COMPLETED`** dikhati hain. |
+| **Livemap** | Is waqt kya ho raha hai | Field aur office se pichle **1 hafte** tak ki activity dekhein, filters aur map layers ke saath. |
 
-- **Report run karne ka path:** **`Reports`** → **`Select Report`** → **Start / End dates** set karein → **`Go`**. Agar report khali lage, toh dates ka range barha (widen) karein.
+Report chalane ke liye: **`Reports > Select Report`** → start aur end dates set karein → **`Go`**. Agar report khali lage, toh dates ko widen karein.
 
-**Linked Guides:**
+**GUIDES:**
 - [Service History Statuses Explained](https://help.sitefotos.com/articles/service-history-statuses)
 - [Reports](https://help.sitefotos.com/articles/reports)
 - [Livemap: Keep Up With your Field Team](https://help.sitefotos.com/articles/live-map)
@@ -274,19 +212,32 @@ Field se aane wali har submission **3 jagahon** par milti hai, aur har jagah ek 
 
 ---
 
-### 11. You're Onboarded When (Basic Operations Complete Checklist)
-Jab yeh **8 points** poore ho jayein, samjhein **Scope 1 (Basic Operations)** ready hai:
+### You're onboarded when
+- [ ] Har site bani hui hai, apni geofence, client aur internal managers ke saath
+- [ ] Roles set hain, aur website use karne wale har employee ke paas ek role hai
+- [ ] Contractors created, linked ya accounts ke saath set hain, aur unki sites assigned hain
+- [ ] Aapke resource items mojood hain, har ek par sahi Service Type ke saath
+- [ ] Har active site par kam az kam ek form hai, email recipients set ke saath
+- [ ] Routes assigned hain, agar aap unhein use karte hain
+- [ ] Har crew member ne sign in karke ek test form submit kar diya hai
+- [ ] Test **Service History**, **Reports** aur **Livemap** mein dikh raha hai
 
-- [ ] Har site bani hui hai — apni **geofence**, **client**, aur **internal managers** ke saath
-- [ ] **Roles** set hain, aur website use karne wale har employee ke paas apna role hai
-- [ ] **Contractors** created/linked hain (ya unhein accounts mile hue hain) aur unhein sites assigned hain
-- [ ] Aapke **Resource Catalog** items mojood hain, har ek par sahi **`Service Type`** laga hai
-- [ ] Har active site par kam az kam ek **form** laga hai, **email recipients** set hain
-- [ ] **Routes** assigned hain (agar aap routes use karte hain)
-- [ ] Har crew member ne sign in karke ek **test form** submit kar diya hai
-- [ ] Woh test submission **`Service History`**, **`Reports`**, aur **`Livemap`** mein nazar aa rahi hai
+> **Ready for more?** **Pricing Modules** isi setup par build karke estimates, proposals, pricing contracts, work orders, time tracking aur accounting add karta hai.
 
-> **Ready for more?** **Pricing Modules (Scope 2)** isi setup par aage build karta hai taake estimates, proposals, pricing contracts, work orders, time tracking, aur accounting shamil ho sakein.
+---
+
+### Basic Operations at a glance
+Steps `1` se `5` website par ek baar set up hote hain. Step `6` field mein hota hai, aur Step `7` par aap results review karte hain.
+
+| Stage | Step | Key Details (Exact PDF Summary) |
+| :--- | :--- | :--- |
+| **SET UP IN THE WEBSITE** | **1 · Sites** *(One at a time, bulk upload, Bulk Actions)* | Geofence aur Site Detail · Internal Managers (up to 3) |
+| **SET UP IN THE WEBSITE** | **2 · People** *(Roles first, then records)* | Employees: field crew aur web users + roles · Companies: woh organizations jin se log belong karte hain · Contractors: internal (your Company ID) ya external · Clients: up to 3 per site |
+| **SET UP IN THE WEBSITE** | **3 · Resource Catalog** *(Items your forms will show)* | Item Name: jo crew dekhti hai · Service Type: service ko pricing se jorta hai |
+| **SET UP IN THE WEBSITE** | **4 · Forms** *(Last setup step: no form, no site in the app)* | Service aur Material fields → Service History · Text, checklist aur photo fields → Reports · Who can use it, which sites, check in/out · Email Recipients get a copy |
+| **SET UP IN THE WEBSITE** | **5 · Routes** *(Optional: limits what each person sees)* | Sirf employees aur internal contractors · No routes: 30 miles ke andar ki saari sites |
+| **IN THE FIELD** | **6 · Mobile App** *(Email + Company ID, no password)* | Check in → complete form → photos → submit |
+| **REVIEW** | **7 · Reporting** *(Three views of every submission)* | Service History: approve, reject, manage · Reports: Forms Report, Forms to Table · Livemap: pichle 1 hafte tak ki activity |
 
 ---
 
@@ -296,104 +247,53 @@ Jab yeh **8 points** poore ho jayein, samjhein **Scope 1 (Basic Operations)** re
 - **PDF:** [Sitefotos Onboarding Flow 2 · Pricing Modules (v2 PDF)](./pdfs/chris-flows/Sitefotos_Onboarding_Flow_2_Pricing_Modules_v2.pdf)
 - **Last Updated:** Version 2 · Last verified December 19, 2026
 
-### 1. Quick Summary (Asaan Lafzon Mein)
-**Scope 2 of 3 (`Pricing Modules`)** un teams ke liye hai jo Sitefotos mein **mukammal pricing, invoicing aur contractor billing** chalana chahti hain: job estimate banana → branded proposal bhejna → accepted estimate se pricing contract ya work order banana → aur field reports se client invoices aur contractor bills generate karna. Yeh sab ek mukammal **Basic Operations (Scope 1)** setup par build hota hai.
+### Overview: Pricing Modules (Scope 2 of 3)
+**From price list to estimate, contract, field service and invoice** *(Version 2 · Last verified Dec 19, 2026)*
 
-> **The Whole Flow in One Line:**  
-> **Resource Catalog** banayein → **Estimates** mein jobs price karein → **Proposals** bhejein → acceptance par **Pricing Contracts** ya **Workorders** generate karein → crews services report karein → **Service History** mein review karein → **Invoices** aur **Bills** mein consolidate karein → **QuickBooks** bhejein ya export karein.  
-> *(Agar aap pricing Sitefotos ke bahar karte hain, toh Estimates aur Proposals skip karke seedhe Pricing Contracts aur Workorders bana sakte hain!)*
+| 1 · Basic Operations | 2 · Pricing Modules *(Current)* | 3 · Full Suite |
+| :--- | :--- | :--- |
+| Complete this first | Estimates, contracts, work orders, time tracking, accounting | Adds Snow Command Center 2, observations, integrations |
 
-#### The One Idea That Makes Pricing Work: Service Types
-Sitefotos kisi bhi service ko **`Service Types`** match karke price karta hai. Crew form par **Item Name** tap karti hai; woh item ek **Service Type** se belong karta hai; pricing contract mein ussi **Service Type** ki row hoti hai; aur **Service History** us row se service ko price karti hai. **Agar Service Types match nahi karenge, toh service price nahi hogi (`$0` / no price).**
+- **Who this is for:** Un teams ke liye jo chahti hain ke Sitefotos unka kaam price kare: job estimate karein, proposal bhejein, usay contract ya work order mein badlein, aur field reports se clients ko bill aur contractors ko pay karein. Yahan sab kuch ek complete shuda **Basic Operations** setup par build hota hai.
 
-```mermaid
-flowchart LR
-    A["Form item: PLOW LOTS"] --> B["Service Type: Push Lots"]
-    B --> C["Contract row: Push Lots ($/push)"]
-    C --> D["Service History: Priced Row"]
-```
+> **The whole flow in one line:**  
+> Resource Catalog set up karein → Estimates mein jobs price karein → Proposals bhejein → acceptance par Pricing Contracts ya Workorders generate karein → crews services report karein → unhein Service History mein review karein → Invoices aur Bills mein consolidate karein → QuickBooks bhejein ya export karein.  
+> Agar aap jobs Sitefotos ke bahar price karte hain, toh Estimates aur Proposals skip karein aur seedhe Pricing Contracts aur Workorders banayein.
 
----
+> **The one idea that makes pricing work: Service Types**  
+> Sitefotos kisi service ko **Service Types** match karke price karta hai. Crew form par ek Item Name tap karti hai; woh item ek Service Type se belong karta hai; pricing contract mein ussi Service Type ki row hoti hai; Service History us row se service ko price karti hai.  
+> **`Form item: PLOW LOTS` → `Service Type: Push Lots` → `Contract row: Push Lots · $/push` → `Service History: priced row`**  
+> Agar Service Types match nahi kartin, toh service price nahi hoti.
 
-### 2. Visual Workflow (Pricing Modules at a Glance)
-Steps `1` se `7` ek baar **Set Up Pricing** mein configure hote hain. Uske baad field mein report hone wali har service Steps `8` se `10` follow karti hai.
-
-```mermaid
-flowchart TD
-    subgraph SETUP["SET UP PRICING (Steps 1-7)"]
-        P1["1. Resource Catalog: Cost, price and Service Type on every item"]
-        P2["2. Estimates: Every line needs a Service Type"]
-        P3["3. Proposals: Send, revise, Accept & Sign"]
-        P4["4. Pricing Contracts: Client side and Contractor side"]
-        P5["5. Workorders: From estimates, by hand, or on a schedule"]
-        P6["6. Pay Rates: Most specific rate wins"]
-        P7["7. Time Tracking: Burden, overtime, payroll period"]
-        P1 --> P2 --> P3 --> P4 --> P5 --> P6 --> P7
-    end
-
-    subgraph FIELD["IN THE FIELD"]
-        SF["Services Reported: Forms, work orders, mobile app"]
-    end
-
-    subgraph BILLING["REVIEW AND BILL (Steps 8-10)"]
-        P8["8. Service History: Logged -> Approved -> Locked"]
-        P9["9. Accounting: Invoices for clients, Bills for contractors"]
-        P10["10. QuickBooks: Sites, clients, contractors, items linked"]
-        P8 --> P9 --> P10
-    end
-
-    P7 --> SF --> P8
-
-    P1 --> L1["QuickBooks sync, Import .xlsx, or New Item"]
-    P2 --> L2A["Snow & Ice / Recurring -> Pricing Contracts"]
-    P2 --> L2B["One-Time Project -> Workorders"]
-    P3 --> L3A["Templates, sections, colors"]
-    P3 --> L3B["Client accepts, rejects or requests revision"]
-    P4 --> L4A["Row Service Type = form item Service Type"]
-    P4 --> L4B["Tiers, seasonal and monthly installments"]
-    P5 --> L5A["Standard or Parent/Child"]
-    P5 --> L5B["NTE limits for client and contractor"]
-    P6 --> L6["Trade + Service Type + Equipment -> ... -> Default"]
-    P7 --> L7["Detail, Employee, Services, Time Clock views"]
-    SF --> LSF["Priced automatically from contracts"]
-    P8 --> L8A["Events, snow totals, people and hours"]
-    P8 --> L8B["Contractor service summaries"]
-    P9 --> L9A["Payment terms: contract -> client/contractor -> default"]
-    P9 --> L9B["Email, PDF, Payment Settlement"]
-    P10 --> L10["Export To QB"]
-```
+> **Gather this before you start.**
+> - **Price list:** cost aur price ke saath aapki services, materials aur equipment, ya aapki QuickBooks Online item list.
+> - **Client terms:** har client kaise pay karta hai: per push, per event, per service, per hour, seasonal ya monthly.
+> - **Contractor rates:** aap har subcontractor ko service ke hisaab se kya pay karte hain.
+> - **Payment terms and accounting:** aapke default terms (`Net 15`, `Net 30`…) aur aap kaun sa accounting system use karte hain.
 
 ---
 
-### 3. Gather This Before You Start
-| Requirement | Kya Taiyar Rakhein |
+### 1. Build the full Resource Catalog
+Basic Operations mein aapne sirf woh add kiya tha jo aapke forms ko chahiye tha. Ab har item ko ek **cost**, ek **price** aur sahi **`Service Type`** chahiye.
+
+#### Pick the fastest path
+| If the customer… | Do this |
 | :--- | :--- |
-| **Price list** | Services, materials, aur equipment ki **cost** aur **price**, ya aapki **QuickBooks Online** item list. |
-| **Client terms** | Har client kaise pay karta hai: **per push**, **per event**, **per service**, **per hour**, **seasonal**, ya **monthly**. |
-| **Contractor rates** | Har subcontractor ko service ke hisaab se aap kya pay karte hain. |
-| **Payment terms & accounting** | Default payment terms (**Net 15**, **Net 30**, etc.) aur aap kaun sa accounting system use karte hain. |
+| **Uses QuickBooks Online** | Pehle QuickBooks connect karein (step 10), phir Resource Catalog toolbar par **`QuickBooks`**, **`Sync`** click karein, aur items import karein. Phir har imported item ko ek **`Service Type`** dein. Items dubara create karne se syncing zyada aasaan hai. |
+| **Uses other accounting software** | **`Import`** click karein, template download karein aur ek **`.xlsx`** file upload karein. Required columns: **`Category`**, **`Trade`**, **`Service Type`**, **`Item Name`**, **`Unit`**, **`Price`** aur **`Start Date`**. |
+| **Is starting fresh** | **`New Item`** click karein aur **`Trade`**, **`Service Type`**, **`Item Name`**, **`Category`**, **`Unit`**, **`Cost`**, **`Price`** aur **`Tax`** fill karein. |
 
----
-
-### 4. Step 1: Build the Full Resource Catalog
-Basic Operations mein aapne sirf woh items add kiye thay jo forms ko chahiye thay. Ab har item par **cost**, **price**, aur sahi **`Service Type`** zaroori hai.
-
-#### Pick the Fastest Path
-| Agar Customer... | Yeh Karein |
+#### Resource Catalog Fields
+| Field | Description |
 | :--- | :--- |
-| **QuickBooks Online use karta hai** | Pehle QuickBooks connect karein (Step 10), phir Resource Catalog toolbar par **`QuickBooks`** → **`Sync`** click karke items import karein. Phir har imported item ko ek **`Service Type`** dein. Syncing khud dubara items banane se kahin aasaan hai. |
-| **Koi aur accounting software use karta hai** | **`Import`** click karein, template download karein, aur **`.xlsx`** file upload karein. Required columns: **`Category`**, **`Trade`**, **`Service Type`**, **`Item Name`**, **`Unit`**, **`Price`**, aur **`Start Date`**. |
-| **Bilkul naya (fresh) start kar raha hai** | **`New Item`** click karein aur **`Trade`**, **`Service Type`**, **`Item Name`**, **`Category`**, **`Unit`**, **`Cost`**, **`Price`**, aur **`Tax`** fill karein. |
+| **Category** | **Service**, **Equipment**, **Material** ya **Labor**. Equipment aur materials ko ek service item ke saath attach kiya ja sakta hai. |
+| **Service Types** | `Resources` ke niche unka apna page hai. Jitni chahiyein **`Add Service Type`** se banayein. |
+| **Client / Site** | Optional. Kisi client ya site se bandha item sirf wahin dikhta hai. Item ko har jagah use karne ke liye inhein khali chhor dein. |
+| **Estimator** | Resource Catalog toolbar button jo one-time project estimates ke liye items set up karta hai. |
 
-#### Catalog Fields & Controls
-- **Category:** **`Service`**, **`Equipment`**, **`Material`**, ya **`Labor`**. Equipment aur materials ko kisi service item ke saath attach kiya ja sakta hai.
-- **Service Types:** **`Resources`** ke niche apna dedicated page hai — **`Add Service Type`** se jitni chahein banayein.
-- **Client / Site (Optional):** Agar kisi item ko specific client ya site se bandha jaye toh woh sirf wahin dikhta hai. Har jagah use karne ke liye khali chhor dein.
-- **Estimator:** Resource Catalog toolbar ka button jo one-time project estimates ke liye items setup karta hai.
+> **Tip:** machine ke hisaab se bill hone wale hourly ya time and material work ke liye har machine par woh equipment attached rakh kar ek service item banayein *(for example `Plow with Skid Steer`)*.
 
-> **Tip:** Agar aap hourly ya time-and-material (T&M) kaam machine ke hisaab se bill karte hain, toh har machine ke liye ek alag service item banayein jis mein woh equipment attached ho (maslan **`Plow with Skid Steer`**).
-
-**Linked Guides:**
+**GUIDES:**
 - [Resource Catalog: Creating and Managing Items](https://help.sitefotos.com/articles/resource-catalog-creating-and-managing-items)
 - [Resource Catalog: How to Import Data](https://help.sitefotos.com/articles/resource-catalog-how-to-import-data)
 - [New Release: Resource Catalog, Estimates & Proposal Builder](https://help.sitefotos.com/articles/new-release-resource-catalog-estimates-and-proposal-builder)
@@ -401,80 +301,80 @@ Basic Operations mein aapne sirf woh items add kiye thay jo forms ko chahiye tha
 
 ---
 
-### 5. Step 2: Price Jobs in Estimates
-Path: **`Maps & Estimates > Estimates`**. Kaam ke mutabiq estimate type choose karein — **yahi type decide karti hai ke accepted estimate aage kya banayega:**
+### 2. Price jobs in Estimates
+`Maps & Estimates > Estimates`. Jo kaam se match kare woh estimate type chunein. Type decide karti hai ke accepted estimate kya create karta hai:
 
-| Estimate Type | Kis Kaam Ke Liye | Accepted Hone Par Kya Banta Hai |
+| Estimate type | Use it for | When accepted, it creates |
 | :--- | :--- | :--- |
-| **Snow & Ice Contract** | Snow work: per push, per event, ya seasonal | **Pricing Contracts** |
-| **Recurring Service Contract** | Snow ke ilawa scheduled, bar-bar hone wala kaam | **Pricing Contracts** |
-| **One-Time Project** | Ek single job (**Project Estimator**) | **Workorders** (Standard ya Parent/Child) |
+| **Snow & Ice Contract** | Snow work: per push, per event ya seasonal | **Pricing Contracts** |
+| **Recurring Service Contract** | Snow ke ilawa scheduled, baar-baar hone wala kaam | **Pricing Contracts** |
+| **One-Time Project** | Ek single job (Project Estimator) | **Workorders** (standard ya Parent/Child) |
 
-- Har line par **`Service Type`** zaroori hai — yahi field work ko is pricing se link karta hai.
-- Resource Catalog se items pick karein, ya sirf is estimate ke liye one-time item add karein (optional: catalog mein save kar lein).
-- Har job ke hisaab se **`Unit`**, **`Quantity`**, **`Unit Cost`**, aur **`Margin %`** adjust karein. **AI box** mein written description likh kar bhi estimate draft karwa sakte hain.
-- Measured snow bids ke liye property ko **`Map Builder`** mein measure karein aur **`Snow Bidder`** mein price karein (**Per Push**, **Per Event**, **Seasonal**, ya **Time & Materials**).
+- Har line ko ek **`Service Type`** chahiye. Yahi cheez field ke kaam ko wapas is pricing se link karti hai.
+- Apne Resource Catalog se items pick karein, ya sirf is estimate ke liye ek one-time item add karein *(aur optionally catalog mein save karein)*.
+- Har job par **`Unit`**, **`Quantity`**, **`Unit Cost`** aur **`Margin %`** adjust karein. Ek AI box aapke review ke liye likhi hui description se estimate draft kar sakta hai.
+- Measured snow bids ke liye property ko **`Map Builder`** mein measure karein aur **`Snow Bidder`** mein price karein (**Per Push**, **Per Event**, **Seasonal** ya **Time & Materials**).
 
-**Linked Guides:**
+**GUIDES:**
 - [Estimates: Creating Estimates and Emailing Proposals](https://help.sitefotos.com/articles/estimates-and-emailing-proposals)
 - [Maps & Snow Bidder](https://help.sitefotos.com/articles/maps-estimates)
 
 ---
 
-### 6. Step 3: Send Proposals
-Saved estimate ko ek branded **Proposal** mein badlein jisay client online **Accept & Sign** kar sake:
+### 3. Send Proposals
+Ek saved estimate ko branded proposal mein badlein jisay client online accept aur sign kar sake.
 
-- Estimate kholein aur **`Proposal`** click karein. Sections edit karein (**cover, scope of work, assumptions, exclusions, terms, acceptance**), colors badlein, aur attachments lagayein — live preview saath-saath result dikhata hai.
-- **Master Template Strategy:** Saare standard clauses ke saath ek master template bana lein, aur jis job mein koi section na chahiye ho usay **eye icon** se hide kar dein.
-- **`Save Draft`** → **`Send Proposal`** click karein. Client ko email link milta hai jahan se woh **Accept & Sign**, **Reject**, **Request Revision**, ya **PDF download** kar sakta hai.
-- **Estimate Lock Rule:** Proposal send hote hi estimate **lock** ho jata hai. Prices sirf **`Estimates`** page par badalti hain; **`Proposals`** page status track karta hai aur aapko proposal view/edit karne, estimate kholne, sent PDF download karne, ya link copy karne deta hai.
+- Estimate kholein aur **`Proposal`** click karein. Sections edit karein (**cover, scope of work, assumptions, exclusions, terms, acceptance**), colors badlein aur attachments lagayein. Live preview result dikhata hai.
+- Apne saare standard clauses ke saath ek master template banayein, phir jis job ko jin sections ki zaroorat na ho unhein **eye icon** se hide karein.
+- **`Save Draft`**, phir **`Send Proposal`**. Client ko ek email link milta hai aur woh **Accept & Sign**, **Reject**, **Request Revision** ya PDF download kar sakta hai.
+- Send hone ke baad, estimate lock ho jata hai. Prices sirf **`Estimates`** page par badalti hain; **`Proposals`** page status track karta hai aur aapko proposal view ya edit karne, estimate kholne, sent PDF download karne ya link copy karne deta hai.
 
-**Linked Guides:**
+**GUIDES:**
 - [Estimates: Creating Estimates and Emailing Proposals](https://help.sitefotos.com/articles/estimates-and-emailing-proposals)
 - [Proposals, Templates and Revisions](https://help.sitefotos.com/articles/proposals-templates-revisions)
 
 ---
 
-### 7. Step 4: Manage Pricing Contracts
-Ek **Pricing Contract** Sitefotos ko batata hai ke kisi site par har service ki qeemat kya hai: **client se kya charge karna hai** aur **contractor ko kya pay karna hai**.
+### 4. Manage Pricing Contracts
+Ek pricing contract Sitefotos ko batata hai ke kisi site par har service ki qeemat kya hai: aap client se kya charge karte hain, aur contractor ko kya pay karte hain.
 
-- **From an accepted estimate:** **`Estimates`** page se contract generate karein — yeh automatic us client aur contractors ko assign hota hai jo estimate par chune gaye thay.
-- **From scratch:** **`Pricing Contracts > Add Pricing Contract`** (Required: **contract dates**, **role**, **site**, aur **trade**).
-- **Two Sides (2 Contracts):** Ek **Client contract** (jo aap charge karte hain) aur ek **Contractor contract** (jo aap pay karte hain). Dono ko same dates aur service rows dein.
-- **Service Type Match:** Har row ka **`Service Type`** us item ke `Service Type` se match kare jo crews is site par form mein use karti hain. *(Maslan: row par `Push Lots` likha hai aur form item `SNOW REMOVAL 2027 > PLOW LOTS` `Push Lots` se belong karta hai — toh har `PLOW LOTS` service ussi row se price hogi.)*
-- **Units:** **`Per Push`**, **`Per Event`**, **`Per Service`**, **`Per Hour`**, **`Per Inch`**, **`Per Season`**, aur **`Per Month`**.
-- **Tier Pricing:** Snow-depth bands ke liye **`Lo`** aur **`Hi`** use karein — lekin har tier ka **`Service Type` same** hona chahiye warna price ghalat aayegi ya miss hogi.
-- **Seasonal & Monthly Contracts (`Per Season` / `Per Month`):** Installments par automatic invoices aur bills generate kar sakte hain. Matching field services phir bhi Service History mein **`$0`** par dikhti hain taake double billing na ho.
+- **From an accepted estimate:** **`Estimates`** page se contract generate karein. Yeh estimate par chune gaye client aur contractors ko assign ho jata hai.
+- **From scratch:** **`Pricing Contracts > Add Pricing Contract`**. Required: **contract dates, role, site aur trade**.
+- **Two sides:** ek **Client contract** (aap kya charge karte hain) aur ek **Contractor contract** (aap kya pay karte hain). Dono ko same dates aur service rows dein.
+- Har row par **`Service Type`** ko us item ki `Service Type` se match karein jo crews us site par form mein use karti hain. *Example: row `Push Lots` kehti hai; form item `SNOW REMOVAL 2027 > PLOW LOTS` `Push Lots` se belong karta hai; har `PLOW LOTS` service ussi row se price hoti hai.*
+- **Units:** `Per Push`, `Per Event`, `Per Service`, `Per Hour`, `Per Inch`, `Per Season` aur `Per Month`.
+- **Tier pricing:** same Service Type par **Lo** aur **Hi** snow-depth bands use karein. Har tier ko same Service Type use karni zaroori hai, warna price ghalat ya missing hogi.
+- **Seasonal and monthly contracts (`Per Season` or `Per Month`):** installments mein automatic invoices aur bills generate kar sakte hain. Matching services phir bhi Service History mein **`$0`** par dikhti hain, isliye koi cheez do baar bill nahi hoti.
 
-> **Tip:** Ek hi site aur trade ke liye **2 contracts ki dates overlap nahi ho saktin**. Naya contract start karne se pehle purana end karein.
+> **Tip:** same site aur trade ke liye do contracts ki dates overlap nahi ho saktin. Naya shuru hone se pehle purane wale ko end karein.
 
-**Linked Guides:**
+**GUIDES:**
 - [Pricing Contracts](https://help.sitefotos.com/articles/pricing-contracts)
-- [Pricing, Invoicing and Billing, Phase 1: Pricing Contracts and How Services Are Priced](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1)
+- [Pricing, Invoicing and Billing, Phase 1](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1)
+- [Resource Catalog: How Items Connect](https://help.sitefotos.com/articles/resource-catalog-creating-and-managing-items)
 
 ---
 
-### 8. Step 5: Dispatch Workorders
-Ek **Work Order** kisi specific site par specific job kisi specific bande ko bhejta hai — apne schedule, price, aur status ke saath.
+### 5. Dispatch Workorders
+Ek work order kisi specific site par ek specific job kisi specific person ko bhejta hai, apni schedule, price aur status ke saath.
 
-#### Workorders Banane Ke 3 Tareeqay
-1. Accepted **One-Time Project** estimate se.
-2. **`Workorders`** page par: **`New Work Order`** ya **`New Parent/Child Work Order`**.
-3. Repeating schedule par: **`Schedules > Add Schedule`**.
+#### Three ways to create them
+1. Ek accepted **One-Time Project** estimate se.
+2. `Workorders` page par: **`New Work Order`** ya **`New Parent/Child Work Order`**.
+3. Ek repeating schedule par: **`Schedules > Add Schedule`**.
 
-#### Standard vs Parent/Child Work Order
-| Feature | Standard | Parent / Child |
+| Feature | Standard | Parent/Child |
 | :--- | :--- | :--- |
-| **What it is** | Ek work order jis mein saari services hoti hain | Ek parent project jo task-by-task **child work orders** mein split hota hai |
-| **Assigned to** | Ek employee ya ek contractor | Har child apne vendor ko, apni alag price aur **NTE** ke saath |
-| **Billing** | Complete hone par | Har child apni completion par **foran bill** ho sakta hai; client invoice tab banta hai jab **saare children complete** ho jayein |
+| **What it is** | Ek work order tamam services ke saath | Ek parent project jo child work orders mein split hota hai, har task par ek |
+| **Assigned to** | Ek employee ya contractor | Har child apne vendor ko, apni price aur NTE ke saath |
+| **Billing** | Complete hone par | Har child complete hone par bill ho sakta hai; client invoice har child complete hone ke baad banta hai |
 
-- **NTE (Not To Exceed):** Optional client aur contractor cost limits jo submit ke waqt pricing control karti hain.
-- **6 Statuses:** **`Scheduled`** (apni date tak app se hidden), **`Open`**, **`Paused`**, **`In Progress`**, **`Completed`**, aur **`Cancelled`**. Aap khud sirf **`Completed`** aur **`Cancelled`** set karte hain — baaki system handle karta hai.
-- **Visibility Rule:** Contractor ko work order tabhi dikhega jab uski company **site par bhi assigned** ho.
-- **Other work order systems:** **ServiceChannel**, **FMPilot**, aur **Corrigopro** ke work orders seedhe Sitefotos mein flow kar sakte hain (Full Suite Integrations dekhein).
+- **NTE (Not To Exceed):** optional client aur contractor limits jo work order submit hone par pricing govern karti hain.
+- **Statuses:** `Scheduled` (apni date tak hidden), `Open`, `Paused`, `In Progress`, `Completed` aur `Cancelled`. Aap sirf **`Completed`** aur **`Cancelled`** set karte hain; baaki system handle karta hai.
+- Ek contractor ko work order sirf tab dikhta hai jab unki company us site par bhi assigned ho.
+- **Other work order systems:** ServiceChannel, FMPilot aur Corrigopro work orders Sitefotos mein flow kar sakte hain *(Full Suite, Integrations dekhein)*. Aapke Sitefotos contact aapke saath mil kar yeh set up karte hain.
 
-**Linked Guides:**
+**GUIDES:**
 - [Generating Work Orders from Estimates](https://help.sitefotos.com/articles/generating-work-orders-from-estimates)
 - [Work Order Statuses and Scheduled Dates](https://help.sitefotos.com/articles/work-order-statuses)
 - [Why a Contractor is Missing Work Orders](https://help.sitefotos.com/articles/contractor-cant-see-work-order)
@@ -483,114 +383,130 @@ Ek **Work Order** kisi specific site par specific job kisi specific bande ko bhe
 
 ---
 
-### 9. Step 6: Set Pay Rates and Understand How Services Get Priced
-Jab kisi kaam ko koi pricing contract cover nahi kar raha ho toh **Pay Rates** tay karte hain ke employees aur contractors ko kya pay karna hai. Employee ya contractor record ke **`Pay Rates`** card mein set karein.
+### 6. Set pay rates and understand how services get priced
+Pay rates decide karti hain ke jab koi contract kaam ko cover na kare toh aap logon aur contractors ko kya pay karte hain. Do rules decide karte hain ke kaun si price jeet'ti hai:
 
-#### 2 Rules Decide Which Price Wins
-| Rule 1: Pay Rate Order (Most Specific Wins) | Rule 2: How Service History Prices a Service |
+| Pay rate order *(most specific wins)* | How Service History prices a service |
 | :--- | :--- |
-| 1. **Trade + Service Type + Equipment**<br>2. **Trade + Service Type**<br>3. **Trade**<br>4. **Default rate** | **Employee ne report kiya:** Active **client pricing contract** se price hota hai (employee labor cost Time Tracking mein aati hai).<br><br>**Contractor ne report kiya** (order mein dhoondhta hai):<br>1. Us contractor ka active contract<br>2. All-contractors ko assigned active contract<br>3. Us contractor ka **Pay Rate**<br><br>*(Work order wali services work order ki apni pricing use karti hain.)* |
+| 1. **Trade + Service Type + Equipment**<br>2. **Trade + Service Type**<br>3. **Trade**<br>4. **Default rate**<br><br>*Pay rates employee ya contractor record par **Pay Rates** card mein set karein.* | **Reported by an employee:** active client pricing contract se price hota hai. Employee ki labor cost Time Tracking mein dikhti hai.<br><br>**Reported by a contractor:** Sitefotos is order mein dhoondhta hai:<br>1. us contractor ke liye ek active contract<br>2. all contractors ko assigned ek active contract<br>3. us contractor ka pay rate<br><br>*Work order par services work order ki apni pricing use karti hain.* |
 
-**Linked Guides:**
-- [Employees: Setup](https://help.sitefotos.com/articles/employees-setup)
+**GUIDES:**
+- [Employees: Setup (Pay Rates)](https://help.sitefotos.com/articles/employees-setup)
 - [Pricing Contracts](https://help.sitefotos.com/articles/pricing-contracts)
-- [Pricing, Invoicing and Billing, Phase 1: Pricing Contracts and How Services Are Priced](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1)
-- [Pricing, Invoicing and Billing, Phase 5: Payroll in Time Tracking](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-5)
+- [Pricing, Invoicing and Billing, Phase 1](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-1)
+- [Pricing, Invoicing and Billing, Phase 5](https://help.sitefotos.com/articles/pricing-invoicing-billing-phase-5)
 
 ---
 
-### 10. Step 7: Set Up Time Tracking
-Time Tracking field clock-ins aur activity ko **hours**, **payroll**, aur **labor cost** mein badalta hai. Iske **4 views** hain:
+### 7. Set up Time Tracking
+Time Tracking clock-ins aur field activity ko hours, payroll aur labor cost mein badalta hai. Iske **char (4) views** hain:
 
-| View | Kis Kaam Ke Liye |
+| View | Use it to |
 | :--- | :--- |
 | **Detail View** | Har activity audit karein: kaun, kahan, kaun sa form aur service, aur idle gaps |
-| **Employee View** | Har bande ka payroll: regular, overtime aur total hours, shifts aur total payroll |
-| **Services View** | Report hui services ke revenue ke muqable **labor cost** compare karein |
-| **Time Clock View** | Har clock-in session check karein aur **missed clock-outs** fix karein |
+| **Employee View** | Har bande ke hisaab se payroll dekhein: regular, overtime aur total hours, shifts aur total payroll |
+| **Services View** | Report ki gayi services ke revenue ke muqable labor cost compare karein |
+| **Time Clock View** | Har clock-in session review karein aur missed clock-outs fix karein |
 
-- **`Settings > Time Tracking`** mein **labor burden** (default **`1.20 x gross payroll`**), **overtime rules** (daily, weekly, double time), aur apna **payroll period** set karein.
+**`Settings > Time Tracking`** mein labor burden (default `1.20 x gross payroll`), overtime rules (daily, weekly aur double time) aur apna payroll period set karein.
 
-> **Closing a Pay Period:** Pehle **Detail View** mein audit karein → **Time Clock View** mein punches correct karein → **Services View** mein profitability check karein → phir **Employee View** mein totals approve karein.
+> **Closing a pay period:** **Detail View** mein audit karein, **Time Clock View** mein punches correct karein, **Services View** mein profitability check karein, phir **Employee View** mein totals approve karein.
 
-**Linked Guides:**
+**GUIDES:**
 - [Time Tracking](https://help.sitefotos.com/articles/time-tracking)
 
 ---
 
-### 11. Step 8: Work Service History Like a Pro
-Har priced service invoice ya bill banne se pehle **Service History** se guzarti hai:
+### 8. Work Service History like a pro
+Har priced service invoice ya bill tak pohnchne se pehle **Service History** se guzarti hai.
 
-**`Logged` → `Approved` or `Rejected` → `Locked` → `Invoiced / Billed`**
+**`Logged` → `Approved or Rejected` → `Locked` → `Invoiced / Billed`**
 
-- Services ko **approve**, **reject**, ya **lock** karein — sirf **`Approved`** ya **`Locked`** services hi invoice ya bill par ja saktin hain.
-- Contractors ko pay karne se pehle kaam confirm karwane ke liye **service summary** bhejein.
-- Weather events label karein aur **snow totals** add karein taake depth-based contract tiers sahi price karein — ya **`API Integrations`** ke niche snow totals provider (**Weather Works** ya **TrueWeather**) connect karein.
-- Agar T&M services par crew field mein bhool gayi ho toh **people and hours** office se add karein.
-- Missed service web se log karne ke liye **`New Services`** use karein.
-- Selected services ko **invoices** ya **bills** mein consolidate karein.
+- Services ko **approve, reject ya lock** karein. Sirf approved ya locked services hi invoice ya bill par ja sakti hain.
+- Contractors ko pay karne se pehle unhein unka kaam confirm karne ke liye **service summary** bhejein.
+- Weather events label karein aur **snow totals** add karein taake depth-based contract tiers sahi price hon, ya `API Integrations` ke niche ek snow totals provider (`Weather Works` ya `TrueWeather`) connect karein.
+- Time and material services par **people and hours** add karein agar crew ne field mein miss kar diye hon.
+- **`New Services`** office ko web se missed service log karne deta hai.
+- Selected services ko **invoices ya bills** mein consolidate karein.
 
-**Linked Guides:**
+**GUIDES:**
 - [Service History Statuses Explained](https://help.sitefotos.com/articles/service-history-statuses)
 - [Service History Actions](https://help.sitefotos.com/articles/service-history-actions)
 - [I Can't Create an Invoice or Bill for a $0 Service](https://help.sitefotos.com/articles/cant-create-invoice-or-bill-for-0-service)
 
 ---
 
-### 12. Step 9: Bill and Pay in Accounting
-**`Accounting > Invoices`** se aap clients ko bill bhejte hain; **`Accounting > Bills`** se contractors ko pay karte hain. Dono ka farq (difference) aapka **margin** hai.
+### 9. Bill and pay in Accounting
+`Accounting > Invoices` clients ko bill karta hai; `Accounting > Bills` aapke contractors ko pay karta hai. Dono ka farq aapka margin hai.
 
-- **Creation:** **`Service History`** se banayein (recommended, taake office pehle review kar le) ya **`New Invoice / New Bill`** se. Matching pricing contracts lines ko automatic price karte hain.
-- **Payment Terms Cascade:** Terms is order mein aate hain: **pricing contract ya work order** → **client ya contractor record** (Sitefotos mein set ya QuickBooks se synced) → **`Settings > Accounting Settings`** ka default.
-- **Share:** Email se bhejein, **PDF** export karein, ya **QuickBooks** ko export karein.
-- **Find & Filter:** Totals ke liye **`Show Summary`**, column filters, aur saved views use karein.
-- **Merge:** Ek hi client aur site ke invoices merge karein, ya **`Check for auto-mergeable groups`** se khud dhoondhwayein.
-- **Payment Settlement:** Partial ya full payments record karein — status **`Partially Paid`** aur phir **`Paid`** ho jata hai.
+- Inhein **Service History** se banayein *(recommended, taake office pehle review kar le)* ya **`New Invoice / New Bill`** se. Matching pricing contracts lines ko khud price karte hain.
+- **Payment terms** is order mein aate hain: pricing contract ya work order → client ya contractor record (Sitefotos mein set ya QuickBooks se synced) → `Settings > Accounting Settings` mein mojood default.
+- **Share:** email se bhejein, PDF export karein, ya QuickBooks export karein.
+- **Find and filter:** totals ke liye **`Show Summary`**, column filters aur saved views use karein.
+- Ek hi client aur site ke liye invoices **merge** karein, ya **`Check for auto-mergeable groups`** se khud dhoondhein.
+- **`Payment Settlement`** partial ya full payments record karta hai; status `Partially Paid`, phir `Paid` ho jata hai.
 
-> **Tip:** Kisi bani hui invoice se service line delete **nahi** ho sakti. Us service ko **`Reject`** karein aur dubara banayein.
+> **Tip:** ek invoice se service lines delete nahi ho saktin. Service ko reject karein aur uski jagah dobara banayein.
 
-**Linked Guides:**
-- [Accounting — Invoices & Bills](https://help.sitefotos.com/articles/accounting-invoices-bills)
+**GUIDES:**
+- [Accounting: Invoices & Bills](https://help.sitefotos.com/articles/accounting-invoices-bills)
 - [Payment Terms: Set Defaults and Know Which Terms Apply](https://help.sitefotos.com/articles/payment-terms)
 
 ---
 
-### 13. Step 10: Connect QuickBooks Online
-Integrations waise Full Suite ka hissa hain, lekin **QuickBooks** yahan isliye aata hai kyunke Accounting isi par depend karti hai.
+### 10. Connect QuickBooks Online
+Integrations Full Suite ka hissa hain, lekin QuickBooks yahan aata hai kyunke Accounting isi par depend karti hai.
 
-1. **`API Integrations > QuickBooks > Connect`**, QuickBooks mein sign in karein aur company choose karein. Card par **`Connected`** show hoga.
-2. Har library ko uske apne page par **`QuickBooks`** button se sync karein: **Resource Catalog items**, **Clients**, aur **Contractors**. Jab tak aap **`Sync`** nahi dabayenge wizard khali rahega; jab bhi QuickBooks mein badlao aaye dubara sync karein.
-3. Har **site** ko uske **`Site Detail`** page ke **`API Integrations`** section mein ja kar QuickBooks customer se link karein — yeh **ek-ek site** par hota hai.
+1. **`API Integrations > QuickBooks > Connect`**, QuickBooks mein sign in karein aur company chunein. Card **`Connected`** dikhata hai.
+2. Har library ko uske apne page se **`QuickBooks`** button ke saath sync karein: **Resource Catalog items**, **Clients** aur **Contractors**. Jab tak aap **`Sync`** click na karein wizard khali rehta hai; jab bhi QuickBooks badle dubara sync karein.
+3. Har **site** ko uske **Site Detail** page par `API Integrations` section mein uske QuickBooks customer se link karein. Yeh **ek waqt mein ek site** par hota hai.
 
-| Link | Kaise Link Karein | Extra Step |
+| Link | How | Extra step |
 | :--- | :--- | :--- |
-| **Sites** | Manually, har **Site Detail** page par | None |
+| **Sites** | Manually, har **Site Detail** par | None |
 | **Resource Catalog items** | QuickBooks import wizard | Har item ko ek **`Service Type`** dein |
 | **Clients** | QuickBooks import wizard | None |
 | **Contractors** | QuickBooks import wizard | Agar woh app use karte hain toh unka Sitefotos account banayein ya link karein |
 
-> **Important:** Koi bhi invoice ya bill QuickBooks ko tabhi transfer hota hai jab uski **site**, **client/contractor**, aur **items** teeno linked hon. Two-way sync ON hone par client aur contractor ke payment terms **har 3 ghante** mein QuickBooks se update hote hain.
+> **Important:** koi invoice ya bill QuickBooks ko sirf tab transfer hota hai jab uski **site, client ya contractor, aur items** sab linked hon. Two-way sync ON hone par client aur contractor payment terms har teen (3) ghante mein QuickBooks se update hotin hain.
 
-**Linked Guides:**
+**GUIDES:**
 - [API Integrations](https://help.sitefotos.com/articles/api-integrations)
 - [QuickBooks and Sitefotos Sync](https://help.sitefotos.com/articles/quickbooks-and-sitefotos-sync)
 
 ---
 
-### 14. You're Onboarded When (Pricing Modules Complete Checklist)
-Jab yeh **10 points** poore ho jayein, **Scope 2 (Pricing Modules)** live chalne ke liye ready hai:
+### You're onboarded when
+- [ ] Har catalog item par cost, price aur Service Type hai
+- [ ] Ek estimate proposal ke tor par bhej kar accept ho chuka hai
+- [ ] Har billable site ke paas client aur contractor contracts hain jin ki Service Types uske forms se match karti hain
+- [ ] Workorders, agar use hote hain, bane aur assigned hain
+- [ ] Pay rates aur Time Tracking settings apni jagah par hain
+- [ ] Ek test service Service History mein priced dikh rahi hai
+- [ ] Woh approve ho kar ek invoice aur ek bill mein badal chuki hai
+- [ ] Payment terms sahi tareeqay se aa rahe hain
+- [ ] QuickBooks connected hai aur ek test invoice transfer ho gaya hai, agar use hota hai
 
-- [ ] Har catalog item par **cost**, **price**, aur **`Service Type`** set hai
-- [ ] Kam az kam ek estimate **Proposal** ke tor par send aur accept ho chuka hai
-- [ ] Har billable site par client aur contractor contracts lage hain jinke `Service Types` forms se match karte hain
-- [ ] Workorders (agar use hote hain) created aur assigned hain
-- [ ] **Pay rates** aur **Time Tracking** settings set hain
-- [ ] Ek test service **Service History** mein priced dikh rahi hai
-- [ ] Woh test service approve ho kar ek **Invoice** aur ek **Bill** mein convert ho chuki hai
-- [ ] **Payment terms** sahi fill ho rahe hain
-- [ ] **QuickBooks** connected hai aur ek test invoice transfer ho gaya hai (agar use karte hain)
+> **Ready for more?** **Full Suite** mein Snow Command Center 2, Site Observations aur aapke doosre systems ke saath integrations shamil hote hain.
 
-> **Ready for more?** **Full Suite (Scope 3)** mein **Snow Command Center 2**, **Site Observations**, aur baaki external integrations shamil hoti hain.
+---
+
+### Pricing Modules at a glance
+Pricing ek baar set up karein (steps `1` to `7`). Uske baad, field mein report hone wali har service steps `8` to `10` follow karti hai.
+
+| Stage | Step | Key Details (Exact PDF Summary) |
+| :--- | :--- | :--- |
+| **SET UP PRICING** | **1 · Resource Catalog** *(Cost, price and Service Type on every item)* | QuickBooks sync, Import (.xlsx) ya New Item |
+| **SET UP PRICING** | **2 · Estimates** *(Every line needs a Service Type)* | Snow & Ice / Recurring → Pricing Contracts · One-Time Project → Workorders |
+| **SET UP PRICING** | **3 · Proposals** *(Send, revise, Accept & Sign)* | Templates, sections, colors · Client accepts, rejects ya requests revision |
+| **SET UP PRICING** | **4 · Pricing Contracts** *(Client side and Contractor side)* | Row Service Type = form item's Service Type · Tiers, seasonal aur monthly installments |
+| **SET UP PRICING** | **5 · Workorders** *(From estimates, by hand, or on a schedule)* | Standard ya Parent/Child · Client aur contractor ke liye NTE limits |
+| **SET UP PRICING** | **6 · Pay Rates** *(Most specific rate wins)* | Trade + Service Type + Equipment → … → Default |
+| **SET UP PRICING** | **7 · Time Tracking** *(Burden, overtime, payroll period)* | Detail, Employee, Services, Time Clock views |
+| **IN THE FIELD** | **▸ · Services reported** *(Forms, work orders, mobile app)* | Contracts se automatically priced |
+| **REVIEW AND BILL** | **8 · Service History** *(Logged → Approved → Locked)* | Events, snow totals, people aur hours · Contractor service summaries |
+| **REVIEW AND BILL** | **9 · Accounting** *(Invoices for clients, Bills for contractors)* | Payment terms: contract → client/contractor → default · Email, PDF, Payment Settlement |
+| **REVIEW AND BILL** | **10 · QuickBooks** *(Sites, clients, contractors, items linked)* | Export To QB |
 
 ---
 
@@ -600,139 +516,116 @@ Jab yeh **10 points** poore ho jayein, **Scope 2 (Pricing Modules)** live chalne
 - **PDF:** [Sitefotos Onboarding Flow 3 · Full Suite (v2 PDF)](./pdfs/chris-flows/Sitefotos_Onboarding_Flow_3_Full_Suite_v2.pdf)
 - **Last Updated:** Version 2 · Last verified December 19, 2026
 
-### 1. Quick Summary (Asaan Lafzon Mein)
-**Scope 3 of 3 (`Full Suite`)** un teams ke liye hai jo **Basic Operations (Scope 1)** aur **Pricing Modules (Scope 2)** pehle se chala rahi hain aur ab ek hi desk se storms manage karna chahti hain, site inspections pin karna chahti hain, aur Sitefotos ko dusre systems se jorna chahti hain.
+### Overview: Full Suite (Scope 3 of 3)
+**Snow Command Center 2, Site Observations and integrations** *(Version 2 · Last verified Dec 19, 2026)*
 
-> **How This Scope Is Different:**  
-> Teeno Full Suite modules (**Snow Command Center 2**, **Site Observations**, aur **Integrations**) **bilkul independent** hain. In mein se **sirf wohi set up karein jo aapko chahiye**, aur **kisi bhi order mein**. Har ek ki apni requirements hain, inke beech koi fixed dependency chain nahi hai.
+| 1 · Basic Operations | 2 · Pricing Modules | 3 · Full Suite *(Current)* |
+| :--- | :--- | :--- |
+| Complete this first | Complete this first | Snow Command Center 2, Site Observations, integrations |
 
----
-
-### 2. Visual Workflow (Full Suite at a Glance)
-Teeno independent modules — **Snow Command Center 2** (`A–E`), **Site Observations** (`A–B`), aur **Integrations** (`A–B`) — apni-apni lane mein setup hote hain:
-
-```mermaid
-flowchart TD
-    subgraph SCC2["SNOW COMMAND CENTER 2 (Steps A-E)"]
-        SA["A. Turn it on: Ask your Sitefotos contact"]
-        SB["B. Service Levels: Snow Bidder > Assumptions"]
-        SC["C. Prepare sites: Site Detail or Bulk Actions"]
-        SD["D. Run storms on the desk: Storms open and close themselves"]
-        SE["E. Storm reports: Send to client contacts"]
-        SA --> SB --> SC --> SD --> SE
-
-        SB --> SB1["Triggers and required services"]
-        SB --> SB2["Use Service Types, like contracts"]
-        SC --> SC1["Snow removal trade + Service Level"]
-        SC --> SC2["Contractor, managers, client contacts"]
-        SD --> SD1["Overview, Weather, Sites, Callouts"]
-        SD --> SD2["Escalations -> Create work order"]
-        SD --> SD3["Communication = Conversations"]
-    end
-
-    subgraph OBS["SITE OBSERVATIONS (Steps A-B)"]
-        OA["A. Inspection field: Add to a form and assign it"]
-        OB["B. Site Observations page: Filter, map, export"]
-        OA --> OB
-        OA --> OA1["Photos + map pins in the field"]
-    end
-
-    subgraph INT["INTEGRATIONS (Steps A-B)"]
-        IA["A. API Integrations page: Connect or Enable a provider"]
-        IB["B. API access: Through Sitefotos support"]
-        IA --> IB
-        IA --> IA1["QuickBooks, work order systems, fleet"]
-        IA --> IA2["Weather, AccuSalt, other platforms"]
-    end
-```
+- **Who this is for:** Un teams ke liye jo pehle se **Basic Operations** aur **Pricing Modules** chala rahi hain aur ek desk se storms manage karna chahti hain, site observations capture karna chahti hain, aur Sitefotos ko apne doosre systems se connect karna chahti hain.
+- **How this scope is different:** Yeh teeno modules **bilkul independent** hain. Sirf wohi set up karein jo aapko chahiye, kisi bhi order mein. Har ek ki apni requirements hain, jo niche di gayi hain, lekin inke beech koi fixed flow nahi hai.
 
 ---
 
-### 3. Module 1: Snow Command Center 2 and Conversations
-Har storm ke liye ek hi command desk: forecasts, kin sites ko service chahiye, contractor readiness, client issues, aur har conversation ek jagah.
+### 1. Snow Command Center 2 and Conversations
+Har storm ke liye ek desk: forecasts, kin sites ko service chahiye, contractor readiness, client problems aur unke mutalliq har conversation.
 
-> **First:** **Snow Command Center 2** ko aapke account par ON karwana zaroori hai. Apne **Sitefotos contact** se kahein, phir menu mein dekhne ke liye page refresh karein.
+> **First:** Snow Command Center 2 ko aapke account ke liye turn on karwana zaroori hai. Apne Sitefotos contact se kahein, phir isay menu mein dekhne ke liye page refresh karein.
 
-#### Before Your First Storm (6 Setup Steps)
-1. **Create Service Levels:** **`Snow Bidder > Assumptions > Service Levels`** par jayein. Jitne chahein banayein (maslan **`0" Trigger`**, **`1" Trigger`**, **`2" Trigger`**). Ek service level batata hai ke site ko kab service chahiye aur kaun si services due hain. Service levels bhi contracts ki tarah **`Service Types`** use karte hain taake contract pricing se link rahein.
-2. **Assign Snow Removal Trade:** Har snow site par **`Snow removal`** trade assign karein.
-3. **Assign a Service Level to Every Site:** **`Site Detail`** page se ya **`Sites`** page par **`Bulk Actions`** se kayi sites par ek saath assign karein. Jis site par koi service level nahi hoga system usay **`1"` trigger** samjhega aur desk par **flag** kar dega.
-4. **Check Each Site's People:**
-   - **Contractor contact** jisay storm updates milni chahiye
-   - Site ke **internal managers** *(contractor replies inhein aati hain)*
-   - Ek hi **client company** ke client contacts
-5. **Check Roles:** Dispatchers ke role mein **Snow Command Center 2** permission honi chahiye. Jin users ko **Workorders Add** haq hoga woh **escalations approve** kar sakte hain.
-6. **Review Storm Settings:** Map toolbar par mojood **Storm settings** review karein.
+#### Before your first storm
+1. **Create Service Levels:** `Snow Bidder > Assumptions > Service Levels`. Jitne chahein banayein *(for example `0" Trigger`, `1" Trigger`, `2" Trigger`)*. Ek service level decide karta hai ke site ko service kab chahiye aur kaun si services due hain. Service levels contracts ki tarah `Service Types` use karte hain taake woh aapki contract pricing se link rahein.
+2. Har snow site par **Snow removal** trade assign karein.
+3. Har site par ek **Service Level** assign karein — Site Detail page par ya `Sites` page par **`Bulk Actions`** ke saath kayi sites par ek saath. Baghair level wali site **`1"` trigger** maani jaati hai aur desk par flag ho jaati hai.
+4. Har site ke logon ko check karein: woh contractor contact jisay storms ki khabar milni chahiye, site ke internal managers *(contractor replies inhein jaati hain)* aur ek hi client company se client contacts.
+5. Roles check karein: dispatchers ke role mein Snow Command Center 2 chahiye. Jo users `Workorders` add kar sakte hain woh escalations approve kar sakte hain.
+6. Map toolbar par **Storm settings** review karein.
 
-#### How a Storm Runs (Storm Lifecycle)
-- **Storms run themselves:** Snow forecast aate hi contractors ko forecast emails jaati hain. Jab snow **`24 hours`** ke andar shuru hone wali ho, storm **khud open** hota hai, un sites ko add karta hai jinka forecast unke trigger tak pohnche, aur **readiness requests** bhejta hai. **`12 dry hours`** ke baad storm end hota hai aur jab har site par snowfall estimate aa jaye toh **close** ho jata hai.
-- **The Desk Tabs:** **`Overview`** (attention cards & storm cards), **`Weather`**, **`Sites`** (ek site ek row: ab tak snow, pichli service ke baad snow, status, done vs required services), **`Escalations`**, **`Callouts`** (kis ka readiness reply abhi baaki hai), aur **`Communication`**.
-- **Escalations:** Kisi site ke masle ko report se fix hone tak track karti hain, alag client aur contractor conversations ke saath. Approvers **`Create work order`** se escalation ko seedha work order bana sakte hain. Escalations purane **Service Requests** ki jagah leti hain.
-- **Conversations:** Left menu mein **`Conversations`** wahi **`Communication`** screen hai, saari storms ke liye ek saath. Messages email par reply link ke saath jaate hain, aur **internal notes kabhi email nahi hotin**.
-- **Storm Reports:** Storm close hote hi storm card par **PDF** aa jaati hai. Jab tak aap **`Send to client contacts`** press nahi karte, client ko kuch nahi jaata.
-- **Practice Mode:** Map toolbar par Practice mode **`3 to 60 sites`** par ek practice storm chalata hai taake aapki team bina real emails bheje rehearsal kar sake *(sirf **offseason** mein available hai)*.
+#### How a storm runs
+- **Storms run themselves:** Jab snow forecast hoti hai, contractors ko forecast emails milti hain. Storm khud open hota hai jab `24 hours` ke andar snow shuru ho sakti ho, un sites ko add karta hai jinka forecast unke trigger tak pohnche, aur readiness requests bhejta hai. Yeh `12 dry hours` ke baad end hota hai aur jab har site par snowfall estimate aa jaye toh close ho jata hai.
+- **The desk tabs:** **`Overview`** *(attention chahne wali cheezon ke cards, aur storm cards)*, **`Weather`**, **`Sites`** *(har site ki ek row: snow so far, snow since last service, status, services done against required)*, **`Escalations`**, **`Callouts`** *(abhi kis ka readiness answer baaki hai)* aur **`Communication`**.
+- **Escalations** ek site par kisi masle ko report se fix tak track karti hain, alag client aur contractor conversations ke saath. Approvers **`Create work order`** se ek escalation ko work order mein badal sakte hain. Escalations purani Service Requests ki jagah leti hain.
+- **Conversations** menu mein wahi `Communication` screen hai, tamaam storms ke across. Messages ek reply link ke saath email kiye jaate hain, aur internal notes kabhi send nahi hotin.
+- **Storm reports:** storm close hone par storm card par ek PDF dikhta hai. Jab tak aap **`Send to client contacts`** press nahi karte clients ko kuch nahi jaata.
+- **Practice mode** map toolbar par `3 to 60 sites` par ek practice storm chalata hai taake aapki team bina real emails bheje rehearsal kar sake. Practice mode sirf offseason mein available hai.
 
-**Linked Guides:**
-- [Maps & Snow Bidder](https://help.sitefotos.com/articles/maps-estimates)
-- [Adding Sites and Managing Site Details](https://help.sitefotos.com/articles/adding-sites)
+**GUIDES:**
+- [Maps & Snow Bidder (Assumptions)](https://help.sitefotos.com/articles/maps-estimates)
+- [Adding Sites (Bulk Actions)](https://help.sitefotos.com/articles/adding-sites)
 - [Snow Command Center 2, Phase 1: Getting Ready](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-1-getting-ready)
 - [Creating Service Levels](https://help.sitefotos.com/articles/creating-service-levels)
-- [Snow Command Center 2, Phase 2: Reading the Desk](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-2-reading-the-desk)
-- [Snow Command Center 2, Phase 3: Running a Storm](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-3-running-a-storm)
+- [Phase 2: Reading the Desk](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-2-reading-the-desk)
+- [Phase 3: Running a Storm](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-3-running-a-storm)
 - [Why Hasn't My Storm Started?](https://help.sitefotos.com/articles/why-hasnt-my-storm-started)
-- [Snow Command Center 2, Phase 4: Escalations, Communication and Reports](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-4-escalations-communication-and-reports)
+- [Phase 4: Escalations, Communication and Reports](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-4-escalations-communication-and-reports)
+- [Practice storms (Phase 1, Step 3)](https://help.sitefotos.com/articles/snow-command-center-2-for-vendors-phase-1-getting-ready)
 - [Conversations: Messages, Calls and Notes in One Place](https://help.sitefotos.com/articles/conversations)
 
 ---
 
-### 4. Module 2: Site Observations
-Property par issues (damage, hazards, upsell opportunities) ko site map par pinned photos ke tor par capture karein aur ek hi dashboard mein review karein:
+### 2. Site Observations
+Property par issues (damage, hazards, upsell opportunities) ko site map par pinned photos ke tor par capture karein, phir ek dashboard mein unka review karein.
 
-1. **Check It Is Turned On:** Left menu mein **`Site Observations`** nazar aana chahiye — agar na ho toh Sitefotos support se contact karein.
-2. **Add an Inspection Field:** **`Form Builder`** (`Time Tracking, Services and Materials` ke niche) mein ek **`Inspection`** field form mein daalein, usay Title dein, aur form ka trade set karein. **Sirf `Inspection` field hi Site Observations ko feed karti hai** — aam photo fields alag rehti hain.
-3. **Assign the Form:** Kisi bhi aam form ki tarah un sites par assign karein jahan inspection karni hai.
-4. **In the Field:** Crews photo leti hain aur map par jahan photo li wahin pin drop karti hain (**ek issue per photo**).
-5. **Review on Site Observations Page:** Har site ki ek row hoti hai status counts ke saath. Kisi site ko khol kar uske pins aur photo cards dekhein, title/description/priority set karein, aur **`Gallery`** aur **`Table`** ke beech switch karein.
-6. **Act:** Observations select karein aur **`Group`**, **`Work Order`**, ya **`Report`** (`1` ya `4` photos per page) choose karein. Jo work orders aap banate hain woh **`Workorders`** column mein linked rehte hain.
+1. **Check it is turned on:** Left menu mein `Site Observations` hona zaroori hai. Agar na ho toh Sitefotos support se rabta karein.
+2. **Add an Inspection field** Form Builder mein ek form par (`Time Tracking, Services and Materials` ke niche), usay ek Title dein aur form ka trade set karein. Sirf Inspection field hi Site Observations ko feed karti hai; ordinary photo fields alag rehti hain.
+3. Kisi bhi doosre form ki tarah jin sites par aap inspect karte hain un par **form assign karein**.
+4. **In the field:** crews ek photo leti hain aur site map par jahan li gayi thi wahin ek pin drop karti hain, ek issue per photo.
+5. **Review on the Site Observations page:** status ke hisaab se counts ke saath ek row per site. Uske pins aur photo cards dekhne ke liye site kholein, har observation ka title, description aur priority set karein, aur **Gallery** aur **Table** ke beech switch karein.
+6. **Act:** observations select karein aur **`Group`**, **`Work Order`** ya **`Report`** (`1` ya `4` photos per page) chunein. Jo work orders aap banate hain woh **`Workorders`** column mein linked hote hain.
 
-**Linked Guides:**
+**GUIDES:**
 - [Form Builder Field Types Explained](https://help.sitefotos.com/articles/form-builder-field-types)
-- [Form Builder: Minimum Photos, Inspection Field and Gallery Uploads](https://help.sitefotos.com/articles/form-builder-minimum-photos-inspection-field-and-gallery-uploads)
+- [Form Builder: Inspection Field](https://help.sitefotos.com/articles/form-builder-minimum-photos-inspection-field-and-gallery-uploads)
 - [Site Observations: Review and Act on Field Issues](https://help.sitefotos.com/articles/site-observations)
 
 ---
 
-### 5. Module 3: Integrations (API Integrations)
-Sitefotos ko apne mojooda systems se connect karein — sab kuch **`API Integrations`** page par milta hai:
+### 3. Integrations
+Sitefotos ko un systems se connect karein jo aap pehle se use karte hain. Sab kuch **`API Integrations`** page par rehta hai.
 
-| Type | Page Par Available Providers | Yeh Kya Karta Hai |
+| Type | Available on the page | What it does |
 | :--- | :--- | :--- |
-| **Accounting** | QuickBooks | Invoices, bills, items, clients, aur contractors ka two-way sync *(Pricing Modules dekhein)* |
-| **Work order systems** | ServiceChannel, FMPilot, Corrigopro | Client work orders ko seedha Sitefotos **Workorders** mein laata hai |
-| **Fleet and GPS** | Samsara, GeoTab, LINXUP, (VZ) FleetMatics aur mazeed | **Livemap** aur **Snow Command Center** par vehicle locations |
-| **Weather** | Weather Works, TrueWeather | Snow forecasts aur storm totals |
+| **Accounting** | QuickBooks | Invoices, bills, items, clients aur contractors ke liye two-way sync *(Pricing Modules dekhein)* |
+| **Work order systems** | ServiceChannel, FMPilot, Corrigopro | Client work orders ko `Workorders` mein laata hai |
+| **Fleet and GPS** | Samsara, GeoTab, LINXUP, (VZ) FleetMatics aur mazeed | Livemap aur Snow Command Center par vehicle locations |
+| **Weather** | Weather Works, TrueWeather | Forecasts aur snow totals |
 | **Salt spreaders** | AccuSalt | Salt-spreader measurements |
-| **Other platforms** | Aspire, BossLM, PacificSolutions | Apne business ke baaki software se connectivity |
+| **Other platforms** | Aspire, BossLM, PacificSolutions | Apne business mein use hone wala doosra software connect karein |
 | **Social media** | Facebook, Pinterest, LinkedIn | Field photos share karein |
 
-- **To Connect:** Provider card par **`Connect`** ya **`Enable`** click karein aur sign-in complete karein. Kuch integrations (jaise work order systems) aapke **Sitefotos contact ke saath mil kar complete** ki jaati hain.
-- **Forms for Work Order Systems:** Form Builder mein **`Workorder Systems`** fields hoti hain jo integration setup hone ke baad check-ins aur completions wapas client ke system mein bhejti hain.
-- **API Key:** Apna custom software connect karne ke liye Sitefotos support se API access request karein.
+- **To connect:** provider ke card par **`Connect`** ya **`Enable`** click karein aur uska sign-in follow karein. Kuch integrations, jaise work order systems, aapke Sitefotos contact ke saath mil kar finish ki jaati hain.
+- **Forms for work order systems:** Form Builder mein `Workorder Systems` fields hoti hain jo integration set up hone ke baad check-ins aur completions wapas client ke system mein bhejti hain.
+- **API key:** apna khud ka software connect karne ke liye API access request karne ke liye Sitefotos support se contact karein.
 
-**Linked Guides:**
+**GUIDES:**
 - [API Integrations](https://help.sitefotos.com/articles/api-integrations)
-- *(Roadmap note from PDF: Coming soon — Connecting ServiceChannel, FMPilot and Corrigopro guide)*
+- ○ Coming soon: Connecting ServiceChannel, FMPilot and Corrigopro
 
 ---
 
-### 6. You're Onboarded When (Full Suite Complete Checklist)
-Jitne modules aap use kar rahe hain unke checkboxes verify karein:
+### You're onboarded when
+- [ ] Snow Command Center 2 turn on hai, Service Levels bane hue hain
+- [ ] Har snow site par Snow removal trade aur ek Service Level hai
+- [ ] Site contacts, managers aur dispatcher roles set hain
+- [ ] Aapki team ne ek practice storm (offseason) chalaya hai ya char Snow Command Center 2 training phases par kaam kiya hai
+- [ ] Ek Inspection form assigned hai, agar aap Site Observations use karte hain
+- [ ] Ek test observation Site Observations page par dikh rahi hai
+- [ ] Har zaroori integration par Connected show ho raha hai
+- [ ] Client systems se work orders Workorders mein aa rahe hain, agar use hota hai
 
-- [ ] **Snow Command Center 2** ON hai aur **Service Levels** bane hue hain
-- [ ] Har snow site par **Snow removal** trade aur ek **Service Level** assigned hai
-- [ ] Site contacts, managers, aur dispatcher roles set hain
-- [ ] Team ne offseason **practice storm** ya **SCC2 ke 4 training phases** run kar liye hain
-- [ ] Agar **Site Observations** use karte hain toh **Inspection form** assigned hai
-- [ ] Ek test observation **`Site Observations`** page par nazar aa rahi hai
-- [ ] Har zaroori integration par **`Connected`** show ho raha hai
-- [ ] Client work order systems se work orders **`Workorders`** mein aa rahe hain (agar use karte hain)
+---
+
+### Full Suite at a glance
+Teeno independent modules hain. Sirf woh set up karein jo aapko chahiye, kisi bhi order mein.
+
+| Module | Step | Details (Exact PDF Summary) |
+| :--- | :--- | :--- |
+| **SNOW COMMAND CENTER 2** | **A · Turn it on** | Apne Sitefotos contact se kahein |
+| **SNOW COMMAND CENTER 2** | **B · Service Levels** *(Snow Bidder > Assumptions)* | Triggers aur required services · Contracts ki tarah Service Types use karein |
+| **SNOW COMMAND CENTER 2** | **C · Prepare sites** *(Site Detail or Bulk Actions)* | Snow removal trade + Service Level · Contractor, managers, client contacts |
+| **SNOW COMMAND CENTER 2** | **D · Run storms on the desk** *(Storms open and close themselves)* | Overview, Weather, Sites, Callouts · Escalations → Create work order · Communication = Conversations |
+| **SNOW COMMAND CENTER 2** | **E · Storm reports** | Client contacts ko bhejein |
+| **SITE OBSERVATIONS** | **A · Inspection field** | Ek form mein add karein aur usay assign karein · Field mein Photos + map pins |
+| **SITE OBSERVATIONS** | **B · Site Observations page** | Filter, map, export |
+| **INTEGRATIONS** | **A · API Integrations page** | Kisi provider ko Connect ya Enable karein · QuickBooks, work order systems, fleet · Weather, AccuSalt, other platforms |
+| **INTEGRATIONS** | **B · API access** | Sitefotos support ke zariye |

@@ -60,7 +60,9 @@ export default function VisualAtlasView({ kbData, theme, onOpenArticle }) {
           >
             All ({kbData.stats.diagramCount})
           </button>
-          {kbData.modules.map((m) => (
+          {kbData.modules
+            .filter((m) => m.diagramCount > 0)
+            .map((m) => (
             <button
               key={m.slug}
               type="button"

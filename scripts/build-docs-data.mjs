@@ -17,7 +17,7 @@ const MODULES_CONFIG = [
     slug: 'chris-flows',
     name: 'Chris Flows',
     file: 'chris-flows.md',
-    description: 'Scope 1–3 onboarding flow blueprints (Basic Operations, Pricing Modules, Full Suite) with end-to-end visual diagrams, checklists, and official v2 PDFs.',
+    description: 'Scope 1–3 onboarding flow blueprints (Basic Operations, Pricing Modules, Full Suite) in exact Urdglish with checklists and official v2 PDFs.',
     accent: 'teal',
     badge: 'Flow Blueprints',
   },

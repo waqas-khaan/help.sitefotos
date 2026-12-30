@@ -71,10 +71,13 @@ export default function ArticleView({
   const [viewMode, setViewMode] = useState('full'); // 'full' | 'visuals' | 'pdf'
 
   useEffect(() => {
+    const hasVisuals = article.diagramCount + article.screenshotCount > 0;
     if (viewMode === 'pdf' && !article.pdfUrl) {
       setViewMode('full');
+    } else if (viewMode === 'visuals' && !hasVisuals) {
+      setViewMode('full');
     }
-  }, [article.id, article.pdfUrl, viewMode]);
+  }, [article.id, article.pdfUrl, article.diagramCount, article.screenshotCount, viewMode]);
 
   // Precompute sequential H3 anchor mapping matching build-docs-data.mjs
   const headingSlugState = useMemo(() => {
@@ -258,14 +261,18 @@ export default function ArticleView({
               <Clock size={13} />
               {article.readMinutes} min read
             </span>
-            <span className="meta-pill">
-              <GitBranch size={13} />
-              {article.diagramCount} Flowchart{article.diagramCount === 1 ? '' : 's'}
-            </span>
-            <span className="meta-pill">
-              <ImageIcon size={13} />
-              {article.screenshotCount} Screenshot{article.screenshotCount === 1 ? '' : 's'}
-            </span>
+            {article.diagramCount > 0 && (
+              <span className="meta-pill">
+                <GitBranch size={13} />
+                {article.diagramCount} Flowchart{article.diagramCount === 1 ? '' : 's'}
+              </span>
+            )}
+            {(article.screenshotCount > 0 || article.diagramCount > 0) && (
+              <span className="meta-pill">
+                <ImageIcon size={13} />
+                {article.screenshotCount} Screenshot{article.screenshotCount === 1 ? '' : 's'}
+              </span>
+            )}
             {article.sourceUrl && (
               <a
                 className="meta-link"
@@ -325,14 +332,16 @@ export default function ArticleView({
               <BookOpen size={14} />
               Full Urdglish Guide
             </button>
-            <button
-              type="button"
-              className={`seg-btn ${viewMode === 'visuals' ? 'active' : ''}`}
-              onClick={() => setViewMode('visuals')}
-            >
-              <Layers size={14} />
-              Visuals Only ({article.diagramCount + article.screenshotCount})
-            </button>
+            {(article.diagramCount + article.screenshotCount) > 0 && (
+              <button
+                type="button"
+                className={`seg-btn ${viewMode === 'visuals' ? 'active' : ''}`}
+                onClick={() => setViewMode('visuals')}
+              >
+                <Layers size={14} />
+                Visuals Only ({article.diagramCount + article.screenshotCount})
+              </button>
+            )}
             {article.pdfUrl && (
               <button
                 type="button"

@@ -275,8 +275,17 @@ export default function HomeDashboard({
 
             <div className="module-metrics">
               <span className="meta-pill">{mod.articleCount} Guides</span>
-              <span className="meta-pill">{mod.diagramCount} Flowcharts</span>
-              <span className="meta-pill">{mod.screenshotCount} Screenshots</span>
+              {mod.diagramCount > 0 && (
+                <span className="meta-pill">{mod.diagramCount} Flowcharts</span>
+              )}
+              {mod.screenshotCount > 0 && (
+                <span className="meta-pill">{mod.screenshotCount} Screenshots</span>
+              )}
+              {mod.articles.some((a) => a.pdfUrl) && (
+                <span className="meta-pill">
+                  {mod.articles.filter((a) => a.pdfUrl).length} Official PDFs
+                </span>
+              )}
             </div>
 
             <div className="module-preview-list">
