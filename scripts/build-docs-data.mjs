@@ -17,7 +17,7 @@ const MODULES_CONFIG = [
     slug: 'chris-flows',
     name: 'Chris Flows',
     file: 'chris-flows.md',
-    description: 'Scope 1–3 onboarding flow blueprints (Basic Operations, Pricing Modules, Full Suite) with end-to-end visual diagrams and readiness checklists.',
+    description: 'Scope 1–3 onboarding flow blueprints (Basic Operations, Pricing Modules, Full Suite) with end-to-end visual diagrams, checklists, and official v2 PDFs.',
     accent: 'teal',
     badge: 'Flow Blueprints',
   },
@@ -94,6 +94,8 @@ function parseArticleSection(rawBlock, moduleCfg) {
   let sourceUrl = '';
   let lastUpdated = '';
   let videoUrl = '';
+  let pdfUrl = '';
+  let pdfTitle = '';
 
   const bodyLines = [];
   let inTopMeta = true;
@@ -113,6 +115,12 @@ function parseArticleSection(rawBlock, moduleCfg) {
         sourceUrl = srcMatch[1];
         const vidMatch = srcMatch[2].match(/\((https?:\/\/(?:www\.)?youtube\.com\/[^)]+)\)/i);
         if (vidMatch) videoUrl = vidMatch[1];
+        continue;
+      }
+      const pdfMatch = trimmed.match(/^(?:-\s+)?\*\*PDF:\*\*\s*\[([^\]]+)\]\(([^)]+)\)/i);
+      if (pdfMatch) {
+        pdfTitle = pdfMatch[1].trim();
+        pdfUrl = pdfMatch[2].trim().replace(/^\.\/pdfs\//, '/pdfs/');
         continue;
       }
       const luBulletMatch = trimmed.match(/^-\s+\*\*Last Updated:\*\*\s*(.+)$/i);
@@ -135,7 +143,9 @@ function parseArticleSection(rawBlock, moduleCfg) {
   bodyMarkdown = bodyMarkdown.replace(/^---\s*\n+/, '').replace(/\n+---\s*$/, '').trim();
   // Normalize escaped dollars & relative image paths
   bodyMarkdown = unescapeDollars(bodyMarkdown);
-  bodyMarkdown = bodyMarkdown.replace(/\]\(\.\/images\//g, '](/images/');
+  bodyMarkdown = bodyMarkdown
+    .replace(/\]\(\.\/images\//g, '](/images/')
+    .replace(/\]\(\.\/pdfs\//g, '](/pdfs/');
 
   const helpSlug = sourceUrl.includes('/articles/')
     ? sourceUrl.split('/articles/')[1].split(/[?#]/)[0].trim()
@@ -236,6 +246,8 @@ function parseArticleSection(rawBlock, moduleCfg) {
     moduleName: moduleCfg.name,
     sourceUrl,
     videoUrl,
+    pdfUrl,
+    pdfTitle,
     lastUpdated,
     summary,
     bodyMarkdown,

@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import {
@@ -8,7 +8,9 @@ import {
   Calendar,
   ChevronRight,
   Clock,
+  Download,
   ExternalLink,
+  FileText,
   GitBranch,
   Image as ImageIcon,
   Layers,
@@ -66,7 +68,13 @@ export default function ArticleView({
   onOpenLightbox,
   onOpenModuleOverview,
 }) {
-  const [viewMode, setViewMode] = useState('full'); // 'full' | 'visuals'
+  const [viewMode, setViewMode] = useState('full'); // 'full' | 'visuals' | 'pdf'
+
+  useEffect(() => {
+    if (viewMode === 'pdf' && !article.pdfUrl) {
+      setViewMode('full');
+    }
+  }, [article.id, article.pdfUrl, viewMode]);
 
   // Precompute sequential H3 anchor mapping matching build-docs-data.mjs
   const headingSlugState = useMemo(() => {
@@ -284,6 +292,26 @@ export default function ArticleView({
                 Video Walkthrough
               </a>
             )}
+            {article.pdfUrl && (
+              <>
+                <button
+                  type="button"
+                  className="meta-link meta-link-btn"
+                  onClick={() => setViewMode('pdf')}
+                >
+                  <FileText size={13} />
+                  Official PDF
+                </button>
+                <a
+                  className="meta-link"
+                  href={article.pdfUrl}
+                  download
+                >
+                  <Download size={13} />
+                  Download PDF
+                </a>
+              </>
+            )}
           </div>
         </div>
 
@@ -305,15 +333,112 @@ export default function ArticleView({
               <Layers size={14} />
               Visuals Only ({article.diagramCount + article.screenshotCount})
             </button>
+            {article.pdfUrl && (
+              <button
+                type="button"
+                className={`seg-btn ${viewMode === 'pdf' ? 'active' : ''}`}
+                onClick={() => setViewMode('pdf')}
+              >
+                <FileText size={14} />
+                Official PDF
+              </button>
+            )}
           </div>
         </div>
 
-        {viewMode === 'full' ? (
-          <article className="markdown-body">
-            <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
-              {article.bodyMarkdown}
-            </ReactMarkdown>
-          </article>
+        {viewMode === 'pdf' && article.pdfUrl ? (
+          <section className="pdf-panel">
+            <div className="pdf-panel-header">
+              <div>
+                <div className="pdf-panel-title">
+                  <FileText size={16} style={{ color: 'var(--brand-primary)' }} />
+                  {article.pdfTitle || `${article.title} (PDF)`}
+                </div>
+                <div className="pdf-panel-sub">
+                  Official Sitefotos onboarding flow document (multi-page vector PDF + visual summary page).
+                </div>
+              </div>
+              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                <a
+                  className="mini-tool-btn"
+                  href={article.pdfUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <ExternalLink size={13} />
+                  Open in Tab
+                </a>
+                <a
+                  className="mini-tool-btn"
+                  href={article.pdfUrl}
+                  download
+                >
+                  <Download size={13} />
+                  Download
+                </a>
+              </div>
+            </div>
+            <iframe
+              src={article.pdfUrl}
+              title={article.pdfTitle || article.title}
+              className="pdf-viewer-frame"
+            />
+          </section>
+        ) : viewMode === 'full' ? (
+          <>
+            {article.pdfUrl && (
+              <div className="pdf-banner-card">
+                <div className="pdf-banner-info">
+                  <div className="pdf-banner-icon">
+                    <FileText size={18} />
+                  </div>
+                  <div>
+                    <div className="pdf-banner-title">
+                      {article.pdfTitle || `${article.title} (PDF)`}
+                    </div>
+                    <div className="pdf-banner-sub">
+                      Asal multi-page Sitefotos PDF blueprint bhi yahin padhein ya download karein.
+                    </div>
+                  </div>
+                </div>
+                <div className="pdf-banner-actions">
+                  <button
+                    type="button"
+                    className="primary-btn"
+                    style={{ height: 34, padding: '0 12px', fontSize: '0.8rem' }}
+                    onClick={() => setViewMode('pdf')}
+                  >
+                    <FileText size={14} />
+                    Preview PDF
+                  </button>
+                  <a
+                    className="secondary-btn"
+                    style={{ height: 34, padding: '0 12px', fontSize: '0.8rem' }}
+                    href={article.pdfUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <ExternalLink size={14} />
+                    Open Tab
+                  </a>
+                  <a
+                    className="secondary-btn"
+                    style={{ height: 34, padding: '0 12px', fontSize: '0.8rem' }}
+                    href={article.pdfUrl}
+                    download
+                  >
+                    <Download size={14} />
+                    Download
+                  </a>
+                </div>
+              </div>
+            )}
+            <article className="markdown-body">
+              <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+                {article.bodyMarkdown}
+              </ReactMarkdown>
+            </article>
+          </>
         ) : (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             {article.diagrams.length > 0 && (
@@ -439,6 +564,32 @@ export default function ArticleView({
                 {sec.title}
               </a>
             ))}
+          </div>
+        )}
+
+        {article.pdfUrl && (
+          <div style={{ marginTop: 18, paddingTop: 14, borderTop: '1px solid var(--border-subtle)' }}>
+            <div className="toc-heading">Official Guide PDF</div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+              <button
+                type="button"
+                className="secondary-btn"
+                style={{ width: '100%', height: 34, fontSize: '0.78rem', justifyContent: 'center' }}
+                onClick={() => setViewMode('pdf')}
+              >
+                <FileText size={14} />
+                View Embedded PDF
+              </button>
+              <a
+                className="secondary-btn"
+                style={{ width: '100%', height: 34, fontSize: '0.78rem', justifyContent: 'center' }}
+                href={article.pdfUrl}
+                download
+              >
+                <Download size={14} />
+                Download PDF
+              </a>
+            </div>
           </div>
         )}
 

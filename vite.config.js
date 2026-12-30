@@ -13,14 +13,22 @@ function docsAssetsAndDataPlugin() {
     '.webp': 'image/webp',
     '.svg': 'image/svg+xml',
     '.gif': 'image/gif',
+    '.pdf': 'application/pdf',
   };
 
+  const staticMounts = [
+    { prefix: '/images/', folder: 'images' },
+    { prefix: '/pdfs/', folder: 'pdfs' },
+  ];
+
   function serveMiddleware(req, res, next) {
-    if (!req.url || !req.url.startsWith('/images/')) return next();
-    const imagesDir = path.resolve(projectRoot, 'images');
-    const cleanRel = decodeURIComponent(req.url.split('?')[0].replace(/^\/images\//, ''));
-    const filePath = path.resolve(imagesDir, cleanRel);
-    if (!filePath.startsWith(imagesDir + path.sep) || !fs.existsSync(filePath)) {
+    if (!req.url) return next();
+    const mount = staticMounts.find((m) => req.url.startsWith(m.prefix));
+    if (!mount) return next();
+    const baseDir = path.resolve(projectRoot, mount.folder);
+    const cleanRel = decodeURIComponent(req.url.split('?')[0].slice(mount.prefix.length));
+    const filePath = path.resolve(baseDir, cleanRel);
+    if (!filePath.startsWith(baseDir + path.sep) || !fs.existsSync(filePath)) {
       return next();
     }
     const ext = path.extname(filePath).toLowerCase();
@@ -41,10 +49,12 @@ function docsAssetsAndDataPlugin() {
       server.middlewares.use(serveMiddleware);
     },
     closeBundle() {
-      const imagesDir = path.resolve(projectRoot, 'images');
-      const distImages = path.resolve(projectRoot, 'dist', 'images');
-      if (fs.existsSync(imagesDir)) {
-        fs.cpSync(imagesDir, distImages, { recursive: true, force: true });
+      for (const { folder } of staticMounts) {
+        const srcDir = path.resolve(projectRoot, folder);
+        const destDir = path.resolve(projectRoot, 'dist', folder);
+        if (fs.existsSync(srcDir)) {
+          fs.cpSync(srcDir, destDir, { recursive: true, force: true });
+        }
       }
     },
   };

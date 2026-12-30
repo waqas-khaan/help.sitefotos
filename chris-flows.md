@@ -2,6 +2,7 @@
 
 > **Flow Series:** Sitefotos Onboarding Flow Blueprints (Scope 1 · Scope 2 · Scope 3)  
 > **Reference Portal:** https://help.sitefotos.com  
+> **Included Formats:** Urdglish Guide + Interactive Mermaid Workflows + Official v2 PDFs  
 > **Guide Language:** Urdglish (Roman Urdu + English)
 
 ## Items Index
@@ -14,6 +15,7 @@
 ## 1. Onboarding Flow 1 · Basic Operations (Scope 1 of 3)
 
 - **Source:** [Sitefotos Onboarding Flow · Scope 1 of 3: Basic Operations](https://help.sitefotos.com#chris-flow-basic-operations)
+- **PDF:** [Sitefotos Onboarding Flow 1 · Basic Operations (v2 PDF)](./pdfs/chris-flows/Sitefotos_Onboarding_Flow_1_Basic_Operations_v2.pdf)
 - **Last Updated:** Version 2 · Last verified December 19, 2026
 
 ### 1. Quick Summary (Asaan Lafzon Mein)
@@ -291,6 +293,7 @@ Jab yeh **8 points** poore ho jayein, samjhein **Scope 1 (Basic Operations)** re
 ## 2. Onboarding Flow 2 · Pricing Modules (Scope 2 of 3)
 
 - **Source:** [Sitefotos Onboarding Flow · Scope 2 of 3: Pricing Modules](https://help.sitefotos.com#chris-flow-pricing-modules)
+- **PDF:** [Sitefotos Onboarding Flow 2 · Pricing Modules (v2 PDF)](./pdfs/chris-flows/Sitefotos_Onboarding_Flow_2_Pricing_Modules_v2.pdf)
 - **Last Updated:** Version 2 · Last verified December 19, 2026
 
 ### 1. Quick Summary (Asaan Lafzon Mein)
@@ -594,6 +597,7 @@ Jab yeh **10 points** poore ho jayein, **Scope 2 (Pricing Modules)** live chalne
 ## 3. Onboarding Flow 3 · Full Suite (Scope 3 of 3)
 
 - **Source:** [Sitefotos Onboarding Flow · Scope 3 of 3: Full Suite](https://help.sitefotos.com#chris-flow-full-suite)
+- **PDF:** [Sitefotos Onboarding Flow 3 · Full Suite (v2 PDF)](./pdfs/chris-flows/Sitefotos_Onboarding_Flow_3_Full_Suite_v2.pdf)
 - **Last Updated:** Version 2 · Last verified December 19, 2026
 
 ### 1. Quick Summary (Asaan Lafzon Mein)
